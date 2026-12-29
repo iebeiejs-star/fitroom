@@ -29,9 +29,12 @@ interface ItemListProps {
   /** itemId → false 이면 체크 해제. 없으면 체크됨 */
   checkedFor: Record<string, boolean>;
   onToggle: (id: string) => void;
+  /** 3D 뷰어 핀에서 선택/연결된 아이템 */
+  highlightedId?: string | null;
+  onHighlightItem?: (id: string | null) => void;
 }
 
-function PlatformBadge({ platform }: { platform: string }) {
+export function PlatformBadge({ platform }: { platform: string }) {
   if (!platform) return null;
   const style = platformBadgeStyle(platform);
   return (
@@ -58,6 +61,7 @@ interface ItemRowProps {
   t: Dict;
   open: boolean;
   checked: boolean;
+  highlighted: boolean;
   onToggle: () => void;
   onToggleOpen: () => void;
 }
@@ -68,13 +72,22 @@ function ItemRow({
   t,
   open,
   checked,
+  highlighted,
   onToggle,
   onToggleOpen,
 }: ItemRowProps) {
   const panelId = `rf-item-panel-${index}-${item.id}`;
 
   return (
-    <li className="py-3">
+    <li
+      aria-current={highlighted ? "true" : undefined}
+      className={[
+        "py-3 transition-colors duration-300",
+        highlighted
+          ? "-mx-2 rounded-2xl bg-accent-soft px-2 ring-2 ring-accent/45"
+          : "",
+      ].join(" ")}
+    >
       <div className="flex items-start gap-1">
         {/* 체크박스 — 아코디언 토글과 분리 (stopPropagation 불필요하지만 이벤트 분리) */}
         <button
@@ -129,6 +142,14 @@ function ItemRow({
 
             <span className="min-w-0 flex-1">
               <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span
+                  className={[
+                    "inline-flex h-5 min-w-5 items-center justify-center rounded-full px-1.5 text-[11px] font-extrabold leading-none text-white",
+                    highlighted ? "bg-accent" : "bg-accent/85",
+                  ].join(" ")}
+                >
+                  {index + 1}
+                </span>
                 <PlatformBadge platform={item.platform} />
               </span>
 
@@ -242,6 +263,8 @@ export function ItemList({
   resultKey,
   checkedFor,
   onToggle,
+  highlightedId = null,
+  onHighlightItem,
 }: ItemListProps) {
   const [openMap, setOpenMap] = useState<Record<string, Record<string, boolean>>>(
     {},
@@ -266,9 +289,11 @@ export function ItemList({
     .join(" · ");
 
   const toggleOpen = (id: string) => {
+    const currentlyOpen = Boolean(openIds[id]) || highlightedId === id;
+    if (highlightedId === id) onHighlightItem?.(null);
     setOpenMap((prev) => {
       const current = prev[resultKey] ?? {};
-      return { ...prev, [resultKey]: { ...current, [id]: !current[id] } };
+      return { ...prev, [resultKey]: { ...current, [id]: !currentlyOpen } };
     });
   };
 
@@ -338,8 +363,9 @@ export function ItemList({
             item={item}
             index={index}
             t={t}
-            open={Boolean(openIds[item.id])}
+            open={Boolean(openIds[item.id]) || highlightedId === item.id}
             checked={checkedFor[item.id] !== false}
+            highlighted={highlightedId === item.id}
             onToggle={() => onToggle(item.id)}
             onToggleOpen={() => toggleOpen(item.id)}
           />

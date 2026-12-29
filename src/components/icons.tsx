@@ -203,6 +203,41 @@ export function IconMonitor(props: P) {
   );
 }
 
+export function IconExpand(props: P) {
+  return (
+    <Svg {...props}>
+      <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M3 16v3a2 2 0 0 0 2 2h3" />
+      <path d="M9 15l6-6M9 9h6v6" />
+    </Svg>
+  );
+}
+
+export function IconZoomIn(props: P) {
+  return (
+    <Svg {...props}>
+      <circle cx="10.5" cy="10.5" r="6.5" />
+      <path d="M15.5 15.5L21 21M8 10.5h5M10.5 8v5" />
+    </Svg>
+  );
+}
+
+export function IconZoomOut(props: P) {
+  return (
+    <Svg {...props}>
+      <circle cx="10.5" cy="10.5" r="6.5" />
+      <path d="M15.5 15.5L21 21M8 10.5h5" />
+    </Svg>
+  );
+}
+
+export function IconRotateCcw(props: P) {
+  return (
+    <Svg {...props}>
+      <path d="M4 11a8 8 0 1 1 2.4 6.1M4 4v5h5" />
+    </Svg>
+  );
+}
+
 export function IconSpinner({ className, ...props }: P) {
   return (
     <svg

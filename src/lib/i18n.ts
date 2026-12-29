@@ -38,6 +38,29 @@ export interface Dict {
   compareSoloHint: string;
   sliderSimBadge: string;
 
+  viewerHint: string;
+  viewerOpenCta: string;
+  viewerTitle: string;
+  viewerClose: string;
+  viewerPinToggle: string;
+  viewerZoomLabel: string;
+  viewerZoomIn: string;
+  viewerZoomOut: string;
+  viewerResetView: string;
+  viewerTiltHint: string;
+  viewerPopupHint: string;
+  viewerListLinked: (n: number) => string;
+  viewerPinAria: (name: string) => string;
+  viewerStageAria: string;
+
+  pendingBadge: string;
+  pendingNoPhotoTitle: string;
+  pendingNoPhotoBody: string;
+  pendingUploadTitle: string;
+  pendingUploadBody: string;
+  pendingStaleTitle: string;
+  pendingStaleBody: string;
+
   dropTitle: string;
   dropSub: string;
   dropCta: string;
@@ -153,6 +176,32 @@ const ko: Dict = {
   compareSoloHint: "스타일링 후 여기에 After가 표시돼요",
   sliderSimBadge: "데모 시뮬레이션",
 
+  viewerHint:
+    "사진을 클릭하면 큰 화면에서 입체로 둘러보고, 가구를 눌러 정보를 확인할 수 있어요",
+  viewerOpenCta: "크게 보기 · 입체 뷰",
+  viewerTitle: "큰 화면 입체 뷰어",
+  viewerClose: "뷰어 닫기",
+  viewerPinToggle: "가구 핀",
+  viewerZoomLabel: "확대/축소",
+  viewerZoomIn: "확대",
+  viewerZoomOut: "축소",
+  viewerResetView: "시점 초기화",
+  viewerTiltHint: "마우스를 움직이거나 드래그해 공간을 입체적으로 둘러보세요",
+  viewerPopupHint: "핀을 눌러 가구 정보를 확인하세요",
+  viewerListLinked: (n) => `살 것 리스트 #${n}에 연결됨`,
+  viewerPinAria: (name) => `${name} 위치 핀`,
+  viewerStageAria: "After 공간 입체 뷰 — 마우스나 터치로 시점을 움직일 수 있습니다",
+
+  pendingBadge: "스타일링 대기 중",
+  pendingNoPhotoTitle: "사진을 올려주세요",
+  pendingNoPhotoBody:
+    "왼쪽 업로드 영역에 방 사진을 끌어다 놓거나 클릭해서 선택해 주세요.",
+  pendingUploadTitle: "사진이 준비되었어요",
+  pendingUploadBody:
+    "[스타일링 시작]을 누르면 이 공간에 맞춘 진단과 추천 리스트가 생성됩니다.",
+  pendingStaleTitle: "설정이 변경되었어요",
+  pendingStaleBody: "[새 설정으로 다시 변환]을 눌러 주세요.",
+
   dropTitle: "사진을 여기로 끌어다 놓으세요",
   dropSub:
     "또는 클릭해서 파일 선택 · JPG·PNG·WebP · 브라우저에서 최대 1280px로 자동 리사이즈",
@@ -221,7 +270,7 @@ const ko: Dict = {
     "내 방·책상 사진을 끌어다 놓거나 파일을 고르면 브라우저에서 자동으로 리사이즈돼요. 아래 샘플로 먼저 체험해 봐도 좋아요.",
   howStep2Title: "예산·무드 고르기",
   howStep2Body:
-    "예산 3단계와 무드 3종을 고르면 방 사진을 분석해 진단하고, 그 구조에 맞는 핵심 아이템 4~6개를 예산 안에서 선별해요.",
+    "예산 3단계와 무드 3종을 고르면 방 사진을 분석해 진단하고, 그 구조에 맞는 핵심 아이템 4~8개를 예산 안에서 선별해요.",
   howStep3Title: "Before/After 비교 & 구매",
   howStep3Body:
     "창문·벽·구도는 그대로 두고 인테리어만 바뀐 After를 슬라이더로 비교하고, 체크박스로 총 견적을 조절한 뒤 바로 구매하세요.",
@@ -287,6 +336,32 @@ const en: Dict = {
     "Before and After comparison slider — slide right to reveal After, slide left to see Before",
   compareSoloHint: "Your After image appears here after styling",
   sliderSimBadge: "Demo simulation",
+
+  viewerHint:
+    "Click the photo to explore it in a large 3D view and tap the furniture pins to see details",
+  viewerOpenCta: "Open 3D viewer",
+  viewerTitle: "Large 3D room viewer",
+  viewerClose: "Close viewer",
+  viewerPinToggle: "Furniture pins",
+  viewerZoomLabel: "Zoom",
+  viewerZoomIn: "Zoom in",
+  viewerZoomOut: "Zoom out",
+  viewerResetView: "Reset view",
+  viewerTiltHint: "Move your mouse or drag to look around the space in 3D",
+  viewerPopupHint: "Tap a pin to see the furniture details",
+  viewerListLinked: (n) => `Linked to shopping list #${n}`,
+  viewerPinAria: (name) => `Location pin for ${name}`,
+  viewerStageAria: "After room 3D view — move with mouse or touch to tilt the view",
+
+  pendingBadge: "Ready to style",
+  pendingNoPhotoTitle: "Add your photo first",
+  pendingNoPhotoBody:
+    "Drag a room photo into the upload area on the left, or click it to choose a file.",
+  pendingUploadTitle: "Your photo is ready",
+  pendingUploadBody:
+    "Press [Start styling] to generate a diagnosis and shopping list tailored to this space.",
+  pendingStaleTitle: "Settings changed",
+  pendingStaleBody: "Press [Re-run with new settings] to refresh the result.",
 
   dropTitle: "Drop your photo here",
   dropSub:
@@ -356,7 +431,7 @@ const en: Dict = {
     "Drag in a photo of your room or desk (or pick a file) — it's resized right in your browser. You can also start with the samples below.",
   howStep2Title: "Pick budget & mood",
   howStep2Body:
-    "Choose one of three budget tiers and three moods. We diagnose the photo and select 4–6 key items that fit your room and stay inside the budget.",
+    "Choose one of three budget tiers and three moods. We diagnose the photo and select 4–8 key items that fit your room and stay inside the budget.",
   howStep3Title: "Compare & shop",
   howStep3Body:
     "Slide between Before and After to see the same window, walls and angle with a new interior, tick items to adjust the total, then buy in one tap.",

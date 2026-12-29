@@ -35,6 +35,8 @@ interface CompareSliderProps {
   hintHidden: boolean;
   onHintHidden: () => void;
   labels: CompareSliderLabels;
+  /** 드래그가 아닌 클릭/탭(이동 거리 5px 미만) 시 큰 화면 뷰어 열기 */
+  onOpenViewer?: () => void;
 }
 
 const clamp = (value: number) => Math.max(0, Math.min(100, value));
@@ -50,9 +52,16 @@ export function CompareSlider({
   hintHidden,
   onHintHidden,
   labels,
+  onOpenViewer,
 }: CompareSliderProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   const draggingRef = useRef(false);
+  const downRef = useRef<{
+    x: number;
+    y: number;
+    fromHandle: boolean;
+    moved: boolean;
+  } | null>(null);
   const interactive = Boolean(afterSrc || sim);
 
   const posFromClientX = (clientX: number) => {
@@ -66,24 +75,54 @@ export function CompareSlider({
   const handlePointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
     if (!interactive) return;
     if (e.pointerType === "mouse" && e.button !== 0) return;
+    const target = e.target as HTMLElement | null;
+    downRef.current = {
+      x: e.clientX,
+      y: e.clientY,
+      fromHandle: Boolean(target?.closest(".rf-handle")),
+      moved: false,
+    };
     draggingRef.current = true;
     try {
       e.currentTarget.setPointerCapture(e.pointerId);
     } catch {
       /* pointer capture not supported */
     }
-    onHintHidden();
-    onPos(posFromClientX(e.clientX));
   };
 
   const handlePointerMove = (e: ReactPointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
+    const down = downRef.current;
+    if (!down) return;
+    if (!down.moved) {
+      const distance = Math.hypot(e.clientX - down.x, e.clientY - down.y);
+      const threshold = down.fromHandle ? 0 : 5;
+      if (distance <= threshold) return;
+      down.moved = true;
+      onHintHidden();
+    }
     onPos(posFromClientX(e.clientX));
   };
 
   const endDrag = (e: ReactPointerEvent<HTMLDivElement>) => {
     if (!draggingRef.current) return;
     draggingRef.current = false;
+    const down = downRef.current;
+    downRef.current = null;
+    try {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    } catch {
+      /* ignore */
+    }
+    if (interactive && down && !down.moved && !down.fromHandle) {
+      onOpenViewer?.();
+    }
+  };
+
+  const cancelDrag = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (!draggingRef.current) return;
+    draggingRef.current = false;
+    downRef.current = null;
     try {
       e.currentTarget.releasePointerCapture(e.pointerId);
     } catch {
@@ -92,6 +131,11 @@ export function CompareSlider({
   };
 
   const handleKeyDown = (e: ReactKeyboardEvent<HTMLDivElement>) => {
+    if ((e.key === "Enter" || e.key === " ") && onOpenViewer) {
+      e.preventDefault();
+      onOpenViewer();
+      return;
+    }
     let next: number | null = null;
     if (e.key === "ArrowLeft" || e.key === "ArrowDown") next = pos - 4;
     else if (e.key === "ArrowRight" || e.key === "ArrowUp") next = pos + 4;
@@ -115,7 +159,7 @@ export function CompareSlider({
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={endDrag}
-      onPointerCancel={endDrag}
+      onPointerCancel={cancelDrag}
     >
       {/* Before — 바닥 레이어(z1), 전체 표시 */}
       <img

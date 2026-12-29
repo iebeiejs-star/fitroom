@@ -283,6 +283,13 @@
   pointer-events: none;
 }
 
+/* ── 큰 화면 3D 입체 뷰어 ───────────────────────────────── */
+.rf-viewer-canvas {
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
 /* ── 모션 ──────────────────────────────────────────────── */
 @keyframes rf-rise {
   from {
@@ -308,5 +315,11 @@
   .rf-compare *,
   .rf-rise * {
     transition-duration: 0.01ms !important;
+  }
+  .rf-viewer-canvas {
+    transition-duration: 0.01ms !important;
+  }
+  .rf-viewer-canvas .animate-ping {
+    animation: none !important;
   }
 }

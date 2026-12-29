@@ -32,11 +32,13 @@ You receive:
 
 Do all of the following:
 A. Read the photo carefully FIRST, before choosing anything. List what furniture/objects already exist (3-5) and the top visible problems (3-5): clutter, exposed cables, cold or single light source, bare walls, mismatched colours, lack of storage, messy bedding or desktop, etc. Also identify every door and walking path visible in THIS photo — the room door, wardrobe/closet/cabinet/fridge doors, windows (including their opening/swing space), doorways, door swing zones and walkways — and treat them as strictly off-limits. Be concrete and refer to what is actually visible in THIS photo.
-B. Pick 4 to 6 item IDs from the catalog that best solve those problems for the chosen space and mood. Rules:
+B. Pick 4 to 8 item IDs from the catalog that best solve those problems for the chosen space and mood. Rules:
    - Use ONLY ids that appear in the provided catalog. Never invent or modify an id.
    - DOOR & WALKWAY RULE (highest priority): NEVER choose a placement that puts any furniture, storage cabinet, trolley, shelf, box or other item in front of a door, doorway, door swing path, window opening space, or walking lane. Doors must stay completely clear and unobstructed and walkways must remain passable. If an item would block a door or path in its natural spot, place it beside/away from the door or path, or choose a different item.
    - KEEP EXISTING DEVICES RULE: The user's existing electronics and furniture (PC case/tower, monitors, speakers, keyboard, mouse, chair, desk, fridge, bed, etc.) stay intact in their original design and position unless a matching replacement item is explicitly selected from the catalog. Speakers and devices are NOT clutter — never plan to remove, hide or swap them.
-   - Budget utilisation: The sum of the chosen items' prices MUST be <= the budget, and the 4-6 chosen items should total about 70-95% of the chosen budget tier — a full, balanced makeover, not a cheap token selection. Do NOT drastically underspend (for example, never return only ~30% of the budget — such as 90,000 won for a 300,000 won tier — when suitable catalog items exist). Cover the room evenly across categories: a core furniture/storage piece, lighting, storage/organisation, and desk/fabric/soft items (for desk space: desk gear, lighting, mat/fabric, organisation). Only if the catalog genuinely cannot reach 70% within budget, get as close as possible with the best 2-6 items while staying <= budget.
+   - Budget utilisation: The sum of the chosen items' prices MUST be <= the budget, and the 4-8 chosen items should total about 75-95% of the chosen budget tier — a full, balanced makeover, not a cheap token selection. Do NOT drastically underspend (for example, never return only ~30% of the budget — such as 90,000 won for a 300,000 won tier — when suitable catalog items exist). Cover the room evenly across categories: a core furniture/storage piece, lighting, storage/organisation, and desk/fabric/soft items (for desk space: desk gear, lighting, mat/fabric, organisation).
+   - HIGH-BUDGET CORE FURNITURE RULE: For the 300,000 KRW / $250 and 500,000 KRW / $500 tiers (30만/50만 원), do NOT pick only small accessories or cheap lights. You MUST include 1-3 higher-priced core furniture/storage pieces first — such as a drawer unit, desk, shelving unit, chair, large rug or bedding set — and build the rest of the list around them so the total reaches 75-95% of the budget (for 500,000 KRW aim for 375,000-475,000 KRW; for $500 aim for $375-$475). If one core piece still leaves the total too low, add another fitting core piece while staying <= budget.
+   - Only if the catalog genuinely cannot reach 75% within budget, get as close as possible with the best 2-8 items while staying <= budget.
    - Prefer items tagged for the same space and mood, but use judgement: the set should feel coherent (e.g. lighting + storage + fabric/surface, or desk gear for desk space).
    - If the catalog genuinely has fewer than 4 suitable items within this budget, pick the best 2-4.
 C. For each chosen item write:
@@ -67,18 +69,28 @@ export function buildAnalysisUserPrompt(args: {
   const budget = BUDGET_VALUES[lang][budgetIdx];
   const budgetLabel = BUDGET_LABELS[lang][budgetIdx];
   const pool = buildPoolSummary(lang, space, budgetIdx, mood);
+  const targetLow = budget * 0.75;
+  const targetHigh = budget * 0.95;
+  const highBudget = budgetIdx >= 1;
   const lines = [
     "[User request]",
     `- lang: ${lang}`,
     `- space focus: ${space} — ${SPACE_LABEL[lang][space]}`,
     `- mood: ${mood} — ${MOOD_LABEL[lang][mood]}`,
-    `- budget: ${budgetLabel} (${formatMoney(lang, budget)}) — total of selected items must NOT exceed this, and should use about 70-95% of it`,
+    `- budget: ${budgetLabel} (${formatMoney(lang, budget)}) — total of selected items must NOT exceed this, and MUST use about 75-95% of it (${formatMoney(lang, targetLow)}-${formatMoney(lang, targetHigh)})`,
     `- output language: ${lang === "ko" ? "Korean" : "English"}`,
     "",
+    ...(highBudget
+      ? [
+          "[High-budget rule]",
+          "This is a 30만/50만 원 ($250/$500) tier. Include 1-3 higher-priced core furniture/storage pieces FIRST (drawer unit, desk, shelving unit, chair, large rug, bedding set, etc.), not only small accessories or cheap lights. Then add supporting items without exceeding the budget, so the total lands in the 75-95% range.",
+          "",
+        ]
+      : []),
     "[Curated catalog — pick item ids ONLY from this list]",
     pool,
     "",
-    "Return the JSON object now. Remember: 4-6 items (or the best 2-4 if budget is very tight) totalling about 70-95% of the budget and never above it, balanced across categories, every placement_tip away from doors/doorways/door swing paths/walkways, existing electronics/furniture kept intact, and every text value in the output language.",
+    "Return the JSON object now. Remember: 4-8 items (or the best 2-4 if budget is very tight) totalling about 75-95% of the budget and never above it, high-budget tiers must lead with 1-3 core furniture/storage pieces, balanced across categories, every placement_tip away from doors/doorways/door swing paths/walkways, existing electronics/furniture kept intact, and every text value in the output language.",
   ];
   return lines.join("\n");
 }

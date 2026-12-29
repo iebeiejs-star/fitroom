@@ -8,10 +8,12 @@
  * 응답(JSON) — TransformResult:
  *   { mode, analysisProvider, imageProvider, analysis, items, afterImage, total, remaining, ... }
  *
- * Step 1 (runVisionAnalysis): 사진 + 예산·무드 + 상품 풀 요약 → 방 진단 + 아이템 4~6개 + 맞춤 팁
+ * Step 1 (runVisionAnalysis): 사진 + 예산·무드 + 상품 풀 요약 → 방 진단 + 아이템 4~8개 + 맞춤 팁
  * Step 2 (editRoomImage)    : 선별 아이템·배치 지시 + 실제 제품 레퍼런스 사진(최대 5장)을
  *                             멀티 이미지로 함께 보내 구조 유지 After 이미지 생성
  *                             (이미지 1 = 방 사진, 이미지 2..N = public/products/*.jpg)
+ * Step 2-B (detectItemHotspots): After 이미지에서 각 추천 아이템의 실제 위치(0~100 %)를
+ *                             가벼운 비전 호출로 추출해 hotspot에 붙임 (실패 시 기본 좌표로 폴백)
  *
  * API 키가 없거나 호출이 실패하면 데모 결과(mode: "demo", afterImage: null)로 폴백해
  * 사이트가 절대 죽지 않게 합니다.
@@ -23,8 +25,15 @@ import {
   roundMoney,
 } from "@/lib/catalog";
 import { buildDemoResult } from "@/lib/demo";
-import { fitToBudget, resolveRecommendations, sumItems } from "@/lib/recommend";
+import {
+  fitToBudget,
+  resolveRecommendations,
+  sumItems,
+  topUpToBudget,
+} from "@/lib/recommend";
+import { applyFallbackHotspots } from "@/lib/hotspots";
 import type {
+  Hotspot,
   Lang,
   Mood,
   NoticeCode,
@@ -32,6 +41,7 @@ import type {
   TransformResult,
 } from "@/lib/types";
 import { runVisionAnalysis } from "@/lib/ai/analyze";
+import { detectItemHotspots } from "@/lib/ai/hotspots";
 import { editRoomImage, type ReferenceImage } from "@/lib/ai/image-edit";
 import { buildEditPrompt } from "@/lib/ai/prompts";
 import {
@@ -119,6 +129,7 @@ export async function POST(request: Request) {
   const analysis = step1.analysis;
   let items = resolveRecommendations(step1.items, lang);
   items = fitToBudget(items, lang, space, budgetIdx, mood);
+  items = topUpToBudget(items, lang, space, budgetIdx, mood);
 
   // ── Step 2 · AI 이미지 편집 ─────────────────────────────
   let afterImage: string | null = null;
@@ -180,6 +191,18 @@ export async function POST(request: Request) {
       debugError = errorMessage(error);
     }
   }
+
+  // After 이미지가 있으면 실제 배치 위치를 AI로 한 번 더 읽어 hotspot에 붙이고,
+  // 실패하거나 이미지가 없는 경우(데모/시뮬레이션)에는 기본 좌표로 안전하게 채웁니다.
+  let hotspotOverrides: Record<string, Hotspot> = {};
+  if (afterImage && items.length > 0) {
+    try {
+      hotspotOverrides = await detectItemHotspots(afterImage, items);
+    } catch {
+      hotspotOverrides = {};
+    }
+  }
+  items = applyFallbackHotspots(items, space, budgetIdx, hotspotOverrides);
 
   const budget = BUDGET_VALUES[lang][budgetIdx];
   const total = sumItems(items);

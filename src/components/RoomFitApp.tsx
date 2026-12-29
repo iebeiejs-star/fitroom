@@ -26,7 +26,9 @@ import { DemoBanner } from "./DemoBanner";
 import { Footer, HowItWorks } from "./HowItWorks";
 import { Header } from "./Header";
 import { ItemList } from "./ItemList";
+import { PendingAnalysisCard } from "./PendingAnalysisCard";
 import { PhotoCard } from "./PhotoCard";
+import { RoomViewerModal } from "./RoomViewerModal";
 import { IconInfo, IconSparkle } from "./icons";
 
 interface LiveState {
@@ -60,12 +62,14 @@ export function RoomFitApp() {
   const [bannerDismissed, setBannerDismissed] = useState(false);
   const [isDark, setIsDark] = useState(false);
 
-  const [pos, setPos] = useState(50);
+  const [pos, setPos] = useState(0);
   const [hintHidden, setHintHidden] = useState(false);
   const [dragActive, setDragActive] = useState(false);
   const [checkedMap, setCheckedMap] = useState<
     Record<string, Record<string, boolean>>
   >({});
+  const [viewerOpen, setViewerOpen] = useState(false);
+  const [highlightedItemId, setHighlightedItemId] = useState<string | null>(null);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -137,6 +141,11 @@ export function RoomFitApp() {
   })();
 
   const result = liveResult ?? demoResult;
+  // 실제 AI 서버(config.analysis 존재)에서 업로드 사진을 아직 변환하지 않은 경우에는
+  // 데모/샘플 진단·상품 리스트를 대신 보여주지 않고 대기 카드만 표시합니다.
+  // API 키가 아예 없는 순수 데모 서버(config.analysis === null)에서만 데모 미리보기를 허용합니다.
+  const pendingUpload =
+    mode === "upload" && !liveResult && config?.analysis !== null;
 
   const itemsSig = liveResult
     ? liveResult.items.map((item) => item.id).join(",")
@@ -211,6 +220,10 @@ export function RoomFitApp() {
   /* ── 핸들러 ────────────────────────────────────────────── */
   const afterSettingChange = () => {
     setError(null);
+    setHighlightedItemId(null);
+    setViewerOpen(false);
+    setPos(0);
+    setHintHidden(false);
     if (live) {
       setLive(null);
       setStale(true);
@@ -223,6 +236,9 @@ export function RoomFitApp() {
     if (next === lang) return;
     setLang(next);
     setError(null);
+    setHighlightedItemId(null);
+    setViewerOpen(false);
+    setPos(0);
     if (live) {
       setLive(null);
       setStale(true);
@@ -235,7 +251,9 @@ export function RoomFitApp() {
     setLive(null);
     setError(null);
     setStale(false);
-    setPos(50);
+    setHighlightedItemId(null);
+    setViewerOpen(false);
+    setPos(0);
     setHintHidden(false);
   };
 
@@ -248,7 +266,9 @@ export function RoomFitApp() {
     }
     setMode("upload");
     setStale(false);
-    setPos(50);
+    setHighlightedItemId(null);
+    setViewerOpen(false);
+    setPos(0);
     setHintHidden(false);
     if (upload) {
       setLive(null); // 이전 업로드 사진으로 돌아오면 재변환 필요
@@ -277,7 +297,9 @@ export function RoomFitApp() {
       setMode("upload");
       setLive(null);
       setStale(false);
-      setPos(50);
+      setHighlightedItemId(null);
+      setViewerOpen(false);
+      setPos(0);
       setHintHidden(false);
     } catch (err) {
       const code = err instanceof UploadError ? err.code : "read";
@@ -341,6 +363,8 @@ export function RoomFitApp() {
       setLive({ result: data, source, space, uploadUrl });
       // 변환 완료 직후에는 손잡이를 맨 왼쪽(=Before 전체)에 두어 원래 사진이 먼저 보이고,
       // 사용자가 슬라이더를 오른쪽으로 밀면서 After 를 펼쳐 보도록 시작한다.
+      setHighlightedItemId(null);
+      setViewerOpen(false);
       setPos(0);
       setHintHidden(false);
     } catch (err) {
@@ -493,26 +517,38 @@ export function RoomFitApp() {
               onDropzoneClick={() => fileInputRef.current?.click()}
               onTransform={() => void runTransform()}
               onPickAnother={() => fileInputRef.current?.click()}
+              onOpenViewer={() => setViewerOpen(true)}
             />
 
             <div className="flex min-w-0 flex-col gap-3 sm:gap-4">
-              {result.notice ? (
-                <div className="rf-rise flex items-start gap-2.5 rounded-2xl border border-accent/25 bg-accent-soft px-4 py-3 text-[13px] font-medium leading-relaxed">
-                  <IconInfo className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                  <p className="min-w-0">{t.notices[result.notice]}</p>
-                </div>
-              ) : null}
+              {pendingUpload ? (
+                <PendingAnalysisCard
+                  t={t}
+                  kind={!upload ? "no-photo" : stale ? "stale" : "ready"}
+                />
+              ) : (
+                <>
+                  {result.notice ? (
+                    <div className="rf-rise flex items-start gap-2.5 rounded-2xl border border-accent/25 bg-accent-soft px-4 py-3 text-[13px] font-medium leading-relaxed">
+                      <IconInfo className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                      <p className="min-w-0">{t.notices[result.notice]}</p>
+                    </div>
+                  ) : null}
 
-              <AnalysisCard t={t} analysis={result.analysis} tag={tag} />
+                  <AnalysisCard t={t} analysis={result.analysis} tag={tag} />
 
-              <ItemList
-                t={t}
-                lang={lang}
-                result={result}
-                resultKey={resultKey}
-                checkedFor={checkedFor}
-                onToggle={toggleItem}
-              />
+                  <ItemList
+                    t={t}
+                    lang={lang}
+                    result={result}
+                    resultKey={resultKey}
+                    checkedFor={checkedFor}
+                    onToggle={toggleItem}
+                    highlightedId={highlightedItemId}
+                    onHighlightItem={setHighlightedItemId}
+                  />
+                </>
+              )}
             </div>
           </div>
         </div>
@@ -535,6 +571,22 @@ export function RoomFitApp() {
           event.target.value = "";
         }}
       />
+
+      {viewerOpen && beforeSrc ? (
+        <RoomViewerModal
+          t={t}
+          beforeSrc={beforeSrc}
+          beforeAlt={beforeAlt}
+          afterSrc={afterSrc}
+          afterAlt={afterAlt}
+          sim={sim}
+          items={result.items}
+          space={result.space}
+          budgetIdx={result.budgetIdx}
+          onClose={() => setViewerOpen(false)}
+          onSelectItem={setHighlightedItemId}
+        />
+      ) : null}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 /**
  * Step 1 · AI 비전 분석
- *  - 방 사진 + 예산·무드 + 해당 언어 상품 풀 요약 → 방 진단 + 아이템 4~6개 선별 + 맞춤 팁(JSON)
+ *  - 방 사진 + 예산·무드 + 해당 언어 상품 풀 요약 → 방 진단 + 아이템 4~8개 선별 + 맞춤 팁(JSON)
  *  - GEMINI_API_KEY → Gemini (generateContent, responseSchema JSON)
  *  - OPENAI_API_KEY → OpenAI Chat Completions (vision + json_object)
  */

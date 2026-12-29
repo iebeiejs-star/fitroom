@@ -113,6 +113,12 @@ export interface Analysis {
   strategy: string[];
 }
 
+/** After 이미지 위 가구 위치 핫스팟 (0~100 퍼센트 좌표) */
+export interface Hotspot {
+  x: number;
+  y: number;
+}
+
 /** 화면에 표시할 추천 아이템 (카탈로그 정보 + AI 맞춤 팁) */
 export interface RecommendedItem {
   id: string;
@@ -129,6 +135,8 @@ export interface RecommendedItem {
   reviews: number | null;
   /** 실제 제품 사진 경로 — 썸네일 표시 및 멀티 레퍼런스 합성에 사용 */
   imagePath?: string | null;
+  /** After 이미지 안에서 이 아이템이 배치된 위치 (0~100 %) */
+  hotspot?: Hotspot;
 }
 
 export type NoticeCode =

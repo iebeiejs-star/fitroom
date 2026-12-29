@@ -3,7 +3,14 @@ import type { SimStyle } from "@/lib/sim";
 import { CompareSlider } from "./CompareSlider";
 import { UploadDropzone } from "./UploadDropzone";
 import type { SourceMode } from "./Controls";
-import { IconAlert, IconRefresh, IconSpinner, IconWand } from "./icons";
+import {
+  IconAlert,
+  IconExpand,
+  IconRefresh,
+  IconScan,
+  IconSpinner,
+  IconWand,
+} from "./icons";
 
 interface PhotoCardProps {
   t: Dict;
@@ -31,6 +38,8 @@ interface PhotoCardProps {
   onDropzoneClick: () => void;
   onTransform: () => void;
   onPickAnother: () => void;
+  /** 큰 화면 입체 뷰어 모달 열기 */
+  onOpenViewer: () => void;
 }
 
 export function PhotoCard({
@@ -57,6 +66,7 @@ export function PhotoCard({
   onDropzoneClick,
   onTransform,
   onPickAnother,
+  onOpenViewer,
 }: PhotoCardProps) {
   const showDropzone = mode === "upload" && !hasUpload;
   const interactive = Boolean(afterSrc || sim);
@@ -75,6 +85,23 @@ export function PhotoCard({
         dragActive ? "ring-2 ring-accent" : "",
       ].join(" ")}
     >
+      {!showDropzone && interactive ? (
+        <div className="mb-2.5 flex flex-col items-stretch gap-2 rounded-2xl border border-accent/25 bg-accent-soft px-3 py-2.5 sm:flex-row sm:items-center sm:justify-between">
+          <p className="flex min-w-0 items-start gap-2 text-[12.5px] font-medium leading-snug">
+            <IconScan className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+            <span className="min-w-0">{t.viewerHint}</span>
+          </p>
+          <button
+            type="button"
+            onClick={onOpenViewer}
+            className="inline-flex h-9 shrink-0 items-center justify-center gap-1.5 rounded-full bg-key px-3.5 text-[12px] font-bold text-onkey shadow-sm transition-transform hover:opacity-90 active:scale-[.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <IconExpand className="h-4 w-4" />
+            {t.viewerOpenCta}
+          </button>
+        </div>
+      ) : null}
+
       <div className="relative">
         {showDropzone ? (
           <UploadDropzone t={t} dragActive={dragActive} onClick={onDropzoneClick} />
@@ -89,6 +116,7 @@ export function PhotoCard({
             onPos={onPos}
             hintHidden={hintHidden}
             onHintHidden={onHintHidden}
+            onOpenViewer={interactive ? onOpenViewer : undefined}
             labels={{
               before: t.before,
               after: t.after,

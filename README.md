@@ -15,10 +15,11 @@
 
 | 기능 | 설명 |
 | --- | --- |
-| Before / After 슬라이더 | 상단 태그 **왼쪽 `Before` · 오른쪽 `After`**, 손잡이를 **오른쪽으로 밀수록 After가 펼쳐지고** 왼쪽으로 밀수록 Before가 보입니다. 드래그(Pointer/Touch) + 키보드(←/→, Home/End) 지원 |
+| Before / After 슬라이더 | 상단 태그 **왼쪽 `Before` · 오른쪽 `After`**, 처음에는 Before 전체(0%)에서 시작하고 손잡이를 **오른쪽으로 밀수록 After가 펼쳐지고** 왼쪽으로 밀수록 Before가 보입니다. 드래그(Pointer/Touch) + 키보드(←/→, Home/End) 지원 |
+| 큰 화면 3D 입체 뷰어 | 사진을 클릭/탭(<5px 이동)하거나 **[크게 보기 · 입체 뷰]** 버튼으로 모달을 열어 Before/After 전환, 1~2x 확대, 마우스·드래그·터치 기반 `perspective(1100px)` 3D 틸트를 사용합니다. After에서 각 가구의 핫스팟 핀을 누르면 상품 정보 팝업과 아래 살 것 리스트가 연결됩니다 |
 | 사진 업로드 | 드래그 & 드롭 / 파일 선택, 브라우저 캔버스로 최대 1280px JPEG 리사이즈 후 전송 |
 | 샘플 방 체험 | 원룸 자취방 · 컴퓨터 책상 샘플과 예산 3단계 × 무드 3종 키트를 API 없이 즉시 미리보기 |
-| AI 2단계 파이프라인 | `POST /api/transform` — ① 비전 분석(방 진단 + 아이템 4~6개 선별 + 맞춤 팁) → ② **멀티 이미지 레퍼런스 편집**(방 사진 + 실제 제품 사진 최대 5장을 한 번에 전달, 구조 유지·인테리어만 변경) |
+| AI 2단계 파이프라인 | `POST /api/transform` — ① 비전 분석(방 진단 + 아이템 4~8개 선별 + 맞춤 팁) → ② **멀티 이미지 레퍼런스 편집**(방 사진 + 실제 제품 사진 최대 5장을 한 번에 전달, 구조 유지·인테리어만 변경) → ②-B After 이미지에서 가구 핫스팟 좌표 추출 |
 | 추천 결과 화면 | 「현재 방 진단 & 배치 핵심 전략」 카드(항상 펼침) + 아이템 아코디언 카드(접힘: **52×52 제품 썸네일**·체크박스·배지·상품명·한 줄 요약·가격 / 펼침: **어디에 둘까**·**기대 효과**·구매하기) + 실시간 총 견적·남은 예산 계산 |
 | 데모 모드 | API 키가 없어도 사이트가 죽지 않음 — 안내 배너 + 샘플 분석 + 시뮬레이션 미리보기(무드별 필터, "데모 시뮬레이션" 배지) |
 | 라이트/다크 | 시스템 설정 자동 + 헤더의 해/달 버튼으로 수동 전환(저장됨) |
@@ -127,7 +128,8 @@ npm run dev                  # http://localhost:3000
       "placementTip": "…",   // 이 사진 기준 어디에 둘지
       "utilityNote": "…",    // 기대 효과
       "reason": "…",         // 한 줄 핵심 요약(선택 이유)
-      "rating": 4.8, "reviews": 421
+      "rating": 4.8, "reviews": 421,
+      "hotspot": { "x": 72.5, "y": 44.0 } // After 이미지 내 위치(0~100 %, 실패 시 기본 좌표)
     }
   ],
   "afterImage": "https://… 또는 data:image/…", // null 이면 클라이언트가 시뮬레이션
@@ -137,13 +139,16 @@ npm run dev                  # http://localhost:3000
 ```
 
 - **Step 1** (`src/lib/ai/analyze.ts`): 사진 + 예산·무드 + 해당 언어 상품 풀 요약(`buildPoolSummary`)을 Gemini/OpenAI 비전 모델에 전달 → JSON `{summary, existing[], problems[], strategy[], items[{id, placement_tip, utility_note, why}]}`.
-  - 결과 ID는 반드시 카탈로그에 존재하는 해당 지역 상품만 채택(`resolveRecommendations`), 4~6개·예산 이내로 보정(`fitToBudget`) — 넘치면 비싼 것부터 제외, 너무 적으면 키트로 대체.
+  - 결과 ID는 반드시 카탈로그에 존재하는 해당 지역 상품만 채택(`resolveRecommendations`), 4~8개·예산 이내로 보정(`fitToBudget`) — 넘치면 비싼 것부터 제외, 너무 적으면 키트로 대체.
+  - 합계가 목표 예산의 65% 미만이면 같은 언어/공간/무드 풀에서 고단가 핵심 가구를 중복 없이 추가합니다(`topUpToBudget`, 최대 8개·예산 이내·75% 이상 목표).
+  - 30만/50만 원($250/$500) 티어는 프롬프트에서 고단가 핵심 가구 1~3개를 우선 포함하고 총합 75~95%를 맞추도록 지시합니다.
 - **Step 2** (`src/lib/ai/image-edit.ts`): 선별 아이템·배치 팁·무드로 편집 프롬프트(`buildEditPrompt`)를 만들고, 실제 제품 사진 레퍼런스를 함께 보내 "창문·벽·카메라 구도 유지, 인테리어만 변경" After 이미지를 생성.
   - **멀티 이미지 레퍼런스**: `loadReferenceImages`(`src/lib/ai/reference-images.ts`)가 추천 아이템의 `imagePath` 중 실제 파일이 있는 것을 최대 5장까지 읽어 base64 로 첨부합니다. **이미지 1 = 유저 방 사진, 이미지 2..N = 실제 제품 사진**.
   - **Gemini** (`gemini-3.1-flash-image`): `contents[0].parts = [방 사진 inlineData, ...제품 사진 inlineData, 프롬프트]`.
   - **OpenAI** (`gpt-image-1` `/v1/images/edits`): `image[]` 멀티 파일 파라미터(방 사진 + 레퍼런스 제품 사진들) + `input_fidelity: high`.
   - **Fal.ai**: `fal-ai/flux-pro/kontext/multi`에 `image_urls: [방 사진, ...제품 사진]` 전달(`enhance_prompt: false`). 멀티 호출이 실패하면 같은 키로 단일 `fal-ai/flux-pro/kontext`(`image_url`, 레퍼런스 없는 기존 프롬프트)에 안전 폴백합니다.
   - 프롬프트에는 `Image 1 is the user's room (keep walls, windows, floor, camera angle unchanged). Reference Images 2..N are the exact products to place: [2] 상품명 — 배치 위치 ...` 형식과 "레퍼런스 사진의 배경·사람·로고는 무시하고 제품 자체만 참고" 규칙이 들어갑니다. 레퍼런스가 없으면 기존 단일 이미지 프롬프트 그대로 동작합니다.
+- **Step 2-B** (`src/lib/ai/hotspots.ts`): After 이미지 생성 직후 `gemini-3.5-flash-lite`(또는 OpenAI)로 After 이미지와 선정 아이템(`id`, `name`)을 넘겨 각 아이템의 실제 화면 위치 `{ id, x, y }`(0~100 %)를 경량 추출합니다. 실패하거나 데모/시뮬레이션 모드이면 `src/lib/hotspots.ts`의 공간·예산 티어·카테고리 기반 기본 좌표로 폴백합니다.
 - 어떤 단계가 실패해도 **200 + 데모 결과 + `notice` 코드**로 폴백해 화면이 깨지지 않습니다.
 
 ### `GET /api/config`
@@ -172,8 +177,10 @@ work/roomfit-web/
 │  │  ├─ RoomFitApp.tsx          # 상태·업로드·변환·언어·테마 오케스트레이션
 │  │  ├─ Header.tsx              # 로고 · KR 🇰🇷 / EN 🇺🇸 토글 · 다크모드 버튼
 │  │  ├─ Controls.tsx            # 공간/예산/무드 칩
-│  │  ├─ PhotoCard.tsx           # 사진 카드(슬라이더·드롭존·진행률·오류·CTA)
-│  │  ├─ CompareSlider.tsx       # Before/After 슬라이더 (확정 방향 사양)
+│  │  ├─ PhotoCard.tsx           # 사진 카드(슬라이더·드롭존·진행률·오류·CTA·입체 뷰어 버튼)
+│  │  ├─ CompareSlider.tsx       # Before/After 슬라이더 (확정 방향 사양, 클릭 시 뷰어 열기)
+│  │  ├─ RoomViewerModal.tsx     # 큰 화면 3D 입체 뷰어 · 가구 핫스팟 핀 · 상품 팝업
+│  │  ├─ PendingAnalysisCard.tsx # 업로드 후 변환 전/설정 변경 대기 안내 카드
 │  │  ├─ UploadDropzone.tsx      # 드래그&드롭 업로드 영역
 │  │  ├─ DemoBanner.tsx          # 데모 모드 안내 배너
 │  │  ├─ AnalysisCard.tsx        # 현재 방 진단 & 배치 핵심 전략 (항상 펼침)
@@ -186,7 +193,8 @@ work/roomfit-web/
 │     ├─ catalog.ts              # 카탈로그 조회·통화 포맷·판매처 배지·프롬프트용 풀 요약
 │     ├─ demo.ts                 # 데모/샘플 분석(진단·전략) + 키트 → 결과
 │     ├─ i18n.ts                 # 한·영 UI 문구 사전 (키 누락 시 TS가 잡음)
-│     ├─ recommend.ts            # AI 선택 → 카탈로그 병합 + 예산·개수 보정
+│     ├─ hotspots.ts             # 가구 핫스팟 기본 좌표(공간·예산·카테고리) · 폴백 유틸
+│     ├─ recommend.ts            # AI 선택 → 카탈로그 병합 + 예산·개수 보정 + 고예산대 보충
 │     ├─ image-client.ts         # 브라우저 캔버스 리사이즈·data URL 변환
 │     ├─ sim.ts                  # 데모 시뮬레이션 필터(무드별)
 │     ├─ samples.ts              # 샘플 이미지 경로
@@ -195,6 +203,7 @@ work/roomfit-web/
 │        ├─ providers.ts         # 공급자 선택·타임아웃·data URL 검증·JSON 파싱
 │        ├─ prompts.ts           # Step 1/2 프롬프트 + Gemini responseSchema
 │        ├─ analyze.ts           # Step 1 (Gemini / OpenAI 비전)
+│        ├─ hotspots.ts          # Step 2-B After 이미지 가구 핫스팟 좌표 추출
 │        ├─ reference-images.ts  # 실제 제품 사진 → base64 레퍼런스 로더 (최대 5장)
 │        └─ image-edit.ts        # Step 2 멀티 레퍼런스 편집 (Fal Kontext multi / Gemini / OpenAI image[])
 ├─ .env.example

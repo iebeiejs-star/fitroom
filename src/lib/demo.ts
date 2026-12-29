@@ -10,6 +10,7 @@ import {
   kitToRecommendedItems,
   roundMoney,
 } from "./catalog";
+import { applyFallbackHotspots } from "./hotspots";
 import type {
   Analysis,
   Lang,
@@ -299,7 +300,11 @@ export function buildDemoResult(
   mood: Mood,
 ): TransformResult {
   const kit = getKit(lang, space, budgetIdx, mood);
-  const items = kitToRecommendedItems(kit, lang);
+  const items = applyFallbackHotspots(
+    kitToRecommendedItems(kit, lang),
+    space,
+    budgetIdx,
+  );
   const budget = BUDGET_VALUES[lang][budgetIdx];
   const total = roundMoney(
     items.reduce((sum, item) => sum + item.price, 0) || kit.total,
