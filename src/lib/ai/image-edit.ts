@@ -5,12 +5,13 @@
  *   - 이미지 1 = 유저의 방 사진, 이미지 2..N = 추천 상품의 실제 제품 사진(최대 5장)
  *   - FAL_KEY        → Fal.ai FLUX Kontext Multi (fal-ai/flux-pro/kontext/multi, image_urls[])
  *                      실패 시 단일 이미지 엔드포인트(fal-ai/flux-pro/kontext)로 안전 폴백
- *   - GEMINI_API_KEY → Gemini image edit (gemini-2.5-flash-image) parts[방, ...제품, 프롬프트]
+ *   - GEMINI_API_KEY → Gemini image edit (기본 gemini-3.1-flash-image) parts[방, ...제품, 프롬프트]
  *   - OPENAI_API_KEY → OpenAI image edit (gpt-image-1, /v1/images/edits, image[] 멀티 파일)
  *   - 레퍼런스가 없으면 기존 단일 이미지 방식 그대로 동작
  */
 import {
   IMAGE_TIMEOUT_MS,
+  DEFAULT_GEMINI_IMAGE_MODEL,
   errorMessage,
   getFalKey,
   getGeminiApiKey,
@@ -181,7 +182,7 @@ async function runGeminiImageEdit(
 ): Promise<ImageEditOutput> {
   const key = getGeminiApiKey();
   const model =
-    (process.env.GEMINI_IMAGE_MODEL ?? "").trim() || "gemini-2.5-flash-image";
+    (process.env.GEMINI_IMAGE_MODEL ?? "").trim() || DEFAULT_GEMINI_IMAGE_MODEL;
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model,
   )}:generateContent`;

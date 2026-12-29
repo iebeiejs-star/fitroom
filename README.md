@@ -4,7 +4,7 @@
 > 사진을 올리고 예산·무드를 고르면 AI가 방을 진단해 **Before/After 이미지**와 **실제 구매 리스트(가격 · 배치 팁 · 효용성 · 구매 링크)** 를 만들어 줍니다.
 
 - **스택**: Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS v4
-- **언어/통화**: `KR 🇰🇷` (₩, 5만/15만/30만 원, 한국 상품 37종) · `EN 🇺🇸` ($40/$110/$220, 글로벌 상품 26종) — 헤더 토글로 즉시 전환
+- **언어/통화**: `KR 🇰🇷` (₩, 10만/30만/50만 원, 한국 상품 37종) · `EN 🇺🇸` ($100/$250/$500, 글로벌 상품 26종) — 헤더 토글로 즉시 전환
 - **데이터**: `src/data/curated-items.json` — 실제 후기·가성비 검증 상품 63종 + 미리 조합한 키트 36개(KR 18 · EN 18), 각 상품에 실제 제품 사진 `imagePath`(`/products/{id}.jpg`) 포함
 - **제품 레퍼런스 사진**: `public/products/` — 수집한 63종 실제 제품 이미지(640px JPEG)
 - **샘플 이미지**: `public/samples/` — 원룸 자취방 / 컴퓨터 책상 Before·After 8장
@@ -48,7 +48,7 @@ npm run dev                  # http://localhost:3000
 
 | 변수 | 용도 | 발급처 |
 | --- | --- | --- |
-| `GEMINI_API_KEY` | Step 1 비전 분석 (기본 모델 `gemini-2.5-flash`) + FAL_KEY가 없으면 Step 2 이미지 편집(`GEMINI_IMAGE_MODEL`, 기본 `gemini-2.5-flash-image`)도 담당 | https://aistudio.google.com/apikey (Google AI Studio, 무료 티어 있음) |
+| `GEMINI_API_KEY` | Step 1 비전 분석 (기본 모델 `gemini-3.5-flash-lite`) + FAL_KEY가 없으면 Step 2 이미지 편집(`GEMINI_IMAGE_MODEL`, 기본 `gemini-3.1-flash-image`)도 담당 | https://aistudio.google.com/apikey (Google AI Studio, 무료 티어 있음) |
 | `OPENAI_API_KEY` | Step 1 비전 분석 대체 (`OPENAI_MODEL`, 기본 `gpt-4o-mini`) + Step 2 대체(`OPENAI_IMAGE_MODEL`, 기본 `gpt-image-1`) | https://platform.openai.com/api-keys |
 | `FAL_KEY` | Step 2 이미지 편집 — FLUX Kontext 멀티 레퍼런스 (`FAL_MULTI_MODEL`, 기본 `fal-ai/flux-pro/kontext/multi`) · 실패 시 단일 `FAL_MODEL`(기본 `fal-ai/flux-pro/kontext`)로 폴백 | https://fal.ai/dashboard/keys |
 
@@ -101,7 +101,7 @@ npm run dev                  # http://localhost:3000
   "image": "data:image/jpeg;base64,/9j/4AAQ...", // 브라우저에서 리사이즈된 사진 (png/jpeg/webp)
   "lang": "ko",              // "ko" | "en"
   "space": "room",           // "room" | "desk"
-  "budgetIdx": 1,            // 0 | 1 | 2  → ko: 5만/15만/30만 원, en: $40/$110/$220
+  "budgetIdx": 1,            // 0 | 1 | 2  → ko: 10만/30만/50만 원, en: $100/$250/$500
   "mood": "minimal"          // "warm" | "minimal" | "desk"
 }
 ```
@@ -140,7 +140,7 @@ npm run dev                  # http://localhost:3000
   - 결과 ID는 반드시 카탈로그에 존재하는 해당 지역 상품만 채택(`resolveRecommendations`), 4~6개·예산 이내로 보정(`fitToBudget`) — 넘치면 비싼 것부터 제외, 너무 적으면 키트로 대체.
 - **Step 2** (`src/lib/ai/image-edit.ts`): 선별 아이템·배치 팁·무드로 편집 프롬프트(`buildEditPrompt`)를 만들고, 실제 제품 사진 레퍼런스를 함께 보내 "창문·벽·카메라 구도 유지, 인테리어만 변경" After 이미지를 생성.
   - **멀티 이미지 레퍼런스**: `loadReferenceImages`(`src/lib/ai/reference-images.ts`)가 추천 아이템의 `imagePath` 중 실제 파일이 있는 것을 최대 5장까지 읽어 base64 로 첨부합니다. **이미지 1 = 유저 방 사진, 이미지 2..N = 실제 제품 사진**.
-  - **Gemini** (`gemini-2.5-flash-image`): `contents[0].parts = [방 사진 inlineData, ...제품 사진 inlineData, 프롬프트]`.
+  - **Gemini** (`gemini-3.1-flash-image`): `contents[0].parts = [방 사진 inlineData, ...제품 사진 inlineData, 프롬프트]`.
   - **OpenAI** (`gpt-image-1` `/v1/images/edits`): `image[]` 멀티 파일 파라미터(방 사진 + 레퍼런스 제품 사진들) + `input_fidelity: high`.
   - **Fal.ai**: `fal-ai/flux-pro/kontext/multi`에 `image_urls: [방 사진, ...제품 사진]` 전달(`enhance_prompt: false`). 멀티 호출이 실패하면 같은 키로 단일 `fal-ai/flux-pro/kontext`(`image_url`, 레퍼런스 없는 기존 프롬프트)에 안전 폴백합니다.
   - 프롬프트에는 `Image 1 is the user's room (keep walls, windows, floor, camera angle unchanged). Reference Images 2..N are the exact products to place: [2] 상품명 — 배치 위치 ...` 형식과 "레퍼런스 사진의 배경·사람·로고는 무시하고 제품 자체만 참고" 규칙이 들어갑니다. 레퍼런스가 없으면 기존 단일 이미지 프롬프트 그대로 동작합니다.
@@ -158,7 +158,7 @@ npm run dev                  # http://localhost:3000
 ```
 work/roomfit-web/
 ├─ public/products/              # 실제 제품 레퍼런스 사진 63종 ({id}.jpg, 640px JPEG)
-├─ public/samples/               # 샘플 Before/After 8장 (원룸·책상 × 5/15/30만)
+├─ public/samples/               # 샘플 Before/After 8장 (원룸·책상 × 10/30/50만)
 ├─ src/
 │  ├─ app/
 │  │  ├─ layout.tsx              # 메타데이터·Pretendard·테마 초기화 스크립트
@@ -236,7 +236,7 @@ const synced = applyOffersToRecommended(recommendedItems, offers, "ko");
 
 | 증상 | 확인할 것 |
 | --- | --- |
-| 업로드 후 "AI 분석 호출에 실패…" | `.env.local` 의 키 오타·잔액/쿼터 · 모델명(`GEMINI_MODEL`, `OPENAI_MODEL`)을 확인하고 다시 시도 |
+| 업로드 후 "분석 요청에 실패…" | `.env.local` 의 키 오타·잔액/쿼터 · 모델명(`GEMINI_MODEL`, `OPENAI_MODEL`)을 확인하고 다시 시도. 신규 Gemini 키는 `gemini-2.5-*` 모델이 404(no longer available)를 반환하므로 기본값(`gemini-3.5-flash-lite` / `gemini-3.1-flash-image`)을 사용하세요 |
 | 분석은 되는데 After 가 시뮬레이션 | `FAL_KEY` 또는 이미지 모델 키(`GEMINI_IMAGE_MODEL`/`OPENAI_IMAGE_MODEL`) 확인. `notice: "no-image-key" \| "image-failed"` |
 | 항상 데모 배너가 보임 | `.env.local` 을 바꾼 뒤 `npm run dev`(또는 Vercel 재배포)를 다시 시작해야 환경변수가 반영됩니다 |
 | 슬라이더가 안 움직임 | 사진이 아직 변환 전이면 After 레이어가 없어 슬라이더가 비활성(자동 안내 문구) 상태입니다 — 샘플을 선택하거나 사진을 변환해 주세요 |

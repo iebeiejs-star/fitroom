@@ -1,8 +1,8 @@
 /**
  * AI 공급자 선택 · 환경변수 · 공통 유틸
  *
- * Step 1 (비전 분석) : GEMINI_API_KEY → gemini  /  OPENAI_API_KEY → openai  (auto: gemini 우선)
- * Step 2 (이미지 편집): FAL_KEY → fal (FLUX Kontext)  /  GEMINI_API_KEY → gemini image  /  OPENAI_API_KEY → openai image
+ * Step 1 (비전 분석) : GEMINI_API_KEY → gemini (기본 gemini-3.5-flash-lite)  /  OPENAI_API_KEY → openai  (auto: gemini 우선)
+ * Step 2 (이미지 편집): FAL_KEY → fal (FLUX Kontext)  /  GEMINI_API_KEY → gemini image (기본 gemini-3.1-flash-image)  /  OPENAI_API_KEY → openai image
  * ANALYSIS_PROVIDER / IMAGE_PROVIDER 로 강제 지정 가능. 키가 없으면 각각 null → 데모 폴백.
  */
 
@@ -24,6 +24,10 @@ export interface ParsedImage {
 
 export const ANALYSIS_TIMEOUT_MS = 25_000;
 export const IMAGE_TIMEOUT_MS = 40_000;
+
+/** Gemini 최신 모델 기본값 — 신규 API 키에서 gemini-2.5 계열은 404(no longer available)를 반환해 교체 */
+export const DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite";
+export const DEFAULT_GEMINI_IMAGE_MODEL = "gemini-3.1-flash-image";
 
 /** data:image/(png|jpeg|webp);base64,... 만 허용 */
 const DATA_URL_RE = /^data:(image\/(?:png|jpe?g|webp));base64,([A-Za-z0-9+/=\s]+)$/;

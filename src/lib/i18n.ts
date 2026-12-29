@@ -114,12 +114,12 @@ const ko: Dict = {
   themeToLight: "라이트 모드로 전환",
   langAria: "언어 선택",
 
-  heroBadge: "AI Room Makeover · 예산 맞춤 견적",
+  heroBadge: "Interior Styling · 예산 맞춤 견적",
   heroSub:
-    "방·책상 사진 한 장을 올리고 예산과 무드를 고르면, AI가 방을 진단해 Before/After 이미지와 실제 구매 리스트(가격·배치 팁·구매 링크)를 만들어 드려요.",
+    "방·책상 사진 한 장을 올리고 예산과 무드를 고르면, 공간을 분석해 Before/After 이미지와 실제 구매 리스트(가격·배치 팁·구매 링크)를 만들어 드려요.",
   heroPoint1: "실제 상품 DB · KR 37종 / EN 26종",
-  heroPoint2: "5만 · 15만 · 30만 원 (또는 $40 · $110 · $220)",
-  heroPoint3: "창문·벽·구도는 그대로, 인테리어만 AI 변환",
+  heroPoint2: "10만 · 30만 · 50만 원 (또는 $100 · $250 · $500)",
+  heroPoint3: "창문·벽·구도는 그대로, 인테리어만 스타일링",
 
   controlsAria: "공간·예산·무드 선택",
   labelSpace: "공간",
@@ -142,7 +142,7 @@ const ko: Dict = {
   before: "Before",
   after: "After",
   capAfterSample: "After 예시",
-  capAfterLive: "After · AI 변환 결과",
+  capAfterLive: "After · 스타일링 결과",
   capAfterSim: "After · 시뮬레이션",
   capOwnPending: "내 사진 · 아직 변환 전",
   sampleNote:
@@ -150,7 +150,7 @@ const ko: Dict = {
   compareHint: "← Before · After →",
   compareAria:
     "Before와 After 비교 슬라이더 — 오른쪽으로 밀면 After가 펼쳐지고 왼쪽으로 밀면 Before가 보입니다",
-  compareSoloHint: "AI 변환 후 여기에 After가 표시돼요",
+  compareSoloHint: "스타일링 후 여기에 After가 표시돼요",
   sliderSimBadge: "데모 시뮬레이션",
 
   dropTitle: "사진을 여기로 끌어다 놓으세요",
@@ -161,16 +161,16 @@ const ko: Dict = {
   dragActive: "여기에 놓으면 바로 올라가요!",
 
   replacePhoto: "다른 사진",
-  ctaTransform: "AI 변환 시작",
+  ctaTransform: "스타일링 시작",
   ctaRetransform: "새 설정으로 다시 변환",
-  ctaSampleTest: "이 샘플로 AI 변환 테스트",
+  ctaSampleTest: "이 샘플로 스타일링 테스트",
   ctaDemoSim: "변환 시뮬레이션 보기",
 
-  busyAnalyze: "AI가 방 사진을 분석하고 있어요…",
+  busyAnalyze: "방 사진을 분석하고 있어요…",
   busyRender: "After 이미지를 만들고 있어요…",
   busySub: "보통 20~60초 걸려요. 이 화면을 닫지 마세요.",
   staleHint:
-    "설정이 바뀌어 예시 구성으로 다시 계산했어요. AI 변환을 다시 실행하면 새 설정으로 만들어 드려요.",
+    "설정이 바뀌어 예시 구성으로 다시 계산했어요. 스타일링을 다시 실행하면 새 설정으로 만들어 드려요.",
 
   errorTitle: "변환에 실패했어요",
   retry: "다시 시도",
@@ -180,15 +180,15 @@ const ko: Dict = {
 
   demoTitleNoKey: "데모 모드로 실행 중이에요",
   demoBodyNoKey:
-    "지금은 미리 준비한 샘플 데이터로 체험 중이에요. .env.local 에 GEMINI_API_KEY(또는 OPENAI_API_KEY)를 넣으면 내 방 사진을 실제로 AI가 분석하고 After 이미지까지 만들어 드려요.",
-  demoTitleNoImage: "AI 분석은 연결됨 · 이미지 변환은 데모",
+    "지금은 미리 준비한 샘플 데이터로 체험 중이에요. .env.local 에 GEMINI_API_KEY(또는 OPENAI_API_KEY)를 넣으면 내 방 사진을 실제로 분석하고 After 이미지까지 만들어 드려요.",
+  demoTitleNoImage: "공간 분석은 연결됨 · 이미지 변환은 데모",
   demoBodyNoImage:
-    "텍스트 분석과 아이템 선별은 실제 AI가 하고 있어요. FAL_KEY 또는 GEMINI_API_KEY(이미지 모델)를 추가하면 After 사진도 실제로 생성됩니다.",
+    "텍스트 분석과 아이템 선별은 실제 모델이 하고 있어요. FAL_KEY 또는 GEMINI_API_KEY(이미지 모델)를 추가하면 After 사진도 실제로 생성됩니다.",
   demoReadmeNote: "키 발급처와 설정법은 README.md 참고",
   dismiss: "안내 닫기",
 
-  analysisTitle: "현재 방 진단 & 배치 핵심 전략",
-  tagAi: "AI 분석",
+  analysisTitle: "공간 진단 & 배치 전략",
+  tagAi: "공간 분석",
   tagSample: "샘플 분석",
   tagDemo: "데모 분석 예시",
   lblExisting: "지금 방에 있는 것",
@@ -215,13 +215,13 @@ const ko: Dict = {
     "구매 링크는 각 판매처의 상품 페이지로 바로 연결되며, 일부 링크는 향후 제휴 링크로 교체될 수 있어요.",
 
   howTitle: "어떻게 동작하나요?",
-  howSub: "사진 한 장에서 구매 리스트까지, 2단계 AI 파이프라인으로 처리해요.",
+  howSub: "사진 한 장에서 구매 리스트까지, 2단계 스타일링 과정으로 처리해요.",
   howStep1Title: "사진 한 장 올리기",
   howStep1Body:
     "내 방·책상 사진을 끌어다 놓거나 파일을 고르면 브라우저에서 자동으로 리사이즈돼요. 아래 샘플로 먼저 체험해 봐도 좋아요.",
   howStep2Title: "예산·무드 고르기",
   howStep2Body:
-    "예산 3단계와 무드 3종을 고르면 AI가 방 사진을 진단하고, 그 구조에 맞는 핵심 아이템 4~6개를 예산 안에서 선별해요.",
+    "예산 3단계와 무드 3종을 고르면 방 사진을 분석해 진단하고, 그 구조에 맞는 핵심 아이템 4~6개를 예산 안에서 선별해요.",
   howStep3Title: "Before/After 비교 & 구매",
   howStep3Body:
     "창문·벽·구도는 그대로 두고 인테리어만 바뀐 After를 슬라이더로 비교하고, 체크박스로 총 견적을 조절한 뒤 바로 구매하세요.",
@@ -233,13 +233,13 @@ const ko: Dict = {
 
   notices: {
     "demo-no-key":
-      "데모 모드예요 — .env.local 에 GEMINI_API_KEY(또는 OPENAI_API_KEY)를 넣으면 실제 사진으로 AI 분석·변환이 동작합니다.",
+      "데모 모드예요 — .env.local 에 GEMINI_API_KEY(또는 OPENAI_API_KEY)를 넣으면 실제 사진으로 공간 분석·스타일링이 동작합니다.",
     "no-image-key":
-      "AI 분석은 끝났어요. 이미지 변환 키(FAL_KEY 또는 GEMINI_API_KEY)가 없어 After 사진은 시뮬레이션으로 보여드려요.",
+      "공간 분석은 끝났어요. 이미지 변환 키(FAL_KEY 또는 GEMINI_API_KEY)가 없어 After 사진은 시뮬레이션으로 보여드려요.",
     "image-failed":
       "After 이미지 생성에 실패해 시뮬레이션으로 대신 보여드려요. 잠시 후 다시 시도해 주세요.",
     "analysis-failed":
-      "AI 분석 호출에 실패해 데모 분석으로 대신 보여드려요. 잠시 후 다시 시도해 주세요.",
+      "분석 요청에 실패해 데모 분석으로 대신 보여드려요. 잠시 후 다시 시도해 주세요.",
   },
 };
 
@@ -249,11 +249,11 @@ const en: Dict = {
   themeToLight: "Switch to light mode",
   langAria: "Language",
 
-  heroBadge: "AI Room Makeover · Budget-fit shopping list",
+  heroBadge: "Interior Styling · Budget-fit shopping list",
   heroSub:
-    "Upload one photo of your room or desk, pick a budget and a mood, and AI diagnoses the space — returning a Before/After image plus a real shopping list with prices, placement tips and buy links.",
+    "Upload one photo of your room or desk, pick a budget and a mood, and we diagnose the space — returning a Before/After image plus a real shopping list with prices, placement tips and buy links.",
   heroPoint1: "Real product DB · 37 KR / 26 EN items",
-  heroPoint2: "$40 · $110 · $220 (or ₩50k · ₩150k · ₩300k)",
+  heroPoint2: "$100 · $250 · $500 (or ₩100k · ₩300k · ₩500k)",
   heroPoint3: "Same window, walls & camera angle — only the interior changes",
 
   controlsAria: "Choose space, budget and mood",
@@ -277,7 +277,7 @@ const en: Dict = {
   before: "Before",
   after: "After",
   capAfterSample: "After preview",
-  capAfterLive: "After · AI result",
+  capAfterLive: "After · styled result",
   capAfterSim: "After · simulation",
   capOwnPending: "Your photo · not transformed yet",
   sampleNote:
@@ -285,7 +285,7 @@ const en: Dict = {
   compareHint: "← Before · After →",
   compareAria:
     "Before and After comparison slider — slide right to reveal After, slide left to see Before",
-  compareSoloHint: "Your After image appears here after the AI transform",
+  compareSoloHint: "Your After image appears here after styling",
   sliderSimBadge: "Demo simulation",
 
   dropTitle: "Drop your photo here",
@@ -296,16 +296,16 @@ const en: Dict = {
   dragActive: "Drop it right here!",
 
   replacePhoto: "Change photo",
-  ctaTransform: "Transform with AI",
+  ctaTransform: "Start styling",
   ctaRetransform: "Re-run with new settings",
-  ctaSampleTest: "Test AI transform on this sample",
+  ctaSampleTest: "Test styling on this sample",
   ctaDemoSim: "Run demo transform",
 
-  busyAnalyze: "AI is analysing your room…",
+  busyAnalyze: "Analysing your space…",
   busyRender: "Rendering your After image…",
   busySub: "Usually takes 20–60 seconds. Please keep this tab open.",
   staleHint:
-    "Settings changed, so the preview was recalculated. Run the AI transform again to build the new setup.",
+    "Settings changed, so the preview was recalculated. Run the styling again to build the new setup.",
 
   errorTitle: "Transform failed",
   retry: "Try again",
@@ -316,14 +316,14 @@ const en: Dict = {
   demoTitleNoKey: "You're running in demo mode",
   demoBodyNoKey:
     "You're exploring with prepared sample data. Add GEMINI_API_KEY (or OPENAI_API_KEY) to .env.local and RoomFit will analyse your own photo and generate a real After image.",
-  demoTitleNoImage: "AI analysis is live · image edit is demo",
+  demoTitleNoImage: "Space analysis is live · image styling is demo",
   demoBodyNoImage:
-    "Text analysis and item selection are done by real AI. Add FAL_KEY or a GEMINI_API_KEY image model to generate real After photos too.",
+    "Text analysis and item selection are done by the live model. Add FAL_KEY or a GEMINI_API_KEY image model to generate real After photos too.",
   demoReadmeNote: "See README.md for API keys and setup",
   dismiss: "Dismiss",
 
-  analysisTitle: "Room diagnosis & layout strategy",
-  tagAi: "AI analysis",
+  analysisTitle: "Space diagnosis & layout plan",
+  tagAi: "Space analysis",
   tagSample: "Sample analysis",
   tagDemo: "Demo analysis",
   lblExisting: "Already in the room",
@@ -350,13 +350,13 @@ const en: Dict = {
     "Buy links go straight to each retailer's product page; some links may become affiliate links later.",
 
   howTitle: "How it works",
-  howSub: "From one photo to a checkout-ready list, handled by a two-step AI pipeline.",
+  howSub: "From one photo to a checkout-ready list, handled in two styling steps.",
   howStep1Title: "Upload one photo",
   howStep1Body:
     "Drag in a photo of your room or desk (or pick a file) — it's resized right in your browser. You can also start with the samples below.",
   howStep2Title: "Pick budget & mood",
   howStep2Body:
-    "Choose one of three budget tiers and three moods. AI diagnoses the photo and selects 4–6 key items that fit your room and stay inside the budget.",
+    "Choose one of three budget tiers and three moods. We diagnose the photo and select 4–6 key items that fit your room and stay inside the budget.",
   howStep3Title: "Compare & shop",
   howStep3Body:
     "Slide between Before and After to see the same window, walls and angle with a new interior, tick items to adjust the total, then buy in one tap.",
@@ -373,7 +373,7 @@ const en: Dict = {
     "image-failed":
       "Image generation failed, so we're showing a simulated preview instead. Please try again in a moment.",
     "analysis-failed":
-      "The AI analysis call failed, so we're showing the demo analysis instead. Please try again shortly.",
+      "The analysis request failed, so we're showing the demo analysis instead. Please try again shortly.",
   },
 };
 

@@ -33,14 +33,14 @@
       },
       "budgets": {
         "KR": [
-          50000,
-          150000,
-          300000
+          100000,
+          300000,
+          500000
         ],
         "EN": [
-          40,
-          110,
-          220
+          100,
+          250,
+          500
         ]
       },
       "categories": {
@@ -140,8 +140,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/raskog-trolley-white-20586788/",
@@ -186,8 +186,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/nissafors-trolley-white-90465735/",
@@ -230,9 +230,9 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/lack-side-table-white-10449909",
@@ -276,8 +276,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/kallax-shelving-unit-white-70351886",
@@ -322,8 +322,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/eket-cabinet-white-stained-oak-effect-30428840",
@@ -368,8 +368,8 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/mulig-clothes-rack-white-80179433/",
@@ -412,7 +412,7 @@
           "minimal"
         ],
         "budget": [
-          "300000"
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/alex-drawer-unit-white-40473549/",
@@ -456,9 +456,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/elloven-monitor-stand-with-drawer-white-80474783/",
@@ -503,7 +503,7 @@
           "desk"
         ],
         "budget": [
-          "300000"
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/trotten-desk-white-s39621918/",
@@ -548,9 +548,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/lampan-table-lamp-white-10284244",
@@ -593,8 +593,8 @@
           "warm"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/taernaby-table-lamp-dimmable-dark-yellow-10577690/",
@@ -639,9 +639,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.ikea.com/kr/ko/p/signum-cable-trunking-horizontal-silver-colour-10200254/",
@@ -686,9 +686,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1047256",
@@ -733,9 +733,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1017170",
@@ -780,9 +780,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1054116",
@@ -827,9 +827,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067838",
@@ -874,9 +874,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1039632",
@@ -919,9 +919,9 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/15252",
@@ -964,8 +964,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/489858",
@@ -1008,8 +1008,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/2370041",
@@ -1052,8 +1052,8 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://store.ohou.se/brands/211?categoryId=18120003",
@@ -1096,8 +1096,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/767440",
@@ -1140,7 +1140,7 @@
           "minimal"
         ],
         "budget": [
-          "300000"
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/883616",
@@ -1183,8 +1183,8 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://store.ohou.se/goods/1664236",
@@ -1227,8 +1227,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/540903",
@@ -1271,8 +1271,8 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://store.ohou.se/goods/2167485",
@@ -1315,8 +1315,8 @@
           "minimal"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/72293",
@@ -1360,9 +1360,9 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://store.ohou.se/goods/756640",
@@ -1407,8 +1407,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%96%B4%EC%8A%A4%204%EC%84%B8%EB%8C%80%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EC%A1%B0%EB%AA%85%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94",
@@ -1451,9 +1451,9 @@
           "minimal"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EC%9A%B0%EB%93%9C%EC%9B%B0%20%EC%84%9C%EB%9E%8D%ED%98%95%20%EB%AA%A8%EB%8B%88%ED%84%B0%EB%B0%9B%EC%B9%A8%EB%8C%80%20MT-10",
@@ -1498,9 +1498,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EC%95%BC%EC%8A%A4%ED%8A%B8%20%EA%B0%80%EC%A3%BD%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%A7%A4%ED%8A%B8",
@@ -1545,8 +1545,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EB%A3%A8%EB%B9%84%EC%95%84%EB%A5%B4%20%EB%8C%80%ED%98%95%20%EA%B0%80%EC%A3%BD%20%EB%8D%B0%EC%8A%A4%ED%81%AC%EB%A7%A4%ED%8A%B8",
@@ -1589,8 +1589,8 @@
           "desk"
         ],
         "budget": [
-          "150000",
-          "300000"
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EC%B9%B4%EB%A9%9C%EB%A7%88%EC%9A%B4%ED%8A%B8%20CA1",
@@ -1633,9 +1633,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EC%9B%90%EA%B7%B8%EB%A6%AC%EB%93%9C%20RGB%20LED%20%EC%8A%A4%ED%8A%B8%EB%A6%BD%205m",
@@ -1680,9 +1680,9 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000",
-          "300000"
+          "100000",
+          "300000",
+          "500000"
         ]
       },
       "url": "https://www.coupang.com/np/search?q=%EB%AF%B8%EC%8A%A4%EB%AA%A8%EB%84%A4%20%EB%AF%B8%EB%8B%88%20%EC%9D%B8%EC%A1%B0%20%EC%A1%B0%ED%99%94%20%EA%BD%83%ED%99%94%EB%B6%84",
@@ -1725,8 +1725,8 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://www.aliexpress.com/w/wholesale-baseus-monitor-light-bar.html",
@@ -1769,8 +1769,8 @@
           "desk"
         ],
         "budget": [
-          "50000",
-          "150000"
+          "100000",
+          "300000"
         ]
       },
       "url": "https://www.aliexpress.com/w/wholesale-30cm-led-monitor-light-bar.html",
@@ -1815,8 +1815,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/raskog-utility-cart-white-30586783/",
@@ -1861,8 +1861,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/nissafors-utility-cart-black-20399777/",
@@ -1906,8 +1906,8 @@
           "minimal"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/lack-side-table-white-30449908",
@@ -1952,8 +1952,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-white-20631639",
@@ -1998,8 +1998,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/eket-cabinet-white-70332124",
@@ -2044,9 +2044,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/mulig-clothes-rack-white-60179434/",
@@ -2089,8 +2089,8 @@
           "warm"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/taernaby-table-lamp-dimmable-anthracite-00323887",
@@ -2134,9 +2134,9 @@
           "minimal"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/fado-table-lamp-white-70096377",
@@ -2180,8 +2180,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.ikea.com/us/en/p/foersaesong-cable-management-tray-white-00573188",
@@ -2226,8 +2226,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/dp/B07Q5VNZR1",
@@ -2272,7 +2272,7 @@
           "desk"
         ],
         "budget": [
-          "220"
+          "500"
         ]
       },
       "url": "https://www.amazon.com/dp/B0DMFBXWHZ",
@@ -2317,8 +2317,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/Amazon-Basics-Collapsible-Storage-Organizer/dp/B0711RQMNF",
@@ -2363,8 +2363,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/s?k=Kitsure+Shoe+Rack+3+Tier+27.5",
@@ -2409,9 +2409,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/dp/B082F5CMGG",
@@ -2456,9 +2456,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/KNODEL-Computer-Protecor-Desktop-Writing/dp/B07JW4ZJ3M",
@@ -2503,8 +2503,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/s?k=Baseus+i-Wok+monitor+light+bar",
@@ -2547,9 +2547,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/clp/B0991Q94KP",
@@ -2594,9 +2594,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/clp/B0BZ3GHM8N",
@@ -2639,9 +2639,9 @@
           "minimal"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/OWENIE-Curtains-Length-Panels-Bedroom/dp/B0B3544GYM",
@@ -2684,9 +2684,9 @@
           "minimal"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/s?k=Bedsure+Queen+Comforter+Set+Prewashed+Beige",
@@ -2729,8 +2729,8 @@
           "minimal"
         ],
         "budget": [
-          "40",
-          "110"
+          "100",
+          "250"
         ]
       },
       "url": "https://www.amazon.com/Utopia-Bedding-Piece-Comforter-Pillow/dp/B09NC7GLRN",
@@ -2773,8 +2773,8 @@
           "minimal"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/GENIMO-Machine-Washable-Lightweight-Chenille/dp/B0CTQT3FFS",
@@ -2819,9 +2819,9 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.amazon.com/Afcvkc-Artificial-Realistic-Farmhouse-Green-Type/dp/B0FQP68B9H",
@@ -2865,9 +2865,9 @@
           "minimal"
         ],
         "budget": [
-          "40",
-          "110",
-          "220"
+          "100",
+          "250",
+          "500"
         ]
       },
       "url": "https://www.etsy.com/search?q=minimalist+wall+art+print+set+of+2+digital+download",
@@ -2910,8 +2910,8 @@
           "desk"
         ],
         "budget": [
-          "40",
-          "110"
+          "100",
+          "250"
         ]
       },
       "url": "https://www.aliexpress.com/w/wholesale-30cm-led-monitor-light-bar.html",
@@ -2954,8 +2954,8 @@
           "desk"
         ],
         "budget": [
-          "110",
-          "220"
+          "250",
+          "500"
         ]
       },
       "url": "https://www.aliexpress.com/w/wholesale-baseus-monitor-light-bar.html",
@@ -2967,29 +2967,15 @@
   ],
   "kits": {
     "KR": {
-      "room:50000:warm": {
-        "key": "room:50000:warm",
+      "room:100000:warm": {
+        "key": "room:100000:warm",
         "region": "KR",
         "space": "room",
-        "budget": 50000,
+        "budget": 100000,
         "mood": "warm",
         "currency": "KRW",
-        "item_count": 5,
+        "item_count": 10,
         "items": [
-          {
-            "id": "kr-ikea-lampan",
-            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
-            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
-            "price": 8900,
-            "price_display": "₩8,900"
-          },
-          {
-            "id": "kr-daiso-crystal-lamp",
-            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
-            "name_en": "Daiso crystal touch table mood lamp",
-            "price": 5000,
-            "price_display": "₩5,000"
-          },
           {
             "id": "kr-ohou-priel-bedding",
             "name_ko": "쁘리엘르 퐁신퐁신 유어메이트 워싱 차렵이불 올인원 풀세트 (17컬러)",
@@ -3005,32 +2991,6 @@
             "price_display": "₩8,900"
           },
           {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          }
-        ],
-        "total": 49700,
-        "remaining": 300,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩49,700",
-        "remaining_display": "₩300",
-        "rationale_ko": "8,900원 람판과 5,000원 크리스탈 무드등으로 웜톤 조명을 깔고, 24,900원 풀세트 침구+8,900원 러그로 침대 주변을 채운 뒤 2,000원 바구니로 잡화를 숨기는 — 5만 원 안에 '웜톤 완성'이 가능한 최소 구성.",
-        "rationale_en": "Two sub-₩10k lamps set the warm glow, a ₩24,900 bedding set and ₩8,900 rug cover the bed zone, and a ₩2,000 basket hides clutter — the minimum kit that completes a warm room under ₩50k."
-      },
-      "room:50000:minimal": {
-        "key": "room:50000:minimal",
-        "region": "KR",
-        "space": "room",
-        "budget": 50000,
-        "mood": "minimal",
-        "currency": "KRW",
-        "item_count": 5,
-        "items": [
-          {
             "id": "kr-ikea-lampan",
             "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
             "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
@@ -3038,126 +2998,11 @@
             "price_display": "₩8,900"
           },
           {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-ohou-priel-bedding",
-            "name_ko": "쁘리엘르 퐁신퐁신 유어메이트 워싱 차렵이불 올인원 풀세트 (17컬러)",
-            "name_en": "Prielle Your Mate washed comforter all-in-one full set (17 colours)",
-            "price": 24900,
-            "price_display": "₩24,900"
-          },
-          {
-            "id": "kr-ohou-allthat-sheer",
-            "name_ko": "올댓하우스 무타공 비침없는 국산 도톰 쉬폰 가리개커튼 (화이트)",
-            "name_en": "All That House no-drill opaque thick sheer curtain panel (white)",
-            "price": 9900,
-            "price_display": "₩9,900"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          }
-        ],
-        "total": 48700,
-        "remaining": 1300,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩48,700",
-        "remaining_display": "₩1,300",
-        "rationale_ko": "화이트 람판+3,000원 터치등, 9,900원 무타공 흰 쉬폰, 화이트 침구로 톤을 전부 흰색 계열로 통일 — 벽에 못 박지 않아도 미니멀 원룸이 완성된다.",
-        "rationale_en": "White LAMPAN + ₩3,000 touch light + ₩9,900 no-drill white sheer + white bedding: every tone pulled to white, with zero holes in the wall."
-      },
-      "room:50000:desk": {
-        "key": "room:50000:desk",
-        "region": "KR",
-        "space": "room",
-        "budget": 50000,
-        "mood": "desk",
-        "currency": "KRW",
-        "item_count": 5,
-        "items": [
-          {
-            "id": "kr-coupang-wongrid-rgb",
-            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
-            "name_en": "Wongrid RGB LED strip 5 m USB",
-            "price": 9900,
-            "price_display": "₩9,900"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-ikea-lampan",
-            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
-            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
-            "price": 8900,
-            "price_display": "₩8,900"
-          },
-          {
-            "id": "kr-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트)",
-            "name_en": "IKEA MULIG clothes rack 99×152 cm (white)",
-            "price": 15000,
-            "price_display": "₩15,000"
-          }
-        ],
-        "total": 46500,
-        "remaining": 3500,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩46,500",
-        "remaining_display": "₩3,500",
-        "rationale_ko": "9,900원 RGB 스트립·9,700원 데스크매트·3,000원 멀티탭 정리함으로 책상존을 먼저 잡고, 8,900원 람판과 15,000원 행거로 조명·옷 수납까지 — 5만 원으로 방 전체 동선이 생긴다.",
-        "rationale_en": "RGB strip, desk mat and a ₩3,000 cable box set up the desk zone first; LAMPAN and a ₩15,000 clothes rack cover light and clothing — the whole room works for ₩50k."
-      },
-      "room:150000:warm": {
-        "key": "room:150000:warm",
-        "region": "KR",
-        "space": "room",
-        "budget": 150000,
-        "mood": "warm",
-        "currency": "KRW",
-        "item_count": 6,
-        "items": [
-          {
-            "id": "kr-ikea-tarnaby",
-            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (다크옐로)",
-            "name_en": "IKEA TÄRNABY dimmable table lamp (dark yellow)",
-            "price": 29900,
-            "price_display": "₩29,900"
-          },
-          {
-            "id": "kr-ohou-mercy-rug",
-            "name_ko": "메르시데코 터치미 먼지없는 사계절 극세사 단모 러그 100×150cm",
-            "name_en": "Mercy Deco Touchmi dust-free low-pile rug 100×150 cm",
-            "price": 19800,
-            "price_display": "₩19,800"
-          },
-          {
-            "id": "kr-ohou-mattila-bedding",
-            "name_ko": "마틸라 빌리호텔 국내생산 먼지없는 사계절 차렵이불세트 (SS)",
-            "name_en": "Mattila Billy Hotel dust-free all-season comforter set (SS)",
-            "price": 36900,
-            "price_display": "₩36,900"
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
           },
           {
             "id": "kr-ohou-allthat-sheer",
@@ -3174,58 +3019,58 @@
             "price_display": "₩7,900"
           },
           {
-            "id": "kr-ikea-nissafors",
-            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
-            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
-            "price": 34900,
-            "price_display": "₩34,900"
+            "id": "kr-ikea-lack-55",
+            "name_ko": "이케아 LACK 라크 보조테이블 55×55cm (화이트)",
+            "name_en": "IKEA LACK side table 55×55 cm (white)",
+            "price": 15900,
+            "price_display": "₩15,900"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
           }
         ],
-        "total": 139300,
-        "remaining": 10700,
+        "total": 97960,
+        "remaining": 2040,
         "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩139,300",
-        "remaining_display": "₩10,700",
-        "rationale_ko": "테르나뷔 무드등·2만 원대 극세사 러그·3.7만 원 호텔 침구·무타공 쉬폰(압축봉 포함)으로 웜톤을 채우고, 34,900원 니사포르스 카트로 잡화까지 수납 — 15만 원에서 '감성'과 '수납'을 동시에 잡는 조합.",
-        "rationale_en": "TÄRNABY dimmer, a ₩19,800 plush rug, ₩36,900 hotel bedding and a no-drill sheer with tension rod deliver the warm look; the ₩34,900 NISSAFORS cart adds real storage."
+        "budget_display": "₩100,000",
+        "total_display": "₩97,960",
+        "remaining_display": "₩2,040",
+        "rationale_ko": "LAMPAN·크리스탈 무드등과 쁘리엘르 침구·이니띠움 러그로 침대 주변부터 웜톤으로 물들이고, 무타공 쉬폰과 반 고흐 포스터로 빈 벽을 채우는 최소 웜톤 세팅 총 ₩97,960으로 ₩100,000 예산의 98%를 활용합니다.",
+        "rationale_en": "LAMPAN·크리스탈 무드등과 쁘리엘르 침구·이니띠움 러그로 침대 주변부터 웜톤으로 물들이고, 무타공 쉬폰과 반 고흐 포스터로 빈 벽을 채우는 최소 웜톤 세팅 Total ₩97,960 (98% of the ₩100,000 budget)."
       },
-      "room:150000:minimal": {
-        "key": "room:150000:minimal",
+      "room:100000:minimal": {
+        "key": "room:100000:minimal",
         "region": "KR",
         "space": "room",
-        "budget": 150000,
+        "budget": 100000,
         "mood": "minimal",
         "currency": "KRW",
-        "item_count": 6,
+        "item_count": 9,
         "items": [
           {
-            "id": "kr-ikea-kallax-2x2",
-            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
-            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
-            "price": 64900,
-            "price_display": "₩64,900"
-          },
-          {
-            "id": "kr-ohou-hellosleep-bedding",
-            "name_ko": "헬로우슬립 카스테라 워싱 사계절/한파용 차렵이불세트 (SS/QK, 43컬러)",
-            "name_en": "Hello Sleep Castella washed all-season comforter set (43 colours)",
-            "price": 39900,
-            "price_display": "₩39,900"
-          },
-          {
-            "id": "kr-ohou-decobee-sheer",
-            "name_ko": "데코뷰 국내산 프리미엄 비침없는 도톰 밀크 호텔식 쉬폰 커튼",
-            "name_en": "Decobee milk hotel-style opaque sheer curtain (made in Korea)",
-            "price": 14900,
-            "price_display": "₩14,900"
-          },
-          {
-            "id": "kr-ohou-decobee-rod",
-            "name_ko": "데코뷰 커튼 압축봉 100~180cm (화이트/실버)",
-            "name_en": "Decobee curtain tension rod 100–180 cm (white/silver)",
-            "price": 6900,
-            "price_display": "₩6,900"
+            "id": "kr-ohou-priel-bedding",
+            "name_ko": "쁘리엘르 퐁신퐁신 유어메이트 워싱 차렵이불 올인원 풀세트 (17컬러)",
+            "name_en": "Prielle Your Mate washed comforter all-in-one full set (17 colours)",
+            "price": 24900,
+            "price_display": "₩24,900"
           },
           {
             "id": "kr-ohou-inithium-rug",
@@ -3240,39 +3085,74 @@
             "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
             "price": 8900,
             "price_display": "₩8,900"
-          }
-        ],
-        "total": 144400,
-        "remaining": 5600,
-        "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩144,400",
-        "remaining_display": "₩5,600",
-        "rationale_ko": "64,900원 칼락스 2×2를 중심으로 39,900원 이불 랭킹 1위 침구·호텔식 밀크 쉬폰·압축봉·단모 러그를 맞춰, 서랍장 없이도 책·옷·잡화를 모두 담는 미니멀 원룸.",
-        "rationale_en": "Centred on the ₩64,900 KALLAX 2×2 with the #1-ranked ₩39,900 bedding, hotel sheer with tension rod and a low-pile rug — books, clothes and clutter stored without a dresser."
-      },
-      "room:150000:desk": {
-        "key": "room:150000:desk",
-        "region": "KR",
-        "space": "room",
-        "budget": 150000,
-        "mood": "desk",
-        "currency": "KRW",
-        "item_count": 8,
-        "items": [
-          {
-            "id": "kr-coupang-baseus-bar",
-            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
-            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
-            "price": 47900,
-            "price_display": "₩47,900"
           },
           {
-            "id": "kr-coupang-camel-arm",
-            "name_ko": "카멜마운트 CA1 싱글 모니터암 (32인치·6.5kg·클램프 10~85mm)",
-            "name_en": "Camel Mount CA1 single monitor arm (up to 32\", 6.5 kg, clamp 10–85 mm)",
-            "price": 29000,
-            "price_display": "₩29,000"
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-ohou-allthat-sheer",
+            "name_ko": "올댓하우스 무타공 비침없는 국산 도톰 쉬폰 가리개커튼 (화이트)",
+            "name_en": "All That House no-drill opaque thick sheer curtain panel (white)",
+            "price": 9900,
+            "price_display": "₩9,900"
+          },
+          {
+            "id": "kr-ohou-onsaemiro-rod",
+            "name_ko": "온새미로 강력 압축봉 (커튼봉·옷걸이봉) 10사이즈",
+            "name_en": "Onsaemiro heavy-duty tension rod (curtain / clothes rod) 10 sizes",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-ikea-lack-55",
+            "name_ko": "이케아 LACK 라크 보조테이블 55×55cm (화이트)",
+            "name_en": "IKEA LACK side table 55×55 cm (white)",
+            "price": 15900,
+            "price_display": "₩15,900"
+          },
+          {
+            "id": "kr-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트)",
+            "name_en": "IKEA MULIG clothes rack 99×152 cm (white)",
+            "price": 15000,
+            "price_display": "₩15,000"
+          }
+        ],
+        "total": 99400,
+        "remaining": 600,
+        "within_budget": true,
+        "budget_display": "₩100,000",
+        "total_display": "₩99,400",
+        "remaining_display": "₩600",
+        "rationale_ko": "쁘리엘르 화이트 침구·이니띠움 러그·무타공 쉬폰·LACK 보조테이블까지 화이트 톤으로 묶고, 두 개의 작은 조명으로 밤 분위기를 더하는 미니멀 구성 총 ₩99,400으로 ₩100,000 예산의 99%를 활용합니다.",
+        "rationale_en": "쁘리엘르 화이트 침구·이니띠움 러그·무타공 쉬폰·LACK 보조테이블까지 화이트 톤으로 묶고, 두 개의 작은 조명으로 밤 분위기를 더하는 미니멀 구성 Total ₩99,400 (99% of the ₩100,000 budget)."
+      },
+      "room:100000:desk": {
+        "key": "room:100000:desk",
+        "region": "KR",
+        "space": "room",
+        "budget": 100000,
+        "mood": "desk",
+        "currency": "KRW",
+        "item_count": 12,
+        "items": [
+          {
+            "id": "kr-coupang-wongrid-rgb",
+            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
+            "name_en": "Wongrid RGB LED strip 5 m USB",
+            "price": 9900,
+            "price_display": "₩9,900"
           },
           {
             "id": "kr-coupang-yast-mat",
@@ -3280,13 +3160,6 @@
             "name_en": "Yast leather desk mat (60×30–120×60 cm)",
             "price": 9700,
             "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-coupang-wongrid-rgb",
-            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
-            "name_en": "Wongrid RGB LED strip 5 m USB",
-            "price": 9900,
-            "price_display": "₩9,900"
           },
           {
             "id": "kr-daiso-multitap-box",
@@ -3310,21 +3183,365 @@
             "price_display": "₩15,000"
           },
           {
-            "id": "kr-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
-            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
-            "price": 25000,
-            "price_display": "₩25,000"
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-daiso-rect-basket",
+            "name_ko": "다이소 직사각 바구니 3호 8×32×24cm",
+            "name_en": "Daiso rectangular basket #3, 8×32×24 cm",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
           }
         ],
-        "total": 147400,
-        "remaining": 2600,
+        "total": 81960,
+        "remaining": 18040,
         "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩147,400",
-        "remaining_display": "₩2,600",
-        "rationale_ko": "47,900원 베이스어스 라이트바+29,000원 카멜 모니터암으로 눈과 목을 지키고, RGB·매트·싱눔·멀티탭함·EKET로 데스크존과 수납을 한 번에 — 15만 원에 '작업되는 방'을 만드는 데스크 키트.",
-        "rationale_en": "The ₩47,900 Baseus light bar and ₩29,000 Camel arm protect eyes and neck; RGB, mat, SIGNUM, cable box, EKET and a clothes rack make a room that actually works for ₩150k."
+        "budget_display": "₩100,000",
+        "total_display": "₩81,960",
+        "remaining_display": "₩18,040",
+        "rationale_ko": "원그리드 RGB·야스트 매트·SIGNUM 선정리로 책상존을 먼저 잡고, LAMPAN·크리스탈 무드등·MULIG 행거로 방 전체 동선을 완성한 데스크 무드 총 ₩81,960으로 ₩100,000 예산의 82%를 활용합니다.",
+        "rationale_en": "원그리드 RGB·야스트 매트·SIGNUM 선정리로 책상존을 먼저 잡고, LAMPAN·크리스탈 무드등·MULIG 행거로 방 전체 동선을 완성한 데스크 무드 Total ₩81,960 (82% of the ₩100,000 budget)."
+      },
+      "desk:100000:warm": {
+        "key": "desk:100000:warm",
+        "region": "KR",
+        "space": "desk",
+        "budget": 100000,
+        "mood": "warm",
+        "currency": "KRW",
+        "item_count": 12,
+        "items": [
+          {
+            "id": "kr-coupang-woodwell-stand",
+            "name_ko": "우드웰 서랍형 모니터받침대 MT-10 (메이플)",
+            "name_en": "Woodwell MT-10 drawer monitor riser (maple)",
+            "price": 21200,
+            "price_display": "₩21,200"
+          },
+          {
+            "id": "kr-coupang-yast-mat",
+            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
+            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
+            "price": 9700,
+            "price_display": "₩9,700"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-rect-basket",
+            "name_ko": "다이소 직사각 바구니 3호 8×32×24cm",
+            "name_en": "Daiso rectangular basket #3, 8×32×24 cm",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트)",
+            "name_en": "IKEA MULIG clothes rack 99×152 cm (white)",
+            "price": 15000,
+            "price_display": "₩15,000"
+          }
+        ],
+        "total": 93260,
+        "remaining": 6740,
+        "within_budget": true,
+        "budget_display": "₩100,000",
+        "total_display": "₩93,260",
+        "remaining_display": "₩6,740",
+        "rationale_ko": "우드웰 서랍형 모니터받침대와 야스트 매트로 책상면을 정리하고, LAMPAN·크리스탈 무드등·미스모네 조화로 따뜻한 데스크테리어를 만든 구성 총 ₩93,260으로 ₩100,000 예산의 93%를 활용합니다.",
+        "rationale_en": "우드웰 서랍형 모니터받침대와 야스트 매트로 책상면을 정리하고, LAMPAN·크리스탈 무드등·미스모네 조화로 따뜻한 데스크테리어를 만든 구성 Total ₩93,260 (93% of the ₩100,000 budget)."
+      },
+      "desk:100000:minimal": {
+        "key": "desk:100000:minimal",
+        "region": "KR",
+        "space": "desk",
+        "budget": 100000,
+        "mood": "minimal",
+        "currency": "KRW",
+        "item_count": 12,
+        "items": [
+          {
+            "id": "kr-ikea-elloven",
+            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
+            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
+            "price": 24900,
+            "price_display": "₩24,900"
+          },
+          {
+            "id": "kr-coupang-yast-mat",
+            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
+            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
+            "price": 9700,
+            "price_display": "₩9,700"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-rect-basket",
+            "name_ko": "다이소 직사각 바구니 3호 8×32×24cm",
+            "name_en": "Daiso rectangular basket #3, 8×32×24 cm",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트)",
+            "name_en": "IKEA MULIG clothes rack 99×152 cm (white)",
+            "price": 15000,
+            "price_display": "₩15,000"
+          },
+          {
+            "id": "kr-ali-30cm-lightbar",
+            "name_ko": "30CM LED 모니터 라이트바 (무단계 조도, AliExpress)",
+            "name_en": "30 cm LED monitor light bar (stepless dimming, AliExpress)",
+            "price": 8652,
+            "price_display": "₩8,652"
+          }
+        ],
+        "total": 96712,
+        "remaining": 3288,
+        "within_budget": true,
+        "budget_display": "₩100,000",
+        "total_display": "₩96,712",
+        "remaining_display": "₩3,288",
+        "rationale_ko": "화이트 ELLOVEN 모니터스탠드와 아이보리 매트로 톤을 통일하고, 30cm 라이트바·터치등·바구니로 작은 물건을 숨기는 미니멀 책상 총 ₩96,712으로 ₩100,000 예산의 97%를 활용합니다.",
+        "rationale_en": "화이트 ELLOVEN 모니터스탠드와 아이보리 매트로 톤을 통일하고, 30cm 라이트바·터치등·바구니로 작은 물건을 숨기는 미니멀 책상 Total ₩96,712 (97% of the ₩100,000 budget)."
+      },
+      "desk:100000:desk": {
+        "key": "desk:100000:desk",
+        "region": "KR",
+        "space": "desk",
+        "budget": 100000,
+        "mood": "desk",
+        "currency": "KRW",
+        "item_count": 11,
+        "items": [
+          {
+            "id": "kr-coupang-wongrid-rgb",
+            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
+            "name_en": "Wongrid RGB LED strip 5 m USB",
+            "price": 9900,
+            "price_display": "₩9,900"
+          },
+          {
+            "id": "kr-coupang-yast-mat",
+            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
+            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
+            "price": 9700,
+            "price_display": "₩9,700"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-ikea-elloven",
+            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
+            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
+            "price": 24900,
+            "price_display": "₩24,900"
+          },
+          {
+            "id": "kr-ali-30cm-lightbar",
+            "name_ko": "30CM LED 모니터 라이트바 (무단계 조도, AliExpress)",
+            "name_en": "30 cm LED monitor light bar (stepless dimming, AliExpress)",
+            "price": 8652,
+            "price_display": "₩8,652"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-daiso-rect-basket",
+            "name_ko": "다이소 직사각 바구니 3호 8×32×24cm",
+            "name_en": "Daiso rectangular basket #3, 8×32×24 cm",
+            "price": 3000,
+            "price_display": "₩3,000"
+          }
+        ],
+        "total": 89612,
+        "remaining": 10388,
+        "within_budget": true,
+        "budget_display": "₩100,000",
+        "total_display": "₩89,612",
+        "remaining_display": "₩10,388",
+        "rationale_ko": "원그리드 RGB 스트립과 30cm 라이트바로 이중 조명을 깔고, ELLOVEN·SIGNUM·멀티탭함으로 책상 위·아래를 정리한 게이밍 데스크 입문 구성 총 ₩89,612으로 ₩100,000 예산의 90%를 활용합니다.",
+        "rationale_en": "원그리드 RGB 스트립과 30cm 라이트바로 이중 조명을 깔고, ELLOVEN·SIGNUM·멀티탭함으로 책상 위·아래를 정리한 게이밍 데스크 입문 구성 Total ₩89,612 (90% of the ₩100,000 budget)."
       },
       "room:300000:warm": {
         "key": "room:300000:warm",
@@ -3557,442 +3774,6 @@
         "remaining_display": "₩16,400",
         "rationale_ko": "149,000원 트로텐 120cm 책상(10년 보증)을 중심에 두고 라이트바·모니터암·RGB·선정리·EKET·멀티탭함으로 책상 위와 아래를 모두 쓰는 풀 데스크 세팅.",
         "rationale_en": "A ₩149,000 TROTTEN 120 cm desk (10-year warranty) anchors a full setup with light bar, monitor arm, RGB, cable management, EKET and a cable box — usable above and below the desk."
-      },
-      "desk:50000:warm": {
-        "key": "desk:50000:warm",
-        "region": "KR",
-        "space": "desk",
-        "budget": 50000,
-        "mood": "warm",
-        "currency": "KRW",
-        "item_count": 6,
-        "items": [
-          {
-            "id": "kr-ikea-lampan",
-            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
-            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
-            "price": 8900,
-            "price_display": "₩8,900"
-          },
-          {
-            "id": "kr-coupang-woodwell-stand",
-            "name_ko": "우드웰 서랍형 모니터받침대 MT-10 (메이플)",
-            "name_en": "Woodwell MT-10 drawer monitor riser (maple)",
-            "price": 21200,
-            "price_display": "₩21,200"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          }
-        ],
-        "total": 47800,
-        "remaining": 2200,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩47,800",
-        "remaining_display": "₩2,200",
-        "rationale_ko": "21,200원 원목 서랍 받침대와 8,900원 람판이 중심 — 데스크매트로 책상면을 통일하고 3,000원 멀티탭함·터치등·바구니로 마감해 5만 원에 따뜻한 데스크테리어.",
-        "rationale_en": "A ₩21,200 wood drawer riser and ₩8,900 LAMPAN lead; a matched desk mat, ₩3,000 cable box, touch light and basket finish a warm desk for ₩50k."
-      },
-      "desk:50000:minimal": {
-        "key": "desk:50000:minimal",
-        "region": "KR",
-        "space": "desk",
-        "budget": 50000,
-        "mood": "minimal",
-        "currency": "KRW",
-        "item_count": 6,
-        "items": [
-          {
-            "id": "kr-ikea-elloven",
-            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
-            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
-            "price": 24900,
-            "price_display": "₩24,900"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          },
-          {
-            "id": "kr-daiso-crystal-lamp",
-            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
-            "name_en": "Daiso crystal touch table mood lamp",
-            "price": 5000,
-            "price_display": "₩5,000"
-          }
-        ],
-        "total": 47600,
-        "remaining": 2400,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩47,600",
-        "remaining_display": "₩2,400",
-        "rationale_ko": "24,900원 화이트 엘로벤 받침대(서랍 포함)와 아이보리 매트로 톤을 통일하고, 터치등·바구니로 작은 물건을 숨기는 5만 원 미니멀 책상.",
-        "rationale_en": "The ₩24,900 white ELLOVEN riser (with drawer) and ivory mat unify the tone; a touch light and baskets hide the small stuff under ₩50k."
-      },
-      "desk:50000:desk": {
-        "key": "desk:50000:desk",
-        "region": "KR",
-        "space": "desk",
-        "budget": 50000,
-        "mood": "desk",
-        "currency": "KRW",
-        "item_count": 7,
-        "items": [
-          {
-            "id": "kr-coupang-wongrid-rgb",
-            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
-            "name_en": "Wongrid RGB LED strip 5 m USB",
-            "price": 9900,
-            "price_display": "₩9,900"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-ikea-signum",
-            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
-            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
-            "price": 7900,
-            "price_display": "₩7,900"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          },
-          {
-            "id": "kr-ikea-lampan",
-            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
-            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
-            "price": 8900,
-            "price_display": "₩8,900"
-          }
-        ],
-        "total": 44400,
-        "remaining": 5600,
-        "within_budget": true,
-        "budget_display": "₩50,000",
-        "total_display": "₩44,400",
-        "remaining_display": "₩5,600",
-        "rationale_ko": "9,900원 RGB 스트립과 7,900원 싱눔 선정리대가 핵심 — 무드와 깔끔함을 1만 원대로 잡고 남는 돈은 매트·멀티탭함·소품에 쓰는 5만 원 게이밍 데스크.",
-        "rationale_en": "A ₩9,900 RGB strip and ₩7,900 SIGNUM trunking are the core — mood and tidiness for under ₩20k, with the rest spent on mat, cable box and accents."
-      },
-      "desk:150000:warm": {
-        "key": "desk:150000:warm",
-        "region": "KR",
-        "space": "desk",
-        "budget": 150000,
-        "mood": "warm",
-        "currency": "KRW",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "kr-ikea-tarnaby",
-            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (다크옐로)",
-            "name_en": "IKEA TÄRNABY dimmable table lamp (dark yellow)",
-            "price": 29900,
-            "price_display": "₩29,900"
-          },
-          {
-            "id": "kr-coupang-baseus-bar",
-            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
-            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
-            "price": 47900,
-            "price_display": "₩47,900"
-          },
-          {
-            "id": "kr-coupang-woodwell-stand",
-            "name_ko": "우드웰 서랍형 모니터받침대 MT-10 (메이플)",
-            "name_en": "Woodwell MT-10 drawer monitor riser (maple)",
-            "price": 21200,
-            "price_display": "₩21,200"
-          },
-          {
-            "id": "kr-coupang-luviar-mat",
-            "name_ko": "루비아르 대형 가죽 데스크매트 (챠콜)",
-            "name_en": "Luviar large leather desk mat (charcoal)",
-            "price": 11900,
-            "price_display": "₩11,900"
-          },
-          {
-            "id": "kr-coupang-missmone-flower",
-            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
-            "name_en": "Missmone mini artificial flower pot (daisy)",
-            "price": 8660,
-            "price_display": "₩8,660"
-          },
-          {
-            "id": "kr-ikea-signum",
-            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
-            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
-            "price": 7900,
-            "price_display": "₩7,900"
-          },
-          {
-            "id": "kr-ikea-lampan",
-            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
-            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
-            "price": 8900,
-            "price_display": "₩8,900"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          }
-        ],
-        "total": 141360,
-        "remaining": 8640,
-        "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩141,360",
-        "remaining_display": "₩8,640",
-        "rationale_ko": "테르나뷔+베이스어스 라이트바로 이중 조명을 깔고 원목 받침대·브라운 매트·조화·싱눔으로 웜톤 데스크테리어를 완성 — 15만 원에서 '작업용 조명'과 '분위기'를 둘 다 얻는다.",
-        "rationale_en": "TÄRNABY + Baseus light bar give layered lighting; wood riser, brown mat, flowers and SIGNUM finish the warm desk — both task light and mood for ₩150k."
-      },
-      "desk:150000:minimal": {
-        "key": "desk:150000:minimal",
-        "region": "KR",
-        "space": "desk",
-        "budget": 150000,
-        "mood": "minimal",
-        "currency": "KRW",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "kr-coupang-baseus-bar",
-            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
-            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
-            "price": 47900,
-            "price_display": "₩47,900"
-          },
-          {
-            "id": "kr-ikea-elloven",
-            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
-            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
-            "price": 24900,
-            "price_display": "₩24,900"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
-            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
-            "price": 25000,
-            "price_display": "₩25,000"
-          },
-          {
-            "id": "kr-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트)",
-            "name_en": "IKEA MULIG clothes rack 99×152 cm (white)",
-            "price": 15000,
-            "price_display": "₩15,000"
-          },
-          {
-            "id": "kr-coupang-missmone-flower",
-            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
-            "name_en": "Missmone mini artificial flower pot (daisy)",
-            "price": 8660,
-            "price_display": "₩8,660"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-herringbone-basket",
-            "name_ko": "다이소 헤링본 패턴 바구니 4호",
-            "name_en": "Daiso herringbone-pattern basket #4",
-            "price": 2000,
-            "price_display": "₩2,000"
-          }
-        ],
-        "total": 139160,
-        "remaining": 10840,
-        "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩139,160",
-        "remaining_display": "₩10,840",
-        "rationale_ko": "라이트바·화이트 엘로벤·EKET·행거로 조명·수납을 잡고 아이보리 매트와 쓸데없는 색을 뺀 소품으로 톤을 통일한 15만 원 미니멀 책상.",
-        "rationale_en": "Light bar, white ELLOVEN, EKET and a clothes rack cover lighting and storage; an ivory mat and colour-free accessories keep the ₩150k desk minimal."
-      },
-      "desk:150000:desk": {
-        "key": "desk:150000:desk",
-        "region": "KR",
-        "space": "desk",
-        "budget": 150000,
-        "mood": "desk",
-        "currency": "KRW",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "kr-coupang-baseus-bar",
-            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
-            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
-            "price": 47900,
-            "price_display": "₩47,900"
-          },
-          {
-            "id": "kr-coupang-camel-arm",
-            "name_ko": "카멜마운트 CA1 싱글 모니터암 (32인치·6.5kg·클램프 10~85mm)",
-            "name_en": "Camel Mount CA1 single monitor arm (up to 32\", 6.5 kg, clamp 10–85 mm)",
-            "price": 29000,
-            "price_display": "₩29,000"
-          },
-          {
-            "id": "kr-coupang-yast-mat",
-            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
-            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
-            "price": 9700,
-            "price_display": "₩9,700"
-          },
-          {
-            "id": "kr-coupang-wongrid-rgb",
-            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
-            "name_en": "Wongrid RGB LED strip 5 m USB",
-            "price": 9900,
-            "price_display": "₩9,900"
-          },
-          {
-            "id": "kr-ikea-signum",
-            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
-            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
-            "price": 7900,
-            "price_display": "₩7,900"
-          },
-          {
-            "id": "kr-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
-            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
-            "price": 25000,
-            "price_display": "₩25,000"
-          },
-          {
-            "id": "kr-daiso-multitap-box",
-            "name_ko": "다이소 템바보드 멀티탭 정리함",
-            "name_en": "Daiso tambour-pattern power strip organizer box",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-daiso-touch-light",
-            "name_ko": "다이소 LED 리모컨 터치 라이트",
-            "name_en": "Daiso LED remote-control touch light",
-            "price": 3000,
-            "price_display": "₩3,000"
-          },
-          {
-            "id": "kr-coupang-missmone-flower",
-            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
-            "name_en": "Missmone mini artificial flower pot (daisy)",
-            "price": 8660,
-            "price_display": "₩8,660"
-          }
-        ],
-        "total": 144060,
-        "remaining": 5940,
-        "within_budget": true,
-        "budget_display": "₩150,000",
-        "total_display": "₩144,060",
-        "remaining_display": "₩5,940",
-        "rationale_ko": "라이트바+모니터암으로 책상면을 비우고 RGB 스트립·싱눔·EKET·멀티탭함으로 게이밍 데스크의 뼈대를 15만 원에 완성 — 나중에 책상만 바꾸면 그대로 옮길 수 있다.",
-        "rationale_en": "Light bar + monitor arm clear the desktop; RGB, SIGNUM, EKET and a cable box build the gaming-desk skeleton for ₩150k, ready to move to a new desk later."
       },
       "desk:300000:warm": {
         "key": "desk:300000:warm",
@@ -4267,17 +4048,754 @@
         "remaining_display": "₩9,500",
         "rationale_ko": "트로텐 책상에 모니터암·라이트바·RGB·엘로벤·선정리·멀티탭함까지 — 30만 원으로 대형 모니터와 게이밍 기어를 올려도 버티는 데스크 풀세팅.",
         "rationale_en": "TROTTEN plus monitor arm, light bar, RGB, ELLOVEN riser, cable management and box — a full ₩300k desk that holds a big monitor and gaming gear."
+      },
+      "room:500000:warm": {
+        "key": "room:500000:warm",
+        "region": "KR",
+        "space": "room",
+        "budget": 500000,
+        "mood": "warm",
+        "currency": "KRW",
+        "item_count": 14,
+        "items": [
+          {
+            "id": "kr-ohou-eightroom-bedding",
+            "name_ko": "에이트룸 뮤즈 순면 고밀도 바이오워싱 호텔침구 간절기 차렵이불 세트 (SS/Q/LK)",
+            "name_en": "Eightroom Muse high-density bio-washed cotton hotel comforter set (SS/Q/LK)",
+            "price": 75900,
+            "price_display": "₩75,900"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-ikea-alex",
+            "name_ko": "이케아 ALEX 알렉스 서랍유닛 36×70cm (화이트)",
+            "name_en": "IKEA ALEX drawer unit 36×70 cm (white)",
+            "price": 119000,
+            "price_display": "₩119,000"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (다크옐로)",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (dark yellow)",
+            "price": 29900,
+            "price_display": "₩29,900"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-ohou-mercy-rug",
+            "name_ko": "메르시데코 터치미 먼지없는 사계절 극세사 단모 러그 100×150cm",
+            "name_en": "Mercy Deco Touchmi dust-free low-pile rug 100×150 cm",
+            "price": 19800,
+            "price_display": "₩19,800"
+          },
+          {
+            "id": "kr-ohou-decobee-sheer",
+            "name_ko": "데코뷰 국내산 프리미엄 비침없는 도톰 밀크 호텔식 쉬폰 커튼",
+            "name_en": "Decobee milk hotel-style opaque sheer curtain (made in Korea)",
+            "price": 14900,
+            "price_display": "₩14,900"
+          },
+          {
+            "id": "kr-ohou-decobee-rod",
+            "name_ko": "데코뷰 커튼 압축봉 100~180cm (화이트/실버)",
+            "name_en": "Decobee curtain tension rod 100–180 cm (white/silver)",
+            "price": 6900,
+            "price_display": "₩6,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          }
+        ],
+        "total": 485460,
+        "remaining": 14540,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩485,460",
+        "remaining_display": "₩14,540",
+        "rationale_ko": "에이트룸 호텔 침구·ALEX 서랍유닛·KALLAX 2×2·RÅSKOG·NISSAFORS 트롤리로 수납을 넓히고, TÄRNABY·LAMPAN·크리스탈 조명과 메르시데코 러그·데코뷰 밀크 쉬폰으로 웜톤을 꽉 채운 풀세팅 총 ₩485,460으로 ₩500,000 예산의 97%를 활용합니다.",
+        "rationale_en": "에이트룸 호텔 침구·ALEX 서랍유닛·KALLAX 2×2·RÅSKOG·NISSAFORS 트롤리로 수납을 넓히고, TÄRNABY·LAMPAN·크리스탈 조명과 메르시데코 러그·데코뷰 밀크 쉬폰으로 웜톤을 꽉 채운 풀세팅 Total ₩485,460 (97% of the ₩500,000 budget)."
+      },
+      "room:500000:minimal": {
+        "key": "room:500000:minimal",
+        "region": "KR",
+        "space": "room",
+        "budget": 500000,
+        "mood": "minimal",
+        "currency": "KRW",
+        "item_count": 15,
+        "items": [
+          {
+            "id": "kr-ikea-alex",
+            "name_ko": "이케아 ALEX 알렉스 서랍유닛 36×70cm (화이트)",
+            "name_en": "IKEA ALEX drawer unit 36×70 cm (white)",
+            "price": 119000,
+            "price_display": "₩119,000"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-ohou-eightroom-bedding",
+            "name_ko": "에이트룸 뮤즈 순면 고밀도 바이오워싱 호텔침구 간절기 차렵이불 세트 (SS/Q/LK)",
+            "name_en": "Eightroom Muse high-density bio-washed cotton hotel comforter set (SS/Q/LK)",
+            "price": 75900,
+            "price_display": "₩75,900"
+          },
+          {
+            "id": "kr-ohou-decobee-sheer",
+            "name_ko": "데코뷰 국내산 프리미엄 비침없는 도톰 밀크 호텔식 쉬폰 커튼",
+            "name_en": "Decobee milk hotel-style opaque sheer curtain (made in Korea)",
+            "price": 14900,
+            "price_display": "₩14,900"
+          },
+          {
+            "id": "kr-ohou-decobee-rod",
+            "name_ko": "데코뷰 커튼 압축봉 100~180cm (화이트/실버)",
+            "name_en": "Decobee curtain tension rod 100–180 cm (white/silver)",
+            "price": 6900,
+            "price_display": "₩6,900"
+          },
+          {
+            "id": "kr-ohou-inithium-rug",
+            "name_ko": "이니띠움 사계절 워셔블 모던 러그 카페트 100×150cm",
+            "name_en": "Inithium washable modern area rug 100×150 cm",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
+            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
+            "price": 25000,
+            "price_display": "₩25,000"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-lack-55",
+            "name_ko": "이케아 LACK 라크 보조테이블 55×55cm (화이트)",
+            "name_en": "IKEA LACK side table 55×55 cm (white)",
+            "price": 15900,
+            "price_display": "₩15,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          }
+        ],
+        "total": 485560,
+        "remaining": 14440,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩485,560",
+        "remaining_display": "₩14,440",
+        "rationale_ko": "ALEX·KALLAX·EKET·RÅSKOG·NISSAFORS·LACK로 수납을 촘촘히 쌓고, 에이트룸 호텔 침구·데코뷰 밀크 쉬폰·이니띠움 러그로 화이트 톤을 통일한 미니멀 풀세팅 총 ₩485,560으로 ₩500,000 예산의 97%를 활용합니다.",
+        "rationale_en": "ALEX·KALLAX·EKET·RÅSKOG·NISSAFORS·LACK로 수납을 촘촘히 쌓고, 에이트룸 호텔 침구·데코뷰 밀크 쉬폰·이니띠움 러그로 화이트 톤을 통일한 미니멀 풀세팅 Total ₩485,560 (97% of the ₩500,000 budget)."
+      },
+      "room:500000:desk": {
+        "key": "room:500000:desk",
+        "region": "KR",
+        "space": "room",
+        "budget": 500000,
+        "mood": "desk",
+        "currency": "KRW",
+        "item_count": 15,
+        "items": [
+          {
+            "id": "kr-ikea-trotten",
+            "name_ko": "이케아 TROTTEN 트로텐 책상 120×70cm (화이트)",
+            "name_en": "IKEA TROTTEN desk 120×70 cm (white)",
+            "price": 149000,
+            "price_display": "₩149,000"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          },
+          {
+            "id": "kr-coupang-camel-arm",
+            "name_ko": "카멜마운트 CA1 싱글 모니터암 (32인치·6.5kg·클램프 10~85mm)",
+            "name_en": "Camel Mount CA1 single monitor arm (up to 32\", 6.5 kg, clamp 10–85 mm)",
+            "price": 29000,
+            "price_display": "₩29,000"
+          },
+          {
+            "id": "kr-coupang-luviar-mat",
+            "name_ko": "루비아르 대형 가죽 데스크매트 (챠콜)",
+            "name_en": "Luviar large leather desk mat (charcoal)",
+            "price": 11900,
+            "price_display": "₩11,900"
+          },
+          {
+            "id": "kr-coupang-wongrid-rgb",
+            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
+            "name_en": "Wongrid RGB LED strip 5 m USB",
+            "price": 9900,
+            "price_display": "₩9,900"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
+            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
+            "price": 25000,
+            "price_display": "₩25,000"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-ohou-decobee-sheer",
+            "name_ko": "데코뷰 국내산 프리미엄 비침없는 도톰 밀크 호텔식 쉬폰 커튼",
+            "name_en": "Decobee milk hotel-style opaque sheer curtain (made in Korea)",
+            "price": 14900,
+            "price_display": "₩14,900"
+          },
+          {
+            "id": "kr-ohou-decobee-rod",
+            "name_ko": "데코뷰 커튼 압축봉 100~180cm (화이트/실버)",
+            "name_en": "Decobee curtain tension rod 100–180 cm (white/silver)",
+            "price": 6900,
+            "price_display": "₩6,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          }
+        ],
+        "total": 465660,
+        "remaining": 34340,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩465,660",
+        "remaining_display": "₩34,340",
+        "rationale_ko": "TROTTEN 120cm 책상에 베이스어스 라이트바·카멜 모니터암·원그리드 RGB·루비아르 매트를 올리고, KALLAX·EKET·두 트롤리와 밀크 쉬폰까지 더한 원룸 데스크 풀세팅 총 ₩465,660으로 ₩500,000 예산의 93%를 활용합니다.",
+        "rationale_en": "TROTTEN 120cm 책상에 베이스어스 라이트바·카멜 모니터암·원그리드 RGB·루비아르 매트를 올리고, KALLAX·EKET·두 트롤리와 밀크 쉬폰까지 더한 원룸 데스크 풀세팅 Total ₩465,660 (93% of the ₩500,000 budget)."
+      },
+      "desk:500000:warm": {
+        "key": "desk:500000:warm",
+        "region": "KR",
+        "space": "desk",
+        "budget": 500000,
+        "mood": "warm",
+        "currency": "KRW",
+        "item_count": 14,
+        "items": [
+          {
+            "id": "kr-ikea-trotten",
+            "name_ko": "이케아 TROTTEN 트로텐 책상 120×70cm (화이트)",
+            "name_en": "IKEA TROTTEN desk 120×70 cm (white)",
+            "price": 149000,
+            "price_display": "₩149,000"
+          },
+          {
+            "id": "kr-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (다크옐로)",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (dark yellow)",
+            "price": 29900,
+            "price_display": "₩29,900"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          },
+          {
+            "id": "kr-coupang-woodwell-stand",
+            "name_ko": "우드웰 서랍형 모니터받침대 MT-10 (메이플)",
+            "name_en": "Woodwell MT-10 drawer monitor riser (maple)",
+            "price": 21200,
+            "price_display": "₩21,200"
+          },
+          {
+            "id": "kr-coupang-luviar-mat",
+            "name_ko": "루비아르 대형 가죽 데스크매트 (챠콜)",
+            "name_en": "Luviar large leather desk mat (charcoal)",
+            "price": 11900,
+            "price_display": "₩11,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
+            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
+            "price": 25000,
+            "price_display": "₩25,000"
+          }
+        ],
+        "total": 454160,
+        "remaining": 45840,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩454,160",
+        "remaining_display": "₩45,840",
+        "rationale_ko": "TROTTEN 책상·TÄRNABY·베이스어스 라이트바·우드웰 받침대·루비아르 매트로 웜톤 데스크를 완성하고, RÅSKOG·NISSAFORS·KALLAX·EKET로 옆 수납까지 챙긴 최종 구성 총 ₩454,160으로 ₩500,000 예산의 91%를 활용합니다.",
+        "rationale_en": "TROTTEN 책상·TÄRNABY·베이스어스 라이트바·우드웰 받침대·루비아르 매트로 웜톤 데스크를 완성하고, RÅSKOG·NISSAFORS·KALLAX·EKET로 옆 수납까지 챙긴 최종 구성 Total ₩454,160 (91% of the ₩500,000 budget)."
+      },
+      "desk:500000:minimal": {
+        "key": "desk:500000:minimal",
+        "region": "KR",
+        "space": "desk",
+        "budget": 500000,
+        "mood": "minimal",
+        "currency": "KRW",
+        "item_count": 16,
+        "items": [
+          {
+            "id": "kr-ikea-trotten",
+            "name_ko": "이케아 TROTTEN 트로텐 책상 120×70cm (화이트)",
+            "name_en": "IKEA TROTTEN desk 120×70 cm (white)",
+            "price": 149000,
+            "price_display": "₩149,000"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          },
+          {
+            "id": "kr-ikea-elloven",
+            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
+            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
+            "price": 24900,
+            "price_display": "₩24,900"
+          },
+          {
+            "id": "kr-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트스테인 오크)",
+            "name_en": "IKEA EKET cabinet 35×25×35 cm (white-stained oak)",
+            "price": 25000,
+            "price_display": "₩25,000"
+          },
+          {
+            "id": "kr-coupang-yast-mat",
+            "name_ko": "야스트 가죽 데스크 매트 (60×30~120×60cm)",
+            "name_en": "Yast leather desk mat (60×30–120×60 cm)",
+            "price": 9700,
+            "price_display": "₩9,700"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-touch-light",
+            "name_ko": "다이소 LED 리모컨 터치 라이트",
+            "name_en": "Daiso LED remote-control touch light",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-ohou-wimodern-poster",
+            "name_ko": "위모던 붓꽃 빈센트 반 고흐 명화 인테리어 아트 포스터 (A2 등)",
+            "name_en": "Wimodern Van Gogh \"Irises\" art poster (A2 etc.)",
+            "price": 5900,
+            "price_display": "₩5,900"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          }
+        ],
+        "total": 443560,
+        "remaining": 56440,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩443,560",
+        "remaining_display": "₩56,440",
+        "rationale_ko": "TROTTEN 책상과 ELLOVEN·KALLAX·EKET·두 트롤리로 수납을 모두 화이트로 맞추고, 라이트바·LAMPAN·터치등·바구니로 정돈한 호텔식 미니멀 데스크 총 ₩443,560으로 ₩500,000 예산의 89%를 활용합니다.",
+        "rationale_en": "TROTTEN 책상과 ELLOVEN·KALLAX·EKET·두 트롤리로 수납을 모두 화이트로 맞추고, 라이트바·LAMPAN·터치등·바구니로 정돈한 호텔식 미니멀 데스크 Total ₩443,560 (89% of the ₩500,000 budget)."
+      },
+      "desk:500000:desk": {
+        "key": "desk:500000:desk",
+        "region": "KR",
+        "space": "desk",
+        "budget": 500000,
+        "mood": "desk",
+        "currency": "KRW",
+        "item_count": 15,
+        "items": [
+          {
+            "id": "kr-ikea-trotten",
+            "name_ko": "이케아 TROTTEN 트로텐 책상 120×70cm (화이트)",
+            "name_en": "IKEA TROTTEN desk 120×70 cm (white)",
+            "price": 149000,
+            "price_display": "₩149,000"
+          },
+          {
+            "id": "kr-coupang-baseus-bar",
+            "name_ko": "베이스어스 4세대 블루라이트차단 모니터 LED 스크린바 (BS-LT004)",
+            "name_en": "Baseus 4th-gen monitor light bar (BS-LT004)",
+            "price": 47900,
+            "price_display": "₩47,900"
+          },
+          {
+            "id": "kr-coupang-camel-arm",
+            "name_ko": "카멜마운트 CA1 싱글 모니터암 (32인치·6.5kg·클램프 10~85mm)",
+            "name_en": "Camel Mount CA1 single monitor arm (up to 32\", 6.5 kg, clamp 10–85 mm)",
+            "price": 29000,
+            "price_display": "₩29,000"
+          },
+          {
+            "id": "kr-ikea-elloven",
+            "name_ko": "이케아 ELLOVEN 엘로벤 모니터스탠드+서랍 47×26×10cm (화이트)",
+            "name_en": "IKEA ELLOVEN monitor stand with drawer 47×26×10 cm (white)",
+            "price": 24900,
+            "price_display": "₩24,900"
+          },
+          {
+            "id": "kr-coupang-luviar-mat",
+            "name_ko": "루비아르 대형 가죽 데스크매트 (챠콜)",
+            "name_en": "Luviar large leather desk mat (charcoal)",
+            "price": 11900,
+            "price_display": "₩11,900"
+          },
+          {
+            "id": "kr-coupang-wongrid-rgb",
+            "name_ko": "원그리드 RGB 컬러 LED 스트립 5m USB 줄조명",
+            "name_en": "Wongrid RGB LED strip 5 m USB",
+            "price": 9900,
+            "price_display": "₩9,900"
+          },
+          {
+            "id": "kr-ikea-signum",
+            "name_ko": "이케아 SIGNUM 싱눔 가로형 전선정리대 70cm (실버)",
+            "name_en": "IKEA SIGNUM cable trunking 70 cm (silver)",
+            "price": 7900,
+            "price_display": "₩7,900"
+          },
+          {
+            "id": "kr-daiso-multitap-box",
+            "name_ko": "다이소 템바보드 멀티탭 정리함",
+            "name_en": "Daiso tambour-pattern power strip organizer box",
+            "price": 3000,
+            "price_display": "₩3,000"
+          },
+          {
+            "id": "kr-daiso-crystal-lamp",
+            "name_ko": "다이소 크리스탈 터치식 갓 탁상 무드등",
+            "name_en": "Daiso crystal touch table mood lamp",
+            "price": 5000,
+            "price_display": "₩5,000"
+          },
+          {
+            "id": "kr-daiso-herringbone-basket",
+            "name_ko": "다이소 헤링본 패턴 바구니 4호",
+            "name_en": "Daiso herringbone-pattern basket #4",
+            "price": 2000,
+            "price_display": "₩2,000"
+          },
+          {
+            "id": "kr-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 트롤리 35×45×77cm (화이트)",
+            "name_en": "IKEA RÅSKOG utility cart 35×45×77 cm (white)",
+            "price": 42900,
+            "price_display": "₩42,900"
+          },
+          {
+            "id": "kr-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 트롤리 50.5×30×83cm (화이트)",
+            "name_en": "IKEA NISSAFORS utility cart 50.5×30×83 cm (white)",
+            "price": 34900,
+            "price_display": "₩34,900"
+          },
+          {
+            "id": "kr-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트)",
+            "name_en": "IKEA KALLAX shelving unit 77×77 cm (white)",
+            "price": 64900,
+            "price_display": "₩64,900"
+          },
+          {
+            "id": "kr-coupang-missmone-flower",
+            "name_ko": "미스모네 홈카페 생화같은 테이블 미니 인조 조화 꽃화분 (데이지)",
+            "name_en": "Missmone mini artificial flower pot (daisy)",
+            "price": 8660,
+            "price_display": "₩8,660"
+          },
+          {
+            "id": "kr-ikea-lampan",
+            "name_ko": "이케아 LAMPAN 람판 탁상스탠드 29cm (화이트)",
+            "name_en": "IKEA LAMPAN table lamp 29 cm (white)",
+            "price": 8900,
+            "price_display": "₩8,900"
+          }
+        ],
+        "total": 450760,
+        "remaining": 49240,
+        "within_budget": true,
+        "budget_display": "₩500,000",
+        "total_display": "₩450,760",
+        "remaining_display": "₩49,240",
+        "rationale_ko": "TROTTEN 책상에 모니터암·라이트바·RGB·ELLOVEN·선정리·멀티탭함을 모두 올리고, RÅSKOG·NISSAFORS·KALLAX로 기어와 잡화까지 수납하는 데스크 풀세팅 총 ₩450,760으로 ₩500,000 예산의 90%를 활용합니다.",
+        "rationale_en": "TROTTEN 책상에 모니터암·라이트바·RGB·ELLOVEN·선정리·멀티탭함을 모두 올리고, RÅSKOG·NISSAFORS·KALLAX로 기어와 잡화까지 수납하는 데스크 풀세팅 Total ₩450,760 (90% of the ₩500,000 budget)."
       }
     },
     "EN": {
-      "room:40:warm": {
-        "key": "room:40:warm",
+      "room:100:warm": {
+        "key": "room:100:warm",
         "region": "EN",
         "space": "room",
-        "budget": 40,
+        "budget": 100,
         "mood": "warm",
         "currency": "USD",
-        "item_count": 2,
+        "item_count": 6,
         "items": [
           {
             "id": "en-bedsure-comforter",
@@ -4292,25 +4810,53 @@
             "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
             "price": 7.92,
             "price_display": "$7.92"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
           }
         ],
-        "total": 39.9,
-        "remaining": 0.1,
+        "total": 95.37,
+        "remaining": 4.63,
         "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$39.90",
-        "remaining_display": "$0.10",
-        "rationale_ko": "베이지 차렵이불($31.98)과 흰 쉬폰($7.92) — 방을 데우는 효과가 가장 큰 두 가지를 $40 안에.",
-        "rationale_en": "Bedsure beige comforter ($31.98) + OWENIE white sheer ($7.92): the two changes that warm a room most, for under $40."
+        "budget_display": "$100",
+        "total_display": "$95.37",
+        "remaining_display": "$4.63",
+        "rationale_ko": "Bedsure beige comforter + OWENIE white sheer + FADO lamp + Etsy prints + Afcvkc plants + MULIG rack: the six quickest moves that make a plain studio feel warm for under $100 총 $95.37으로 $100 예산의 95%를 활용합니다.",
+        "rationale_en": "Bedsure beige comforter + OWENIE white sheer + FADO lamp + Etsy prints + Afcvkc plants + MULIG rack: the six quickest moves that make a plain studio feel warm for under $100 Total $95.37 (95% of the $100 budget)."
       },
-      "room:40:minimal": {
-        "key": "room:40:minimal",
+      "room:100:minimal": {
+        "key": "room:100:minimal",
         "region": "EN",
         "space": "room",
-        "budget": 40,
+        "budget": 100,
         "mood": "minimal",
         "currency": "USD",
-        "item_count": 3,
+        "item_count": 7,
         "items": [
           {
             "id": "en-utopia-comforter",
@@ -4327,358 +4873,6 @@
             "price_display": "$7.92"
           },
           {
-            "id": "en-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
-            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
-            "price": 9.99,
-            "price_display": "$9.99"
-          }
-        ],
-        "total": 37.9,
-        "remaining": 2.1,
-        "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$37.90",
-        "remaining_display": "$2.10",
-        "rationale_ko": "이불($19.99)+흰 쉬폰($7.92)+행거($9.99) = $37.90 — 침대·창문·옷 수납을 한 번에 미니멀로 정리.",
-        "rationale_en": "Utopia comforter ($19.99) + white sheer ($7.92) + MULIG clothes rack ($9.99) = $37.90: bed, window and clothes storage in one minimal sweep."
-      },
-      "room:40:desk": {
-        "key": "room:40:desk",
-        "region": "EN",
-        "space": "room",
-        "budget": 40,
-        "mood": "desk",
-        "currency": "USD",
-        "item_count": 3,
-        "items": [
-          {
-            "id": "en-govee-strip",
-            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
-            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
-            "price": 14.99,
-            "price_display": "$14.99"
-          },
-          {
-            "id": "en-knodel-deskpad",
-            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
-            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
-            "price": 8.99,
-            "price_display": "$8.99"
-          },
-          {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
-          }
-        ],
-        "total": 38.96,
-        "remaining": 1.04,
-        "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$38.96",
-        "remaining_display": "$1.04",
-        "rationale_ko": "RGB 스트립($14.99)+데스크매트($8.99)+무타공 케이블 트레이($14.98) = $38.96 — 무드·책상면·선정리를 $40에.",
-        "rationale_en": "Govee RGB strip ($14.99) + K KNODEL pad ($8.99) + Litwaro no-drill tray ($14.98) = $38.96: mood, surface and hidden cables under $40."
-      },
-      "room:110:warm": {
-        "key": "room:110:warm",
-        "region": "EN",
-        "space": "room",
-        "budget": 110,
-        "mood": "warm",
-        "currency": "USD",
-        "item_count": 4,
-        "items": [
-          {
-            "id": "en-ikea-tarnaby",
-            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
-            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
-            "price": 34.99,
-            "price_display": "$34.99"
-          },
-          {
-            "id": "en-genimo-rug",
-            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
-            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
-            "price": 32.99,
-            "price_display": "$32.99"
-          },
-          {
-            "id": "en-bedsure-comforter",
-            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
-            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
-            "price": 31.98,
-            "price_display": "$31.98"
-          },
-          {
-            "id": "en-owenie-sheer",
-            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
-            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
-            "price": 7.92,
-            "price_display": "$7.92"
-          }
-        ],
-        "total": 107.88,
-        "remaining": 2.12,
-        "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$107.88",
-        "remaining_display": "$2.12",
-        "rationale_ko": "테르나뷔 램프($34.99)+세탁 가능한 러그($32.99)+베이지 이불($31.98)+쉬폰($7.92) = $107.88 — 웜톤 모서리를 완성하는 4점.",
-        "rationale_en": "TÄRNABY dimmable lamp + GENIMO washable rug + Bedsure comforter + sheer = $107.88: the complete warm corner in four pieces."
-      },
-      "room:110:minimal": {
-        "key": "room:110:minimal",
-        "region": "EN",
-        "space": "room",
-        "budget": 110,
-        "mood": "minimal",
-        "currency": "USD",
-        "item_count": 5,
-        "items": [
-          {
-            "id": "en-ikea-nissafors",
-            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
-            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
-            "price": 29.99,
-            "price_display": "$29.99"
-          },
-          {
-            "id": "en-ikea-lack",
-            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
-            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
-            "price": 16.99,
-            "price_display": "$16.99"
-          },
-          {
-            "id": "en-bedsure-comforter",
-            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
-            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
-            "price": 31.98,
-            "price_display": "$31.98"
-          },
-          {
-            "id": "en-owenie-sheer",
-            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
-            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
-            "price": 7.92,
-            "price_display": "$7.92"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          }
-        ],
-        "total": 102.4,
-        "remaining": 7.6,
-        "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$102.40",
-        "remaining_display": "$7.60",
-        "rationale_ko": "니사포르스 카트($29.99)+락 협탁($16.99)+이불($31.98)+쉬폰($7.92)+큐브 6개($15.52) = $102.40 — 굴러다니고 겹치는 수납 + 침구 리셋.",
-        "rationale_en": "NISSAFORS cart + LACK side table + bedding + sheer + 6 fabric cubes = $102.40: storage that rolls and nests, plus a full bedding reset."
-      },
-      "room:110:desk": {
-        "key": "room:110:desk",
-        "region": "EN",
-        "space": "room",
-        "budget": 110,
-        "mood": "desk",
-        "currency": "USD",
-        "item_count": 7,
-        "items": [
-          {
-            "id": "en-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
-            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
-            "price": 9.99,
-            "price_display": "$9.99"
-          },
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
-          },
-          {
-            "id": "en-aothia-deskpad",
-            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
-            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
-            "price": 13.99,
-            "price_display": "$13.99"
-          },
-          {
-            "id": "en-govee-strip",
-            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
-            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
-            "price": 14.99,
-            "price_display": "$14.99"
-          },
-          {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
-          },
-          {
-            "id": "en-kitsure-shoerack",
-            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
-            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
-            "price": 9.99,
-            "price_display": "$9.99"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          }
-        ],
-        "total": 109.46,
-        "remaining": 0.54,
-        "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$109.46",
-        "remaining_display": "$0.54",
-        "rationale_ko": "라이트바($30)+RGB($14.99)+가죽매트($13.99)+트레이($14.98)+행거($9.99)+신발장($9.99)+큐브($15.52) = $109.45 — 기숙사 방 전체를 $110에 업그레이드.",
-        "rationale_en": "Baseus light bar + RGB + leather pad + cable tray + clothes rack + shoe rack + cubes = $109.46: a whole dorm room upgraded for $110."
-      },
-      "room:220:warm": {
-        "key": "room:220:warm",
-        "region": "EN",
-        "space": "room",
-        "budget": 220,
-        "mood": "warm",
-        "currency": "USD",
-        "item_count": 7,
-        "items": [
-          {
-            "id": "en-ikea-raskog",
-            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
-            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
-            "price": 39.99,
-            "price_display": "$39.99"
-          },
-          {
-            "id": "en-ikea-tarnaby",
-            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
-            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
-            "price": 34.99,
-            "price_display": "$34.99"
-          },
-          {
-            "id": "en-genimo-rug",
-            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
-            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
-            "price": 32.99,
-            "price_display": "$32.99"
-          },
-          {
-            "id": "en-bedsure-comforter",
-            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
-            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
-            "price": 31.98,
-            "price_display": "$31.98"
-          },
-          {
-            "id": "en-owenie-sheer",
-            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
-            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
-            "price": 7.92,
-            "price_display": "$7.92"
-          },
-          {
-            "id": "en-ikea-kallax-2x2",
-            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
-            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
-            "price": 49.99,
-            "price_display": "$49.99"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          }
-        ],
-        "total": 213.38,
-        "remaining": 6.62,
-        "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$213.38",
-        "remaining_display": "$6.62",
-        "rationale_ko": "로스코그($39.99)+테르나뷔($34.99)+러그($32.99)+이불($31.98)+쉬폰($7.92)+칼락스($49.99)+큐브($15.52) = $213.38 — 웜톤에 진짜 수납력까지.",
-        "rationale_en": "RÅSKOG + TÄRNABY + GENIMO rug + Bedsure bedding + sheer + KALLAX 2×2 with 6 cubes = $213.38: warm look plus real storage capacity."
-      },
-      "room:220:minimal": {
-        "key": "room:220:minimal",
-        "region": "EN",
-        "space": "room",
-        "budget": 220,
-        "mood": "minimal",
-        "currency": "USD",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "en-ikea-kallax-2x2",
-            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
-            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
-            "price": 49.99,
-            "price_display": "$49.99"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          },
-          {
-            "id": "en-ikea-nissafors",
-            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
-            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
-            "price": 29.99,
-            "price_display": "$29.99"
-          },
-          {
-            "id": "en-ikea-lack",
-            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
-            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
-            "price": 16.99,
-            "price_display": "$16.99"
-          },
-          {
-            "id": "en-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
-            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
-            "price": 23.0,
-            "price_display": "$23.00"
-          },
-          {
-            "id": "en-bedsure-comforter",
-            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
-            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
-            "price": 31.98,
-            "price_display": "$31.98"
-          },
-          {
-            "id": "en-owenie-sheer",
-            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
-            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
-            "price": 7.92,
-            "price_display": "$7.92"
-          },
-          {
             "id": "en-ikea-fado",
             "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
             "name_en": "IKEA FADO table lamp (white, 10\")",
@@ -4686,159 +4880,11 @@
             "price_display": "$29.99"
           },
           {
-            "id": "en-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
-            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
-            "price": 9.99,
-            "price_display": "$9.99"
-          }
-        ],
-        "total": 215.37,
-        "remaining": 4.63,
-        "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$215.37",
-        "remaining_display": "$4.63",
-        "rationale_ko": "칼락스+니사포르스+락+EKET+큐브 6개로 숨길 수 있는 수납을 최대로, 화이트 침구·쉬폰·FADO 램프로 톤을 통일 = $215.37.",
-        "rationale_en": "KALLAX + NISSAFORS + LACK + EKET with 6 fabric cubes, white bedding, sheer and FADO lamp = $215.37: maximum hidden storage in a white palette."
-      },
-      "room:220:desk": {
-        "key": "room:220:desk",
-        "region": "EN",
-        "space": "room",
-        "budget": 220,
-        "mood": "desk",
-        "currency": "USD",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "en-ikea-raskog",
-            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
-            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
-            "price": 39.99,
-            "price_display": "$39.99"
-          },
-          {
-            "id": "en-ikea-kallax-2x2",
-            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
-            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
-            "price": 49.99,
-            "price_display": "$49.99"
-          },
-          {
-            "id": "en-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
-            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
-            "price": 23.0,
-            "price_display": "$23.00"
-          },
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
-          },
-          {
-            "id": "en-govee-strip",
-            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
-            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
-            "price": 14.99,
-            "price_display": "$14.99"
-          },
-          {
-            "id": "en-aothia-deskpad",
-            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
-            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
-            "price": 13.99,
-            "price_display": "$13.99"
-          },
-          {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
-          },
-          {
-            "id": "en-kitsure-shoerack",
-            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
-            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
-            "price": 9.99,
-            "price_display": "$9.99"
-          },
-          {
-            "id": "en-furinno-side",
-            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
-            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
-            "price": 18.76,
-            "price_display": "$18.76"
-          }
-        ],
-        "total": 215.69,
-        "remaining": 4.31,
-        "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$215.69",
-        "remaining_display": "$4.31",
-        "rationale_ko": "로스코그+칼락스+EKET+사이드테이블로 방 전체 수납을 잡고 라이트바·RGB·매트·트레이로 데스크존을 완성 = $215.68.",
-        "rationale_en": "RÅSKOG + KALLAX 2×2 + EKET + side table lock in whole-room storage; light bar, RGB, pad and tray finish the desk = $215.69."
-      },
-      "desk:40:warm": {
-        "key": "desk:40:warm",
-        "region": "EN",
-        "space": "desk",
-        "budget": 40,
-        "mood": "warm",
-        "currency": "USD",
-        "item_count": 2,
-        "items": [
-          {
-            "id": "en-ikea-fado",
-            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
-            "name_en": "IKEA FADO table lamp (white, 10\")",
-            "price": 29.99,
-            "price_display": "$29.99"
-          },
-          {
-            "id": "en-knodel-deskpad",
-            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
-            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
-            "price": 8.99,
-            "price_display": "$8.99"
-          }
-        ],
-        "total": 38.98,
-        "remaining": 1.02,
-        "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$38.98",
-        "remaining_display": "$1.02",
-        "rationale_ko": "FADO 램프($29.99)+가죽 매트($8.99) = $38.98 — 따뜻한 빛과 깔끔한 필기면을 $40에.",
-        "rationale_en": "FADO lamp ($29.99) + K KNODEL leather pad ($8.99) = $38.98: warm light and a clean writing surface for $40."
-      },
-      "desk:40:minimal": {
-        "key": "desk:40:minimal",
-        "region": "EN",
-        "space": "desk",
-        "budget": 40,
-        "mood": "minimal",
-        "currency": "USD",
-        "item_count": 3,
-        "items": [
-          {
-            "id": "en-aothia-deskpad",
-            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
-            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
-            "price": 13.99,
-            "price_display": "$13.99"
-          },
-          {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
           },
           {
             "id": "en-afcvkc-plants",
@@ -4846,39 +4892,13 @@
             "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
             "price": 9.49,
             "price_display": "$9.49"
-          }
-        ],
-        "total": 38.46,
-        "remaining": 1.54,
-        "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$38.46",
-        "remaining_display": "$1.54",
-        "rationale_ko": "가죽 패드($13.99)+무타공 케이블 트레이($14.98)+인조 아가베($9.49) = $38.46 — 깔끔한 면, 숨긴 선, 초록 포인트.",
-        "rationale_en": "Aothia pad + Litwaro tray + faux agave pair ($38.46): clean surface, hidden cables and one bit of green."
-      },
-      "desk:40:desk": {
-        "key": "desk:40:desk",
-        "region": "EN",
-        "space": "desk",
-        "budget": 40,
-        "mood": "desk",
-        "currency": "USD",
-        "item_count": 3,
-        "items": [
-          {
-            "id": "en-govee-strip",
-            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
-            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
-            "price": 14.99,
-            "price_display": "$14.99"
           },
           {
-            "id": "en-knodel-deskpad",
-            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
-            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
-            "price": 8.99,
-            "price_display": "$8.99"
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
           },
           {
             "id": "en-litwaro-tray",
@@ -4888,147 +4908,25 @@
             "price_display": "$14.98"
           }
         ],
-        "total": 38.96,
-        "remaining": 1.04,
+        "total": 98.36,
+        "remaining": 1.64,
         "within_budget": true,
-        "budget_display": "$40",
-        "total_display": "$38.96",
-        "remaining_display": "$1.04",
-        "rationale_ko": "Govee RGBIC 스트립($14.99)+매트($8.99)+트레이($14.98) = $38.96 — 책상을 게이밍처럼 보이게 하는 가장 싼 세 가지.",
-        "rationale_en": "Govee RGBIC strip + K KNODEL pad + Litwaro tray = $38.96: the three cheapest moves that make a desk look gaming."
+        "budget_display": "$100",
+        "total_display": "$98.36",
+        "remaining_display": "$1.64",
+        "rationale_ko": "Utopia white comforter, OWENIE sheer, FADO lamp, Etsy wall-art prints, Afcvkc plants, MULIG rack and a Litwaro cable tray — a clean white room reset under $100 총 $98.36으로 $100 예산의 98%를 활용합니다.",
+        "rationale_en": "Utopia white comforter, OWENIE sheer, FADO lamp, Etsy wall-art prints, Afcvkc plants, MULIG rack and a Litwaro cable tray — a clean white room reset under $100 Total $98.36 (98% of the $100 budget)."
       },
-      "desk:110:warm": {
-        "key": "desk:110:warm",
+      "room:100:desk": {
+        "key": "room:100:desk",
         "region": "EN",
-        "space": "desk",
-        "budget": 110,
-        "mood": "warm",
-        "currency": "USD",
-        "item_count": 5,
-        "items": [
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
-          },
-          {
-            "id": "en-ikea-fado",
-            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
-            "name_en": "IKEA FADO table lamp (white, 10\")",
-            "price": 29.99,
-            "price_display": "$29.99"
-          },
-          {
-            "id": "en-furinno-side",
-            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
-            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
-            "price": 18.76,
-            "price_display": "$18.76"
-          },
-          {
-            "id": "en-knodel-deskpad",
-            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
-            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
-            "price": 8.99,
-            "price_display": "$8.99"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          }
-        ],
-        "total": 103.26,
-        "remaining": 6.74,
-        "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$103.26",
-        "remaining_display": "$6.74",
-        "rationale_ko": "라이트바($30)+FADO($29.99)+3단 사이드테이블($18.76)+매트($8.99)+큐브($15.52) = $103.25 — 이중 조명과 옆 수납까지.",
-        "rationale_en": "Baseus i-Wok light bar + FADO lamp + Furinno 3-tier side table + leather pad + storage cubes = $103.26: layered light with side storage."
-      },
-      "desk:110:minimal": {
-        "key": "desk:110:minimal",
-        "region": "EN",
-        "space": "desk",
-        "budget": 110,
-        "mood": "minimal",
+        "space": "room",
+        "budget": 100,
+        "mood": "desk",
         "currency": "USD",
         "item_count": 6,
         "items": [
           {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
-          },
-          {
-            "id": "en-aothia-deskpad",
-            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
-            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
-            "price": 13.99,
-            "price_display": "$13.99"
-          },
-          {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
-          },
-          {
-            "id": "en-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
-            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
-            "price": 23.0,
-            "price_display": "$23.00"
-          },
-          {
-            "id": "en-ikea-mulig",
-            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
-            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
-            "price": 9.99,
-            "price_display": "$9.99"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
-          }
-        ],
-        "total": 107.48,
-        "remaining": 2.52,
-        "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$107.48",
-        "remaining_display": "$2.52",
-        "rationale_ko": "라이트바($30)+패드($13.99)+트레이($14.98)+EKET($23)+행거($9.99)+큐브($15.52) = $107.47 — 조명·수납·화이트 데스크.",
-        "rationale_en": "Baseus light bar + Aothia pad + Litwaro tray + EKET + MULIG + cubes = $107.48: illumination, storage and a clean white desk."
-      },
-      "desk:110:desk": {
-        "key": "desk:110:desk",
-        "region": "EN",
-        "space": "desk",
-        "budget": 110,
-        "mood": "desk",
-        "currency": "USD",
-        "item_count": 7,
-        "items": [
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
-          },
-          {
             "id": "en-govee-strip",
             "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
             "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
@@ -5050,6 +4948,13 @@
             "price_display": "$14.98"
           },
           {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
             "id": "en-ikea-mulig",
             "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
             "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
@@ -5057,58 +4962,37 @@
             "price_display": "$9.99"
           },
           {
-            "id": "en-kitsure-shoerack",
-            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
-            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
-            "price": 9.99,
-            "price_display": "$9.99"
-          },
-          {
-            "id": "en-afcvkc-plants",
-            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
-            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
-            "price": 9.49,
-            "price_display": "$9.49"
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
           }
         ],
-        "total": 98.43,
+        "total": 88.43,
         "remaining": 11.57,
         "within_budget": true,
-        "budget_display": "$110",
-        "total_display": "$98.43",
+        "budget_display": "$100",
+        "total_display": "$88.43",
         "remaining_display": "$11.57",
-        "rationale_ko": "라이트바+RGB+매트+트레이+행거+신발장+조화 = $98.42 — 게이밍 데스크 필수템을 $100 미만으로.",
-        "rationale_en": "Baseus light bar + Govee RGBIC + pad + tray + clothes rack + shoe rack + plants = $98.43: full gaming-desk essentials under $100."
+        "rationale_ko": "Govee RGBIC strip, K KNODEL desk mat, Litwaro cable tray, Afcvkc plants, MULIG rack and FADO lamp: mood, cable control and storage for a studio's desk zone 총 $88.43으로 $100 예산의 88%를 활용합니다.",
+        "rationale_en": "Govee RGBIC strip, K KNODEL desk mat, Litwaro cable tray, Afcvkc plants, MULIG rack and FADO lamp: mood, cable control and storage for a studio's desk zone Total $88.43 (88% of the $100 budget)."
       },
-      "desk:220:warm": {
-        "key": "desk:220:warm",
+      "desk:100:warm": {
+        "key": "desk:100:warm",
         "region": "EN",
         "space": "desk",
-        "budget": 220,
+        "budget": 100,
         "mood": "warm",
         "currency": "USD",
-        "item_count": 9,
+        "item_count": 7,
         "items": [
           {
-            "id": "en-ikea-raskog",
-            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
-            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
-            "price": 39.99,
-            "price_display": "$39.99"
-          },
-          {
-            "id": "en-ikea-tarnaby",
-            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
-            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
-            "price": 34.99,
-            "price_display": "$34.99"
-          },
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
           },
           {
             "id": "en-aothia-deskpad",
@@ -5125,25 +5009,72 @@
             "price_display": "$14.98"
           },
           {
-            "id": "en-furinno-side",
-            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
-            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
-            "price": 18.76,
-            "price_display": "$18.76"
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
           },
           {
-            "id": "en-vasagle-shelf",
-            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
-            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
-            "price": 29.99,
-            "price_display": "$29.99"
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
           },
           {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-knodel-deskpad",
+            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
+            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
+            "price": 8.99,
+            "price_display": "$8.99"
+          }
+        ],
+        "total": 93.43,
+        "remaining": 6.57,
+        "within_budget": true,
+        "budget_display": "$100",
+        "total_display": "$93.43",
+        "remaining_display": "$6.57",
+        "rationale_ko": "FADO lamp + Aothia leather pad + Litwaro tray + Afcvkc plants + Etsy prints + MULIG rack + K KNODEL mat: a warm, tidy $100 desk refresh 총 $93.43으로 $100 예산의 93%를 활용합니다.",
+        "rationale_en": "FADO lamp + Aothia leather pad + Litwaro tray + Afcvkc plants + Etsy prints + MULIG rack + K KNODEL mat: a warm, tidy $100 desk refresh Total $93.43 (93% of the $100 budget)."
+      },
+      "desk:100:minimal": {
+        "key": "desk:100:minimal",
+        "region": "EN",
+        "space": "desk",
+        "budget": 100,
+        "mood": "minimal",
+        "currency": "USD",
+        "item_count": 8,
+        "items": [
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-ali-30cm-lightbar",
+            "name_ko": "30CM LED 모니터 라이트바 (무단계 조도, AliExpress) [EN]",
+            "name_en": "30 cm LED Monitor Light Bar (stepless dimming, AliExpress)",
+            "price": 6.18,
+            "price_display": "$6.18"
           },
           {
             "id": "en-afcvkc-plants",
@@ -5151,53 +5082,6 @@
             "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
             "price": 9.49,
             "price_display": "$9.49"
-          }
-        ],
-        "total": 207.71,
-        "remaining": 12.29,
-        "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$207.71",
-        "remaining_display": "$12.29",
-        "rationale_ko": "로스코그($39.99)+테르나뷔($34.99)+라이트바($30)+패드·트레이+사이드테이블+3단 책장+큐브+조화 = $207.70 — 따뜻하고 완비된 데스크 생태계.",
-        "rationale_en": "RÅSKOG + TÄRNABY + Baseus light bar + pad + tray + Furinno table + VASAGLE shelf + cubes + plants = $207.71: warm, fully built desk ecosystem."
-      },
-      "desk:220:minimal": {
-        "key": "desk:220:minimal",
-        "region": "EN",
-        "space": "desk",
-        "budget": 220,
-        "mood": "minimal",
-        "currency": "USD",
-        "item_count": 9,
-        "items": [
-          {
-            "id": "en-ikea-kallax-2x2",
-            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
-            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
-            "price": 49.99,
-            "price_display": "$49.99"
-          },
-          {
-            "id": "en-ikea-eket",
-            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
-            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
-            "price": 23.0,
-            "price_display": "$23.00"
-          },
-          {
-            "id": "en-ikea-lack",
-            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
-            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
-            "price": 16.99,
-            "price_display": "$16.99"
-          },
-          {
-            "id": "en-baseus-iwok",
-            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
-            "name_en": "Baseus i-Wok Monitor Light Bar",
-            "price": 30.0,
-            "price_display": "$30.00"
           },
           {
             "id": "en-ikea-fado",
@@ -5214,46 +5098,1359 @@
             "price_display": "$9.99"
           },
           {
-            "id": "en-aothia-deskpad",
-            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
-            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
-            "price": 13.99,
-            "price_display": "$13.99"
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
           },
           {
-            "id": "en-litwaro-tray",
-            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
-            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
-            "price": 14.98,
-            "price_display": "$14.98"
-          },
-          {
-            "id": "en-amazonbasics-bins",
-            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
-            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
-            "price": 15.52,
-            "price_display": "$15.52"
+            "id": "en-knodel-deskpad",
+            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
+            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
+            "price": 8.99,
+            "price_display": "$8.99"
           }
         ],
-        "total": 204.45,
-        "remaining": 15.55,
+        "total": 99.61,
+        "remaining": 0.39,
         "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$204.45",
-        "remaining_display": "$15.55",
-        "rationale_ko": "칼락스+EKET+락+행거로 수납을 쌓고 라이트바·FADO·패드·트레이로 조명과 면을 정리 = $204.44 — 선반과 조명을 한 번에 화이트로.",
-        "rationale_en": "KALLAX 2×2 + EKET + LACK + MULIG shelving with Baseus light bar, FADO lamp, pads and tray = $204.45: shelving and desk lighting in one white package."
+        "budget_display": "$100",
+        "total_display": "$99.61",
+        "remaining_display": "$0.39",
+        "rationale_ko": "Aothia leather pad, Litwaro tray, 30 cm light bar, FADO lamp, MULIG rack, Etsy prints, K KNODEL mat and Afcvkc plants — a hotel-clean white desk for under $100 총 $99.61으로 $100 예산의 100%를 활용합니다.",
+        "rationale_en": "Aothia leather pad, Litwaro tray, 30 cm light bar, FADO lamp, MULIG rack, Etsy prints, K KNODEL mat and Afcvkc plants — a hotel-clean white desk for under $100 Total $99.61 (100% of the $100 budget)."
       },
-      "desk:220:desk": {
-        "key": "desk:220:desk",
+      "desk:100:desk": {
+        "key": "desk:100:desk",
         "region": "EN",
         "space": "desk",
-        "budget": 220,
+        "budget": 100,
         "mood": "desk",
         "currency": "USD",
         "item_count": 8,
         "items": [
           {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-knodel-deskpad",
+            "name_ko": "K KNODEL 대형 사무용 가죽 데스크매트 31.5×15.7\" (다크 블루) [US]",
+            "name_en": "K KNODEL Large Office Desk Mat 31.5×15.7\" (Dark Blue)",
+            "price": 8.99,
+            "price_display": "$8.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-ali-30cm-lightbar",
+            "name_ko": "30CM LED 모니터 라이트바 (무단계 조도, AliExpress) [EN]",
+            "name_en": "30 cm LED Monitor Light Bar (stepless dimming, AliExpress)",
+            "price": 6.18,
+            "price_display": "$6.18"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          }
+        ],
+        "total": 84.61,
+        "remaining": 15.39,
+        "within_budget": true,
+        "budget_display": "$100",
+        "total_display": "$84.61",
+        "remaining_display": "$15.39",
+        "rationale_ko": "Govee RGBIC strip, K KNODEL mat, Litwaro cable tray, 30 cm light bar, Aothia pad, MULIG rack, Etsy prints and Afcvkc plants: full gaming-desk basics under $100 총 $84.61으로 $100 예산의 85%를 활용합니다.",
+        "rationale_en": "Govee RGBIC strip, K KNODEL mat, Litwaro cable tray, 30 cm light bar, Aothia pad, MULIG rack, Etsy prints and Afcvkc plants: full gaming-desk basics under $100 Total $84.61 (85% of the $100 budget)."
+      },
+      "room:250:warm": {
+        "key": "room:250:warm",
+        "region": "EN",
+        "space": "room",
+        "budget": 250,
+        "mood": "warm",
+        "currency": "USD",
+        "item_count": 10,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-genimo-rug",
+            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
+            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
+            "price": 32.99,
+            "price_display": "$32.99"
+          },
+          {
+            "id": "en-bedsure-comforter",
+            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
+            "price": 31.98,
+            "price_display": "$31.98"
+          },
+          {
+            "id": "en-owenie-sheer",
+            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
+            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
+            "price": 7.92,
+            "price_display": "$7.92"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          }
+        ],
+        "total": 245.86,
+        "remaining": 4.14,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$245.86",
+        "remaining_display": "$4.14",
+        "rationale_ko": "RÅSKOG cart + TÄRNABY lamp + GENIMO rug + Bedsure comforter + OWENIE sheer + KALLAX 2×2 with 6 fabric cubes + LACK side table, plus plants and wall-art prints — the complete warm room for $250 총 $245.86으로 $250 예산의 98%를 활용합니다.",
+        "rationale_en": "RÅSKOG cart + TÄRNABY lamp + GENIMO rug + Bedsure comforter + OWENIE sheer + KALLAX 2×2 with 6 fabric cubes + LACK side table, plus plants and wall-art prints — the complete warm room for $250 Total $245.86 (98% of the $250 budget)."
+      },
+      "room:250:minimal": {
+        "key": "room:250:minimal",
+        "region": "EN",
+        "space": "room",
+        "budget": 250,
+        "mood": "minimal",
+        "currency": "USD",
+        "item_count": 12,
+        "items": [
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-bedsure-comforter",
+            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
+            "price": 31.98,
+            "price_display": "$31.98"
+          },
+          {
+            "id": "en-owenie-sheer",
+            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
+            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
+            "price": 7.92,
+            "price_display": "$7.92"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          }
+        ],
+        "total": 244.85,
+        "remaining": 5.15,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$244.85",
+        "remaining_display": "$5.15",
+        "rationale_ko": "KALLAX 2×2, NISSAFORS cart, LACK, EKET, MULIG rack and 6 fabric cubes lock in hidden storage; Bedsure bedding, OWENIE sheer, FADO lamp, prints, plants and a desk pad keep the palette white for $250 총 $244.85으로 $250 예산의 98%를 활용합니다.",
+        "rationale_en": "KALLAX 2×2, NISSAFORS cart, LACK, EKET, MULIG rack and 6 fabric cubes lock in hidden storage; Bedsure bedding, OWENIE sheer, FADO lamp, prints, plants and a desk pad keep the palette white for $250 Total $244.85 (98% of the $250 budget)."
+      },
+      "room:250:desk": {
+        "key": "room:250:desk",
+        "region": "EN",
+        "space": "room",
+        "budget": 250,
+        "mood": "desk",
+        "currency": "USD",
+        "item_count": 11,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-kitsure-shoerack",
+            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
+            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-utopia-comforter",
+            "name_ko": "Utopia Bedding Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Utopia Bedding Queen Comforter Set (Beige, 3-Piece)",
+            "price": 19.99,
+            "price_display": "$19.99"
+          }
+        ],
+        "total": 245.17,
+        "remaining": 4.83,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$245.17",
+        "remaining_display": "$4.83",
+        "rationale_ko": "RÅSKOG + KALLAX + EKET + Furinno side table hold the room's storage; Baseus light bar, Govee RGBIC, leather pad, Litwaro tray, shoe rack, Utopia bedding and plants upgrade the whole dorm room for $250 총 $245.17으로 $250 예산의 98%를 활용합니다.",
+        "rationale_en": "RÅSKOG + KALLAX + EKET + Furinno side table hold the room's storage; Baseus light bar, Govee RGBIC, leather pad, Litwaro tray, shoe rack, Utopia bedding and plants upgrade the whole dorm room for $250 Total $245.17 (98% of the $250 budget)."
+      },
+      "desk:250:warm": {
+        "key": "desk:250:warm",
+        "region": "EN",
+        "space": "desk",
+        "budget": 250,
+        "mood": "warm",
+        "currency": "USD",
+        "item_count": 11,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          }
+        ],
+        "total": 230.7,
+        "remaining": 19.3,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$230.70",
+        "remaining_display": "$19.30",
+        "rationale_ko": "RÅSKOG cart + TÄRNABY + FADO lamps + Baseus light bar give layered warm light; Aothia pad, Litwaro tray, Furinno side table, LACK, 6 fabric cubes, plants and prints — a complete warm desk for $250 총 $230.70으로 $250 예산의 92%를 활용합니다.",
+        "rationale_en": "RÅSKOG cart + TÄRNABY + FADO lamps + Baseus light bar give layered warm light; Aothia pad, Litwaro tray, Furinno side table, LACK, 6 fabric cubes, plants and prints — a complete warm desk for $250 Total $230.70 (92% of the $250 budget)."
+      },
+      "desk:250:minimal": {
+        "key": "desk:250:minimal",
+        "region": "EN",
+        "space": "desk",
+        "budget": 250,
+        "mood": "minimal",
+        "currency": "USD",
+        "item_count": 12,
+        "items": [
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          }
+        ],
+        "total": 249.93,
+        "remaining": 0.07,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$249.93",
+        "remaining_display": "$0.07",
+        "rationale_ko": "KALLAX 2×2 + EKET + LACK + NISSAFORS + MULIG rack stack white storage; Baseus light bar, FADO lamp, Aothia pad, Litwaro tray, 6 cubes, plants and prints finish a hotel-clean desk for $250 총 $249.93으로 $250 예산의 100%를 활용합니다.",
+        "rationale_en": "KALLAX 2×2 + EKET + LACK + NISSAFORS + MULIG rack stack white storage; Baseus light bar, FADO lamp, Aothia pad, Litwaro tray, 6 cubes, plants and prints finish a hotel-clean desk for $250 Total $249.93 (100% of the $250 budget)."
+      },
+      "desk:250:desk": {
+        "key": "desk:250:desk",
+        "region": "EN",
+        "space": "desk",
+        "budget": 250,
+        "mood": "desk",
+        "currency": "USD",
+        "item_count": 11,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-kitsure-shoerack",
+            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
+            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-etsy-prints",
+            "name_ko": "Etsy 미니멀리스트 월아트 프린트 세트 (디지털 다운로드, 2장) [US]",
+            "name_en": "Etsy Minimalist Wall Art Print Set of 2 (Digital Download)",
+            "price": 6.0,
+            "price_display": "$6.00"
+          }
+        ],
+        "total": 229.4,
+        "remaining": 20.6,
+        "within_budget": true,
+        "budget_display": "$250",
+        "total_display": "$229.40",
+        "remaining_display": "$20.60",
+        "rationale_ko": "RÅSKOG + KALLAX + NISSAFORS + shoe rack build the storage tower; Baseus light bar, Govee RGBIC, Aothia pad, Litwaro tray, plants and prints finish the RGB gaming desk for $250 총 $229.40으로 $250 예산의 92%를 활용합니다.",
+        "rationale_en": "RÅSKOG + KALLAX + NISSAFORS + shoe rack build the storage tower; Baseus light bar, Govee RGBIC, Aothia pad, Litwaro tray, plants and prints finish the RGB gaming desk for $250 Total $229.40 (92% of the $250 budget)."
+      },
+      "room:500:warm": {
+        "key": "room:500:warm",
+        "region": "EN",
+        "space": "room",
+        "budget": 500,
+        "mood": "warm",
+        "currency": "USD",
+        "item_count": 16,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-genimo-rug",
+            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
+            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
+            "price": 32.99,
+            "price_display": "$32.99"
+          },
+          {
+            "id": "en-bedsure-comforter",
+            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
+            "price": 31.98,
+            "price_display": "$31.98"
+          },
+          {
+            "id": "en-owenie-sheer",
+            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
+            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
+            "price": 7.92,
+            "price_display": "$7.92"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-vasagle-shelf",
+            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
+            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          }
+        ],
+        "total": 422.07,
+        "remaining": 77.93,
+        "within_budget": true,
+        "budget_display": "$500",
+        "total_display": "$422.07",
+        "remaining_display": "$77.93",
+        "rationale_ko": "RÅSKOG + NISSAFORS carts, KALLAX 2×2, VASAGLE shelf, EKET, LACK and Furinno side table plus 6 fabric cubes maximize storage; TÄRNABY, FADO and Baseus light bar layer the light, with GENIMO rug, Bedsure bedding, OWENIE sheer and Govee strip — the full warm room for $500 총 $422.07으로 $500 예산의 84%를 활용합니다.",
+        "rationale_en": "RÅSKOG + NISSAFORS carts, KALLAX 2×2, VASAGLE shelf, EKET, LACK and Furinno side table plus 6 fabric cubes maximize storage; TÄRNABY, FADO and Baseus light bar layer the light, with GENIMO rug, Bedsure bedding, OWENIE sheer and Govee strip — the full warm room for $500 Total $422.07 (84% of the $500 budget)."
+      },
+      "room:500:minimal": {
+        "key": "room:500:minimal",
+        "region": "EN",
+        "space": "room",
+        "budget": 500,
+        "mood": "minimal",
+        "currency": "USD",
+        "item_count": 16,
+        "items": [
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-bedsure-comforter",
+            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
+            "price": 31.98,
+            "price_display": "$31.98"
+          },
+          {
+            "id": "en-owenie-sheer",
+            "name_ko": "OWENIE 화이트 쉬폰 커튼 84인치 2장 세트 (42×84\") [US]",
+            "name_en": "OWENIE White Sheer Curtains 84\" Long, 2 Panels (42×84\")",
+            "price": 7.92,
+            "price_display": "$7.92"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-genimo-rug",
+            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
+            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
+            "price": 32.99,
+            "price_display": "$32.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-vasagle-shelf",
+            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
+            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          }
+        ],
+        "total": 413.3,
+        "remaining": 86.7,
+        "within_budget": true,
+        "budget_display": "$500",
+        "total_display": "$413.30",
+        "remaining_display": "$86.70",
+        "rationale_ko": "KALLAX + VASAGLE + EKET + LACK + two carts and 6 fabric cubes build an all-white storage wall; Bedsure bedding, OWENIE sheer, FADO and TÄRNABY lamps, Baseus light bar, Govee strip, GENIMO rug and Litwaro tray complete the $500 minimal room 총 $413.30으로 $500 예산의 83%를 활용합니다.",
+        "rationale_en": "KALLAX + VASAGLE + EKET + LACK + two carts and 6 fabric cubes build an all-white storage wall; Bedsure bedding, OWENIE sheer, FADO and TÄRNABY lamps, Baseus light bar, Govee strip, GENIMO rug and Litwaro tray complete the $500 minimal room Total $413.30 (83% of the $500 budget)."
+      },
+      "room:500:desk": {
+        "key": "room:500:desk",
+        "region": "EN",
+        "space": "room",
+        "budget": 500,
+        "mood": "desk",
+        "currency": "USD",
+        "item_count": 16,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-genimo-rug",
+            "name_ko": "GENIMO 4×6 워셔블 러그 (그레이 베이지, 빈티지 플로럴) [US]",
+            "name_en": "GENIMO 4×6 Washable Area Rug (Gray Beige, Vintage Floral)",
+            "price": 32.99,
+            "price_display": "$32.99"
+          },
+          {
+            "id": "en-bedsure-comforter",
+            "name_ko": "Bedsure Queen 차렵이불 세트 (베이지, 3피스) [US]",
+            "name_en": "Bedsure Queen Comforter Set, Prewashed Beige, 3-Piece",
+            "price": 31.98,
+            "price_display": "$31.98"
+          },
+          {
+            "id": "en-vasagle-shelf",
+            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
+            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          }
+        ],
+        "total": 422.11,
+        "remaining": 77.89,
+        "within_budget": true,
+        "budget_display": "$500",
+        "total_display": "$422.11",
+        "remaining_display": "$77.89",
+        "rationale_ko": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK + Furinno hold everything; Baseus light bar, Govee RGBIC, Aothia pad and Litwaro tray build the desk zone, with TÄRNABY, FADO, GENIMO rug, Bedsure bedding and plants — the $500 room-wide desk upgrade 총 $422.11으로 $500 예산의 84%를 활용합니다.",
+        "rationale_en": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK + Furinno hold everything; Baseus light bar, Govee RGBIC, Aothia pad and Litwaro tray build the desk zone, with TÄRNABY, FADO, GENIMO rug, Bedsure bedding and plants — the $500 room-wide desk upgrade Total $422.11 (84% of the $500 budget)."
+      },
+      "desk:500:warm": {
+        "key": "desk:500:warm",
+        "region": "EN",
+        "space": "desk",
+        "budget": 500,
+        "mood": "warm",
+        "currency": "USD",
+        "item_count": 16,
+        "items": [
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-vasagle-shelf",
+            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
+            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          },
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-ikea-forsasong",
+            "name_ko": "이케아 FÖRSÄSONG 푀르세송 전선정리 트레이 15인치 (화이트) [US]",
+            "name_en": "IKEA FÖRSÄSONG cable management tray (white, 15\")",
+            "price": 12.99,
+            "price_display": "$12.99"
+          }
+        ],
+        "total": 385.65,
+        "remaining": 114.35,
+        "within_budget": true,
+        "budget_display": "$500",
+        "total_display": "$385.65",
+        "remaining_display": "$114.35",
+        "rationale_ko": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK hold the side storage; TÄRNABY, FADO and Baseus light bar create layered warm light, with Aothia pad, Litwaro tray, FÖRSÄSONG tray, Govee strip, 6 cubes and plants — the finished $500 warm desk 총 $385.65으로 $500 예산의 77%를 활용합니다.",
+        "rationale_en": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK hold the side storage; TÄRNABY, FADO and Baseus light bar create layered warm light, with Aothia pad, Litwaro tray, FÖRSÄSONG tray, Govee strip, 6 cubes and plants — the finished $500 warm desk Total $385.65 (77% of the $500 budget)."
+      },
+      "desk:500:minimal": {
+        "key": "desk:500:minimal",
+        "region": "EN",
+        "space": "desk",
+        "budget": 500,
+        "mood": "minimal",
+        "currency": "USD",
+        "item_count": 17,
+        "items": [
+          {
+            "id": "en-ikea-kallax-2x2",
+            "name_ko": "이케아 KALLAX 칼락스 선반유닛 77×77cm (화이트) [US]",
+            "name_en": "IKEA KALLAX shelf unit (white, 30⅛×30⅛\")",
+            "price": 49.99,
+            "price_display": "$49.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-baseus-iwok",
+            "name_ko": "Baseus i-Wok 모니터 라이트바 [US]",
+            "name_en": "Baseus i-Wok Monitor Light Bar",
+            "price": 30.0,
+            "price_display": "$30.00"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-mulig",
+            "name_ko": "이케아 MULIG 물리그 옷걸이행거 99×152cm (화이트) [US]",
+            "name_en": "IKEA MULIG clothes rack (white, 39×18⅛×59⅞\")",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-aothia-deskpad",
+            "name_ko": "Aothia 가죽 데스크 패드 31.5×15.7\" (브라운) [US]",
+            "name_en": "Aothia Leather Desk Pad 31.5×15.7\" (Brown)",
+            "price": 13.99,
+            "price_display": "$13.99"
+          },
+          {
+            "id": "en-litwaro-tray",
+            "name_ko": "Litwaro 무타공 언더데스크 케이블 트레이 (클램프식) [US]",
+            "name_en": "Litwaro Under Desk Cable Management Tray, No Drill, Clamp Mount",
+            "price": 14.98,
+            "price_display": "$14.98"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-ikea-raskog",
+            "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
+            "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
+            "price": 39.99,
+            "price_display": "$39.99"
+          },
+          {
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-vasagle-shelf",
+            "name_ko": "VASAGLE BARNET 3단 슬림 책장 (러스틱 브라운·블랙) [US]",
+            "name_en": "VASAGLE BARNET 3-Tier Bookshelf (Rustic Brown & Matte Black)",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-govee-strip",
+            "name_ko": "Govee 16.4ft RGBIC LED 스트립 조명 (앱 제어) [US]",
+            "name_en": "Govee 16.4ft RGBIC LED Strip Lights, APP Control",
+            "price": 14.99,
+            "price_display": "$14.99"
+          },
+          {
+            "id": "en-ikea-forsasong",
+            "name_ko": "이케아 FÖRSÄSONG 푀르세송 전선정리 트레이 15인치 (화이트) [US]",
+            "name_en": "IKEA FÖRSÄSONG cable management tray (white, 15\")",
+            "price": 12.99,
+            "price_display": "$12.99"
+          },
+          {
+            "id": "en-kitsure-shoerack",
+            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
+            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
+            "price": 9.99,
+            "price_display": "$9.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
+          }
+        ],
+        "total": 386.87,
+        "remaining": 113.13,
+        "within_budget": true,
+        "budget_display": "$500",
+        "total_display": "$386.87",
+        "remaining_display": "$113.13",
+        "rationale_ko": "KALLAX + VASAGLE + EKET + LACK + two carts + MULIG rack + 6 fabric cubes deliver maximum hidden storage; Baseus light bar, FADO, TÄRNABY, Aothia pad, Litwaro tray, FÖRSÄSONG tray, shoe rack and plants complete the $500 white desk 총 $386.87으로 $500 예산의 77%를 활용합니다.",
+        "rationale_en": "KALLAX + VASAGLE + EKET + LACK + two carts + MULIG rack + 6 fabric cubes deliver maximum hidden storage; Baseus light bar, FADO, TÄRNABY, Aothia pad, Litwaro tray, FÖRSÄSONG tray, shoe rack and plants complete the $500 white desk Total $386.87 (77% of the $500 budget)."
+      },
+      "desk:500:desk": {
+        "key": "desk:500:desk",
+        "region": "EN",
+        "space": "desk",
+        "budget": 500,
+        "mood": "desk",
+        "currency": "USD",
+        "item_count": 16,
+        "items": [
+          {
             "id": "en-ikea-raskog",
             "name_ko": "이케아 RÅSKOG 로스코그 유틸리티 카트 (화이트, 35×45×77cm) [US]",
             "name_en": "IKEA RÅSKOG utility cart (white, 13¾×17¾×30⅜\")",
@@ -5303,21 +6500,77 @@
             "price_display": "$14.98"
           },
           {
-            "id": "en-kitsure-shoerack",
-            "name_ko": "Kitsure 3단 신발장 27.5인치 (블랙) [US]",
-            "name_en": "Kitsure Shoe Rack 3-Tier, 27.5\" Wide (Black)",
-            "price": 9.99,
-            "price_display": "$9.99"
+            "id": "en-ikea-tarnaby",
+            "name_ko": "이케아 TÄRNABY 테르나뷔 탁상스탠드 밝기조절 (앤트러싸이트) [US]",
+            "name_en": "IKEA TÄRNABY dimmable table lamp (anthracite, 10\")",
+            "price": 34.99,
+            "price_display": "$34.99"
+          },
+          {
+            "id": "en-ikea-nissafors",
+            "name_ko": "이케아 NISSAFORS 니사포르스 유틸리티 카트 (블랙, 50.5×30×83cm) [US]",
+            "name_en": "IKEA NISSAFORS utility cart (black, 19⅞×11¾×32⅝\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-fado",
+            "name_ko": "이케아 FADO 파도 테이블 램프 25cm (화이트) [US]",
+            "name_en": "IKEA FADO table lamp (white, 10\")",
+            "price": 29.99,
+            "price_display": "$29.99"
+          },
+          {
+            "id": "en-ikea-eket",
+            "name_ko": "이케아 EKET 에케트 수납장 35×25×35cm (화이트) [US]",
+            "name_en": "IKEA EKET cabinet (white, 13¾×9⅞×13¾\")",
+            "price": 23.0,
+            "price_display": "$23.00"
+          },
+          {
+            "id": "en-furinno-side",
+            "name_ko": "Furinno JUST 3단 사이드테이블 (소노마 오크) [US]",
+            "name_en": "Furinno JUST Toolless 3-Tier Side Table (Sonoma Oak)",
+            "price": 18.76,
+            "price_display": "$18.76"
+          },
+          {
+            "id": "en-ikea-lack",
+            "name_ko": "이케아 LACK 라크 사이드테이블 55×55cm (화이트) [US]",
+            "name_en": "IKEA LACK side table (white, 21⅝×21⅝\")",
+            "price": 16.99,
+            "price_display": "$16.99"
+          },
+          {
+            "id": "en-amazonbasics-bins",
+            "name_ko": "Amazon Basics 접이식 패브릭 수납 큐브 6개 세트 (베이지, 10.5×10.5×11\") [US]",
+            "name_en": "Amazon Basics Collapsible Fabric Storage Cubes 6-Pack (Beige, 10.5×10.5×11\")",
+            "price": 15.52,
+            "price_display": "$15.52"
+          },
+          {
+            "id": "en-ikea-forsasong",
+            "name_ko": "이케아 FÖRSÄSONG 푀르세송 전선정리 트레이 15인치 (화이트) [US]",
+            "name_en": "IKEA FÖRSÄSONG cable management tray (white, 15\")",
+            "price": 12.99,
+            "price_display": "$12.99"
+          },
+          {
+            "id": "en-afcvkc-plants",
+            "name_ko": "Afcvkc 인조 아가베 화분 2종 세트 (그린+퍼플) [US]",
+            "name_en": "Afcvkc 2 Set Real-Touch Artificial Agave Plants in Pot",
+            "price": 9.49,
+            "price_display": "$9.49"
           }
         ],
-        "total": 203.92,
-        "remaining": 16.08,
+        "total": 385.65,
+        "remaining": 114.35,
         "within_budget": true,
-        "budget_display": "$220",
-        "total_display": "$203.92",
-        "remaining_display": "$16.08",
-        "rationale_ko": "로스코그+칼락스+3단 책장으로 수납 타워를 세우고 라이트바·RGB·패드·트레이·신발장까지 = $213.91 — $220에 수납과 RGB 데스크를 모두.",
-        "rationale_en": "RÅSKOG + KALLAX + VASAGLE shelf build a storage tower, plus light bar, Govee RGBIC, pad, tray and shoe rack = $203.92 for $220."
+        "budget_display": "$500",
+        "total_display": "$385.65",
+        "remaining_display": "$114.35",
+        "rationale_ko": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK + Furinno tower up storage; Baseus light bar, Govee RGBIC, TÄRNABY, FADO, Aothia pad, Litwaro tray, FÖRSÄSONG tray, 6 cubes and plants — the full $500 gaming desk 총 $385.65으로 $500 예산의 77%를 활용합니다.",
+        "rationale_en": "RÅSKOG + NISSAFORS + KALLAX + VASAGLE + EKET + LACK + Furinno tower up storage; Baseus light bar, Govee RGBIC, TÄRNABY, FADO, Aothia pad, Litwaro tray, FÖRSÄSONG tray, 6 cubes and plants — the full $500 gaming desk Total $385.65 (77% of the $500 budget)."
       }
     }
   },

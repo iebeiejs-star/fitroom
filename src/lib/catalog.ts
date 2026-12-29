@@ -18,15 +18,15 @@ export const catalog = rawCatalog as unknown as Catalog;
 
 export const REGION_BY_LANG: Record<Lang, Region> = { ko: "KR", en: "EN" };
 
-/** 예산 티어 — KR: 5만/15만/30만 원, EN: $40/$110/$220 */
+/** 예산 티어 — KR: 10만/30만/50만 원, EN: $100/$250/$500 */
 export const BUDGET_VALUES: Record<Lang, number[]> = {
-  ko: [50000, 150000, 300000],
-  en: [40, 110, 220],
+  ko: [100000, 300000, 500000],
+  en: [100, 250, 500],
 };
 
 export const BUDGET_LABELS: Record<Lang, string[]> = {
-  ko: ["5만 원", "15만 원", "30만 원"],
-  en: ["$40", "$110", "$220"],
+  ko: ["10만 원", "30만 원", "50만 원"],
+  en: ["$100", "$250", "$500"],
 };
 
 export const SPACES: Space[] = ["room", "desk"];

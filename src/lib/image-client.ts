@@ -110,6 +110,7 @@ export async function urlToDataUrl(url: string): Promise<string> {
 export function sampleImagePath(space: Space, kind: "before" | number): string {
   const base = space === "room" ? "room" : "desk";
   if (kind === "before") return `/samples/before_${base}.jpg`;
+  // 파일명은 초기 샘플 인덱스 이름(_5/_15/_30)을 유지 (티어 값은 10만/30만/50만 원)
   const budget = [5, 15, 30][kind] ?? 15;
   return `/samples/after_${base}_${budget}.jpg`;
 }

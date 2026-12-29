@@ -11,6 +11,7 @@ import {
 } from "./prompts";
 import {
   ANALYSIS_TIMEOUT_MS,
+  DEFAULT_GEMINI_MODEL,
   errorMessage,
   getGeminiApiKey,
   getOpenAiApiKey,
@@ -124,7 +125,7 @@ async function runGeminiAnalysis(
   input: AnalysisStepInput,
 ): Promise<AnalysisStepOutput> {
   const key = getGeminiApiKey();
-  const model = (process.env.GEMINI_MODEL ?? "").trim() || "gemini-2.5-flash";
+  const model = (process.env.GEMINI_MODEL ?? "").trim() || DEFAULT_GEMINI_MODEL;
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
     model,
   )}:generateContent`;

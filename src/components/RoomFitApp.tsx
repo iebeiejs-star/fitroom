@@ -177,7 +177,7 @@ export function RoomFitApp() {
       config !== null && (!config.analysis || Boolean(liveResult));
     if (liveResult?.afterImage) {
       afterSrc = liveResult.afterImage;
-      afterAlt = lang === "ko" ? "After — AI 변환 결과" : "After — AI result";
+      afterAlt = lang === "ko" ? "After — 스타일링 결과" : "After — styled result";
       captionKey = t.capAfterLive;
       captionValue = `${budgetLabel} · ${moodLabel}`;
     } else if (canSimulate) {
@@ -199,7 +199,7 @@ export function RoomFitApp() {
     captionValue = `${budgetLabel} · ${moodLabel}`;
     if (liveResult?.afterImage) {
       afterSrc = liveResult.afterImage;
-      afterAlt = lang === "ko" ? "After — AI 변환 결과" : "After — AI result";
+      afterAlt = lang === "ko" ? "After — 스타일링 결과" : "After — styled result";
       captionKey = t.capAfterLive;
     } else {
       afterSrc = sample.after[budgetIdx];

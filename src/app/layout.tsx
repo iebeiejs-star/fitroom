@@ -4,7 +4,7 @@ import "./globals.css";
 const SITE_TITLE =
   "RoomFit · 룸핏 — 방 사진 한 장으로 끝내는 예산 맞춤 방 꾸미기";
 const SITE_DESC =
-  "방·책상 사진 한 장을 올리고 예산과 무드를 고르면, AI가 방을 진단해 Before/After 이미지와 실제 구매 리스트(가격·배치 팁·구매 링크)를 만들어 드립니다. 한국어·영어(KRW/USD) 지원.";
+  "방·책상 사진 한 장을 올리고 예산과 무드를 고르면, 공간을 분석해 진단하고 Before/After 이미지와 실제 구매 리스트(가격·배치 팁·구매 링크)를 만들어 드립니다. 한국어·영어(KRW/USD) 지원.";
 
 export const metadata: Metadata = {
   title: {
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     "자취방 인테리어",
     "원룸 꾸미기",
     "데스크테리어",
-    "AI 인테리어",
+    "인테리어 스타일링",
     "인테리어 견적",
     "room makeover",
     "studio apartment decor",
     "desk setup",
-    "AI interior design",
+    "interior styling",
   ],
   openGraph: {
     title: SITE_TITLE,
