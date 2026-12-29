@@ -24,6 +24,7 @@ const CORE_CATEGORIES = new Set([
   "desk",
   "bedding",
   "rug",
+  "lighting",
 ]);
 
 function clean(value: unknown, max = 420): string {
@@ -96,10 +97,10 @@ export function fitToBudget(
 
 /**
  * 예산 보충(fitToBudget 과 별도 단계):
- *   - AI가 고른 아이템 합계가 목표 예산의 65% 미만이면
+ *   - AI가 고른 아이템 합계가 목표 예산의 70% 미만이면
  *   - 같은 언어/지역·공간·무드 카탈로그 풀에서, 남은 예산 안에 들어가는
  *     고단가 핵심 가구(가구·수납·책상·침구·러그)를 가격 높은 순으로 중복 없이 추가합니다.
- *   - 최대 8개까지 허용하며, 예산의 75% 이상에 도달하거나 더 넣을 아이템이 없을 때 멈춥니다.
+ *   - 최대 8개까지 허용하며, 예산의 85% 이상에 도달하거나 더 넣을 아이템이 없을 때 멈춥니다.
  */
 export function topUpToBudget(
   items: RecommendedItem[],
@@ -114,7 +115,7 @@ export function topUpToBudget(
 
   let list = items.slice();
   let total = sumItems(list);
-  if (total >= budget * 0.65 - 1e-6 || list.length >= maxItems) return list;
+  if (total >= budget * 0.70 - 1e-6 || list.length >= maxItems) return list;
 
   const region = REGION_BY_LANG[lang];
   const seen = new Set(list.map((item) => item.id));
@@ -131,7 +132,7 @@ export function topUpToBudget(
   const secondary = pool
     .filter((item) => !isCore(item))
     .sort((a, b) => b.price - a.price);
-  const target = budget * 0.75;
+  const target = budget * 0.85;
 
   for (const candidate of [...core, ...secondary]) {
     if (list.length >= maxItems || total >= target - 1e-6) break;

@@ -140,8 +140,8 @@ const ko: Dict = {
   heroBadge: "Interior Styling · 예산 맞춤 견적",
   heroSub:
     "방·책상 사진 한 장을 올리고 예산과 무드를 고르면, 공간을 분석해 Before/After 이미지와 실제 구매 리스트(가격·배치 팁·구매 링크)를 만들어 드려요.",
-  heroPoint1: "실제 상품 DB · KR 37종 / EN 26종",
-  heroPoint2: "10만 · 30만 · 50만 원 (또는 $100 · $250 · $500)",
+  heroPoint1: "실제 상품 DB · KR 68종 / EN 63종 · 키트 96개",
+  heroPoint2: "10만 · 30만 · 50만 · 100만 원+ (또는 $100 · $250 · $500 · $1,000+)",
   heroPoint3: "창문·벽·구도는 그대로, 인테리어만 스타일링",
 
   controlsAria: "공간·예산·무드 선택",
@@ -154,12 +154,18 @@ const ko: Dict = {
   moods: {
     warm: "웜톤 감성",
     minimal: "미니멀 화이트·우드",
-    desk: "데스크·게이밍",
+    gaming: "데스크·게이밍",
+    midcentury: "미드센추리 모던",
+    planterior: "플랜테리어 · 카페",
+    dark: "모던 다크 · 호텔",
   },
   moodShort: {
-    warm: "웜톤 감성",
+    warm: "웜톤",
     minimal: "미니멀",
-    desk: "데스크·게이밍",
+    gaming: "게이밍",
+    midcentury: "미드센추리",
+    planterior: "플랜테리어",
+    dark: "모던 다크",
   },
 
   before: "Before",
@@ -259,7 +265,7 @@ const ko: Dict = {
   ratingReviews: (rating, reviews) =>
     reviews ? `★ ${rating} · 리뷰 ${reviews.toLocaleString("ko-KR")}` : `★ ${rating}`,
   priceNote:
-    "가격은 2026-12-28~29 조회 기준이며 쿠폰·옵션·환율에 따라 달라질 수 있어요.",
+    "가격은 2026-12-28~30 조회 기준이며 쿠폰·옵션·환율에 따라 달라질 수 있어요.",
   disclaimer:
     "구매 링크는 각 판매처의 상품 페이지로 바로 연결되며, 일부 링크는 향후 제휴 링크로 교체될 수 있어요.",
 
@@ -270,7 +276,7 @@ const ko: Dict = {
     "내 방·책상 사진을 끌어다 놓거나 파일을 고르면 브라우저에서 자동으로 리사이즈돼요. 아래 샘플로 먼저 체험해 봐도 좋아요.",
   howStep2Title: "예산·무드 고르기",
   howStep2Body:
-    "예산 3단계와 무드 3종을 고르면 방 사진을 분석해 진단하고, 그 구조에 맞는 핵심 아이템 4~8개를 예산 안에서 선별해요.",
+    "예산 4단계와 무드 6종(웜톤·미니멀·게이밍·미드센추리·플랜테리어·모던 다크)을 고르면 방 사진을 분석해 진단하고, 그 구조에 맞는 핵심 아이템 4~8개를 예산 안에서 선별해요.",
   howStep3Title: "Before/After 비교 & 구매",
   howStep3Body:
     "창문·벽·구도는 그대로 두고 인테리어만 바뀐 After를 슬라이더로 비교하고, 체크박스로 총 견적을 조절한 뒤 바로 구매하세요.",
@@ -278,7 +284,7 @@ const ko: Dict = {
   footerTitle: "RoomFit · 룸핏",
   footerNote:
     "방 사진 한 장으로 끝내는 예산 맞춤 방 꾸미기 — 1인 개발 사이드 프로젝트",
-  footerData: "상품·가격 데이터 기준일 2026-12-29 · 가격 및 재고는 변동될 수 있습니다.",
+  footerData: "상품·가격 데이터 기준일 2026-12-30 · 가격 및 재고는 변동될 수 있습니다.",
 
   notices: {
     "demo-no-key":
@@ -301,8 +307,8 @@ const en: Dict = {
   heroBadge: "Interior Styling · Budget-fit shopping list",
   heroSub:
     "Upload one photo of your room or desk, pick a budget and a mood, and we diagnose the space — returning a Before/After image plus a real shopping list with prices, placement tips and buy links.",
-  heroPoint1: "Real product DB · 37 KR / 26 EN items",
-  heroPoint2: "$100 · $250 · $500 (or ₩100k · ₩300k · ₩500k)",
+  heroPoint1: "Real product DB · 68 KR / 63 EN items · 96 kits",
+  heroPoint2: "$100 · $250 · $500 · $1,000+ (or ₩100k · ₩300k · ₩500k · ₩1M+)",
   heroPoint3: "Same window, walls & camera angle — only the interior changes",
 
   controlsAria: "Choose space, budget and mood",
@@ -313,14 +319,20 @@ const en: Dict = {
   spaceDesk: "Desk zone",
   uploadChip: "Upload my photo",
   moods: {
-    warm: "Warm tone",
-    minimal: "Minimal white & wood",
-    desk: "Desk & gaming",
+    warm: "Warm & Cozy",
+    minimal: "Minimal White & Wood",
+    gaming: "Desk & Gaming",
+    midcentury: "Mid-Century Modern",
+    planterior: "Biophilic & Cafe",
+    dark: "Modern Dark & Hotel",
   },
   moodShort: {
     warm: "Warm",
     minimal: "Minimal",
-    desk: "Desk & gaming",
+    gaming: "Gaming",
+    midcentury: "Mid-Century",
+    planterior: "Planterior",
+    dark: "Dark Hotel",
   },
 
   before: "Before",
@@ -420,7 +432,7 @@ const en: Dict = {
   ratingReviews: (rating, reviews) =>
     reviews ? `★ ${rating} · ${reviews.toLocaleString("en-US")} reviews` : `★ ${rating}`,
   priceNote:
-    "Prices were checked on 28–29 Dec 2026 and may vary with coupons, options or FX rates.",
+    "Prices were checked on 28–30 Dec 2026 and may vary with coupons, options or FX rates.",
   disclaimer:
     "Buy links go straight to each retailer's product page; some links may become affiliate links later.",
 
@@ -431,14 +443,14 @@ const en: Dict = {
     "Drag in a photo of your room or desk (or pick a file) — it's resized right in your browser. You can also start with the samples below.",
   howStep2Title: "Pick budget & mood",
   howStep2Body:
-    "Choose one of three budget tiers and three moods. We diagnose the photo and select 4–8 key items that fit your room and stay inside the budget.",
+    "Choose one of four budget tiers and six moods (Warm, Minimal, Gaming, Mid-Century, Planterior, Dark Hotel). We diagnose the photo and select 4–8 key items that fit your room and stay inside the budget.",
   howStep3Title: "Compare & shop",
   howStep3Body:
     "Slide between Before and After to see the same window, walls and angle with a new interior, tick items to adjust the total, then buy in one tap.",
 
   footerTitle: "RoomFit",
   footerNote: "Budget-fit room makeovers from a single photo — an indie side project",
-  footerData: "Product & price data as of 29 Dec 2026 · Prices and stock may change.",
+  footerData: "Product & price data as of 30 Dec 2026 · Prices and stock may change.",
 
   notices: {
     "demo-no-key":

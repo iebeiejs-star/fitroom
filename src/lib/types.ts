@@ -5,7 +5,17 @@
 export type Lang = "ko" | "en";
 export type Region = "KR" | "EN";
 export type Space = "room" | "desk";
-export type Mood = "warm" | "minimal" | "desk";
+export type Mood =
+  | "warm"
+  | "minimal"
+  | "gaming"
+  | "midcentury"
+  | "planterior"
+  | "dark";
+/** 무드 식별자 별칭 */
+export type MoodId = Mood;
+/** 예산 티어 — KR: 10만/30만/50만/100만 원+, EN: $100/$250/$500/$1,000+ */
+export type BudgetTier = 100000 | 300000 | 500000 | 1000000 | 100 | 250 | 500 | 1000;
 
 /** curated-items.json 의 개별 상품 */
 export interface CatalogItem {

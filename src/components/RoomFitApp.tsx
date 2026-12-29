@@ -211,7 +211,7 @@ export function RoomFitApp() {
       afterAlt = lang === "ko" ? "After — 스타일링 결과" : "After — styled result";
       captionKey = t.capAfterLive;
     } else {
-      afterSrc = sample.after[budgetIdx];
+      afterSrc = sample.after[mood];
       afterAlt = `After — ${spaceLabel} · ${budgetLabel} · ${moodLabel}`;
       captionKey = t.capAfterSample;
     }
@@ -582,7 +582,7 @@ export function RoomFitApp() {
           sim={sim}
           items={result.items}
           space={result.space}
-          budgetIdx={result.budgetIdx}
+          mood={result.mood}
           onClose={() => setViewerOpen(false)}
           onSelectItem={setHighlightedItemId}
         />

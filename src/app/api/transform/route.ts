@@ -3,7 +3,7 @@
  *
  * 요청(JSON):
  *   { image: "data:image/jpeg;base64,...", lang: "ko"|"en", space: "room"|"desk",
- *     budgetIdx: 0|1|2, mood: "warm"|"minimal"|"desk" }
+ *     budgetIdx: 0|1|2|3, mood: "warm"|"minimal"|"gaming"|"midcentury"|"planterior"|"dark" }
  *
  * 응답(JSON) — TransformResult:
  *   { mode, analysisProvider, imageProvider, analysis, items, afterImage, total, remaining, ... }
@@ -60,7 +60,7 @@ export const maxDuration = 60;
 const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
 const LANGS: Lang[] = ["ko", "en"];
 const SPACES: Space[] = ["room", "desk"];
-const MOODS: Mood[] = ["warm", "minimal", "desk"];
+const MOODS: Mood[] = ["warm", "minimal", "gaming", "midcentury", "planterior", "dark"];
 
 function badRequest(message: string) {
   return NextResponse.json({ error: message }, { status: 400 });
@@ -101,8 +101,8 @@ export async function POST(request: Request) {
 
   if (!lang) return badRequest("lang must be 'ko' or 'en'.");
   if (!space) return badRequest("space must be 'room' or 'desk'.");
-  if (!mood) return badRequest("mood must be 'warm', 'minimal' or 'desk'.");
-  if (budgetIdx === null) return badRequest("budgetIdx must be 0, 1 or 2.");
+  if (!mood) return badRequest("mood must be one of 'warm', 'minimal', 'gaming', 'midcentury', 'planterior' or 'dark'.");
+  if (budgetIdx === null) return badRequest("budgetIdx must be 0, 1, 2 or 3.");
 
   const demo = () => buildDemoResult(lang, space, budgetIdx, mood);
   const config = getServerAiConfig();
@@ -202,7 +202,7 @@ export async function POST(request: Request) {
       hotspotOverrides = {};
     }
   }
-  items = applyFallbackHotspots(items, space, budgetIdx, hotspotOverrides);
+  items = applyFallbackHotspots(items, space, mood, hotspotOverrides);
 
   const budget = BUDGET_VALUES[lang][budgetIdx];
   const total = sumItems(items);

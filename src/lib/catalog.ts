@@ -1,5 +1,5 @@
 /**
- * RoomFit 카탈로그 헬퍼 — curated-items.json(63종 상품 + 36개 키트)을
+ * RoomFit 카탈로그 헬퍼 — curated-items.json(131종 상품 + 96개 키트)을
  * 언어(KR/EN) 기준으로 조회·포맷·요약합니다.
  */
 import rawCatalog from "@/data/curated-items.json";
@@ -18,19 +18,26 @@ export const catalog = rawCatalog as unknown as Catalog;
 
 export const REGION_BY_LANG: Record<Lang, Region> = { ko: "KR", en: "EN" };
 
-/** 예산 티어 — KR: 10만/30만/50만 원, EN: $100/$250/$500 */
+/** 예산 티어 — KR: 10만/30만/50만/100만 원+, EN: $100/$250/$500/$1,000+ */
 export const BUDGET_VALUES: Record<Lang, number[]> = {
-  ko: [100000, 300000, 500000],
-  en: [100, 250, 500],
+  ko: [100000, 300000, 500000, 1000000],
+  en: [100, 250, 500, 1000],
 };
 
 export const BUDGET_LABELS: Record<Lang, string[]> = {
-  ko: ["10만 원", "30만 원", "50만 원"],
-  en: ["$100", "$250", "$500"],
+  ko: ["10만 원", "30만 원", "50만 원", "100만 원+"],
+  en: ["$100", "$250", "$500", "$1,000+"],
 };
 
 export const SPACES: Space[] = ["room", "desk"];
-export const MOODS: Mood[] = ["warm", "minimal", "desk"];
+export const MOODS: Mood[] = [
+  "warm",
+  "minimal",
+  "gaming",
+  "midcentury",
+  "planterior",
+  "dark",
+];
 
 const itemMap: Map<string, CatalogItem> = new Map(
   catalog.items.map((item) => [item.id, item]),

@@ -15,7 +15,7 @@ import type {
 import Image from "next/image";
 import { getItemHotspot } from "@/lib/hotspots";
 import type { Dict } from "@/lib/i18n";
-import type { RecommendedItem, Space } from "@/lib/types";
+import type { RecommendedItem, Space, Mood } from "@/lib/types";
 import type { SimStyle } from "@/lib/sim";
 import { PlatformBadge } from "./ItemList";
 import {
@@ -37,7 +37,7 @@ interface RoomViewerModalProps {
   sim: SimStyle | null;
   items: RecommendedItem[];
   space: Space;
-  budgetIdx: number;
+  mood: Mood;
   onClose: () => void;
   onSelectItem: (id: string | null) => void;
 }
@@ -58,7 +58,7 @@ export function RoomViewerModal({
   sim,
   items,
   space,
-  budgetIdx,
+  mood,
   onClose,
   onSelectItem,
 }: RoomViewerModalProps) {
@@ -129,9 +129,9 @@ export function RoomViewerModal({
       items.map((item, index) => ({
         item,
         index,
-        hotspot: getItemHotspot(item, index, space, budgetIdx),
+        hotspot: getItemHotspot(item, index, space, mood),
       })),
-    [items, space, budgetIdx],
+    [items, space, mood],
   );
 
   const activeId = hoverId ?? pinnedId;

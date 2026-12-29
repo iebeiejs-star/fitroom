@@ -28,7 +28,29 @@ export function getSimStyle(mood: Mood): SimStyle {
           "linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(248, 243, 232, 0.22))",
         blend: "soft-light",
       };
-    case "desk":
+    case "midcentury":
+      return {
+        filter:
+          "sepia(0.18) saturate(1.22) contrast(1.05) brightness(1.01) hue-rotate(-10deg)",
+        gradient:
+          "radial-gradient(90% 70% at 80% 30%, rgba(255, 150, 70, 0.35), transparent 60%), linear-gradient(180deg, rgba(150, 84, 40, 0.2), rgba(220, 170, 70, 0.16))",
+        blend: "soft-light",
+      };
+    case "planterior":
+      return {
+        filter: "saturate(1.08) brightness(1.08) contrast(1.02) hue-rotate(6deg)",
+        gradient:
+          "radial-gradient(90% 80% at 20% 20%, rgba(120, 180, 130, 0.32), transparent 60%), linear-gradient(180deg, rgba(190, 220, 190, 0.22), rgba(235, 225, 200, 0.18))",
+        blend: "soft-light",
+      };
+    case "dark":
+      return {
+        filter: "saturate(0.72) brightness(0.72) contrast(1.16)",
+        gradient:
+          "radial-gradient(70% 60% at 75% 65%, rgba(255, 190, 110, 0.28), transparent 60%), linear-gradient(180deg, rgba(22, 24, 28, 0.55), rgba(10, 12, 16, 0.6))",
+        blend: "overlay",
+      };
+    case "gaming":
     default:
       return {
         filter:

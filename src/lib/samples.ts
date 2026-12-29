@@ -1,28 +1,47 @@
-import type { Space } from "./types";
+import type { Mood, Space } from "./types";
 
 /**
- * public/samples/ 에 복사해 둔 샘플 방·책상 이미지 8장.
- * 배열 인덱스 0/1/2 = 예산 티어 10만/30만/50만 원 (EN $100/$250/$500).
- * 파일명의 _5/_15/_30 은 초기 샘플 인덱스 이름(레거시)이라 그대로 둔다.
+ * public/samples/ 에 있는 샘플 이미지.
+ * - before: 정리만 된 밋밋한 원본 방·책상
+ * - after:  공간(room/desk) × 무드 6종별로 생성한 서로 다른 After 예시 12장
  */
+export const SAMPLE_MOODS: Mood[] = [
+  "warm",
+  "minimal",
+  "gaming",
+  "midcentury",
+  "planterior",
+  "dark",
+];
+
 export const SAMPLES: Record<
   Space,
-  { before: string; after: [string, string, string] }
+  { before: string; after: Record<Mood, string> }
 > = {
   room: {
     before: "/samples/before_room.jpg",
-    after: [
-      "/samples/after_room_5.jpg",
-      "/samples/after_room_15.jpg",
-      "/samples/after_room_30.jpg",
-    ],
+    after: {
+      warm: "/samples/room-after-warm.jpg",
+      minimal: "/samples/room-after-minimal.jpg",
+      gaming: "/samples/room-after-gaming.jpg",
+      midcentury: "/samples/room-after-midcentury.jpg",
+      planterior: "/samples/room-after-planterior.jpg",
+      dark: "/samples/room-after-dark.jpg",
+    },
   },
   desk: {
     before: "/samples/before_desk.jpg",
-    after: [
-      "/samples/after_desk_5.jpg",
-      "/samples/after_desk_15.jpg",
-      "/samples/after_desk_30.jpg",
-    ],
+    after: {
+      warm: "/samples/desk-after-warm.jpg",
+      minimal: "/samples/desk-after-minimal.jpg",
+      gaming: "/samples/desk-after-gaming.jpg",
+      midcentury: "/samples/desk-after-midcentury.jpg",
+      planterior: "/samples/desk-after-planterior.jpg",
+      dark: "/samples/desk-after-dark.jpg",
+    },
   },
 };
+
+export function sampleAfter(space: Space, mood: Mood): string {
+  return SAMPLES[space].after[mood] ?? SAMPLES[space].after.minimal;
+}
