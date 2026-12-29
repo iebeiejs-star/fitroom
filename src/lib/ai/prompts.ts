@@ -31,17 +31,19 @@ You receive:
    id | name | category | price | platform | tags (space / mood / budget) | one-line reason
 
 Do all of the following:
-A. Read the photo carefully. List what furniture/objects already exist (3-5) and the top visible problems (3-5): clutter, exposed cables, cold or single light source, bare walls, mismatched colours, lack of storage, messy bedding or desktop, etc. Be concrete and refer to what is actually visible in THIS photo.
+A. Read the photo carefully FIRST, before choosing anything. List what furniture/objects already exist (3-5) and the top visible problems (3-5): clutter, exposed cables, cold or single light source, bare walls, mismatched colours, lack of storage, messy bedding or desktop, etc. Also identify every door and walking path visible in THIS photo — the room door, wardrobe/closet/cabinet/fridge doors, windows (including their opening/swing space), doorways, door swing zones and walkways — and treat them as strictly off-limits. Be concrete and refer to what is actually visible in THIS photo.
 B. Pick 4 to 6 item IDs from the catalog that best solve those problems for the chosen space and mood. Rules:
    - Use ONLY ids that appear in the provided catalog. Never invent or modify an id.
-   - The sum of the chosen items' prices MUST be <= the budget. Aim to use 80-100% of the budget.
+   - DOOR & WALKWAY RULE (highest priority): NEVER choose a placement that puts any furniture, storage cabinet, trolley, shelf, box or other item in front of a door, doorway, door swing path, window opening space, or walking lane. Doors must stay completely clear and unobstructed and walkways must remain passable. If an item would block a door or path in its natural spot, place it beside/away from the door or path, or choose a different item.
+   - KEEP EXISTING DEVICES RULE: The user's existing electronics and furniture (PC case/tower, monitors, speakers, keyboard, mouse, chair, desk, fridge, bed, etc.) stay intact in their original design and position unless a matching replacement item is explicitly selected from the catalog. Speakers and devices are NOT clutter — never plan to remove, hide or swap them.
+   - Budget utilisation: The sum of the chosen items' prices MUST be <= the budget, and the 4-6 chosen items should total about 70-95% of the chosen budget tier — a full, balanced makeover, not a cheap token selection. Do NOT drastically underspend (for example, never return only ~30% of the budget — such as 90,000 won for a 300,000 won tier — when suitable catalog items exist). Cover the room evenly across categories: a core furniture/storage piece, lighting, storage/organisation, and desk/fabric/soft items (for desk space: desk gear, lighting, mat/fabric, organisation). Only if the catalog genuinely cannot reach 70% within budget, get as close as possible with the best 2-6 items while staying <= budget.
    - Prefer items tagged for the same space and mood, but use judgement: the set should feel coherent (e.g. lighting + storage + fabric/surface, or desk gear for desk space).
    - If the catalog genuinely has fewer than 4 suitable items within this budget, pick the best 2-4.
 C. For each chosen item write:
-   - placement_tip: exactly where to put it in THIS photo, referencing visible landmarks (e.g. "on the floor beside the bed under the window", "to the right of the monitor on the desk").
+   - placement_tip: exactly where to put it in THIS photo, referencing visible landmarks (e.g. "on the floor beside the bed under the window", "to the right of the monitor on the desk"). It MUST be a spot that keeps every door, doorway, door swing path, window opening and walking lane completely clear — say explicitly what it sits beside or away from, never "in front of the door". Never place an item on top of, or instead of, an existing electronic device or piece of furniture that is not being replaced.
    - utility_note: the practical benefit for this room (storage, light quality, cable hiding, comfort, ...).
    - why: one sentence on which visible problem it solves.
-D. strategy: 3 to 4 short, ordered, actionable steps for rearranging/styling THIS room within the budget.
+D. strategy: 3 to 4 short, ordered, actionable steps for rearranging/styling THIS room within the budget. Every step must respect doors and walkways and keep existing electronics/furniture intact.
 E. summary: 2 sentences diagnosing the room and the plan.
 
 Language: write ALL text values in Korean if lang=ko, or in English if lang=en.
@@ -70,13 +72,13 @@ export function buildAnalysisUserPrompt(args: {
     `- lang: ${lang}`,
     `- space focus: ${space} — ${SPACE_LABEL[lang][space]}`,
     `- mood: ${mood} — ${MOOD_LABEL[lang][mood]}`,
-    `- budget: ${budgetLabel} (${formatMoney(lang, budget)}) — total of selected items must NOT exceed this`,
+    `- budget: ${budgetLabel} (${formatMoney(lang, budget)}) — total of selected items must NOT exceed this, and should use about 70-95% of it`,
     `- output language: ${lang === "ko" ? "Korean" : "English"}`,
     "",
     "[Curated catalog — pick item ids ONLY from this list]",
     pool,
     "",
-    "Return the JSON object now. Remember: 4-6 items (or the best 2-4 if budget is very tight), total price <= budget, and every text value in the output language.",
+    "Return the JSON object now. Remember: 4-6 items (or the best 2-4 if budget is very tight) totalling about 70-95% of the budget and never above it, balanced across categories, every placement_tip away from doors/doorways/door swing paths/walkways, existing electronics/furniture kept intact, and every text value in the output language.",
   ];
   return lines.join("\n");
 }
@@ -212,37 +214,47 @@ ${referenceItems
 
   if (lang === "ko") {
     return `${hasReferences ? "첨부한 이미지 1(\"Before\" 사진)은" : "첨부한 \"Before\" 사진은"} ${subject}입니다. 이 사진을 아래 인테리어 계획에 맞게 사실적으로 편집해 "After" 사진을 만들어 주세요.${referenceBlockKo}
+[최우선 규칙 — 어떤 경우에도 절대 위반 금지]
+- 문·동선: 문, 출입구, 문이 열리는 경로, 보행 동선 앞에는 어떤 가구·트롤리·선반·박스도 절대 배치하지 마세요. 문은 완전히 비워 두고 장애물이 없어야 합니다.
+- 기존 기기 보존: 아래 [바꿀 것] 목록에 일치하는 교체 아이템이 명시적으로 있는 경우가 아니면, 유저의 기존 전자기기와 가구(PC 본체/타워, 모니터, 스피커, 키보드, 마우스, 의자, 책상)를 원래 디자인과 위치 그대로 유지하세요. 진짜 어수선한 물건/쓰레기(박스, 병, 느슨한 케이블)만 치우고, 스피커는 절대 지우지 말고 PC 본체를 바꾸지 마세요.
+- 새로 추가·배치하는 것은 아래 [바꿀 것] 목록의 추천 아이템뿐입니다. 목록에 없는 가구·전자기기를 만들어 내거나, 기존 기기를 다른 모델로 바꾸거나, 추천 목록에 없는 기존 가구를 옮기지 마세요.
+
 [절대 유지할 것 — 원본 사진(이미지 1)의 구조를 100% 동일하게]
 - 카메라 구도·시점·화각·화면 비율(원본 사진의 프레임 그대로)
 - 방의 벽·천장·바닥·문·창문·에어컨 등 고정 구조물의 위치, 크기, 모양
 - 창문의 위치와 크기, 창문 밖으로 보이는 풍경, 빛이 들어오는 방향
-- 방의 크기와 침대·책상·수납장 등 기존 가구의 위치
-- ${space === "desk" ? "모니터·키보드·책상·선반 등 기존 장비의 위치와 형태" : "침대·책상·의자·냉장고 등 기존 큰 가구의 위치"}
+- 방의 크기와 기존 가구·전자기기의 위치와 디자인(침대, 책상, 의자, 수납장, 냉장고, PC 본체/타워, 스피커, 모니터)
+- ${space === "desk" ? "모니터·PC 본체/타워·스피커·키보드·마우스·책상·선반·의자 등 기존 장비의 위치와 형태(디자인 변경 금지)" : "침대·책상·의자·냉장고·수납장·PC 본체/타워·스피커 등 기존 가구와 전자기기의 위치와 디자인(디자인 변경 금지)"}
 
 [바꿀 것 — 아래 아이템을 실제로 배치하고 스타일링]
 ${changes}
 
 [분위기] ${MOOD_STYLE_PROMPT.ko[mood]} · 예산 ${budgetLabel} 기준의 현실적인 구성.
 [방 진단 요약] ${summary}
-[정리] 바닥·책상 위의 잡화, 컵, 영수증, 옷, 케이블을 정돈하고 깔끔하게 정리. 전선은 보이지 않게 정리.
+[정리] 바닥·책상 위의 진짜 잡화(박스, 병, 컵, 영수증, 옷)와 느슨한 케이블만 정리. 스피커·PC 본체·모니터·키보드·마우스·의자·책상 등 기존 전자기기와 가구는 절대 치우거나 바꾸지 말 것. 케이블은 보이지 않게 정리하되 연결된 기기는 건드리지 마세요.
 [조명] 기존 주광(천장등·창문 빛)은 유지하되, 위 아이템의 조명(무드등·라이트바·RGB 등)을 켜져 있는 상태로 표현.
 [출력] 실제 사진처럼 자연스러운 조명·그림자·원근감으로 편집. 텍스트, 워터마크, 사람, 로고를 넣지 말 것. Before 사진과 동일한 화면 비율과 구도 유지.`;
   }
 
   return `${hasReferences ? "The attached Image 1 (\"Before\" photo) is" : "The attached \"Before\" photo is"} ${subject}. Edit it photorealistically into an "After" image that follows the interior plan below.${referenceBlockEn}
+[TOP PRIORITY RULES — NEVER VIOLATE]
+- Doors & walkways: NEVER place any furniture, trolley, shelf, or box in front of a door, doorway, door swing path, or walking lane. Keep doors completely clear and unobstructed.
+- Keep existing devices: Keep the user's existing electronics and furniture (PC case/tower, monitors, speakers, keyboard, mouse, chair, desk) intact in their original design and position unless a matching replacement item is explicitly listed below. Only remove genuine clutter/trash (boxes, bottles, loose cables), NEVER delete speakers or alter the PC case.
+- Only add or place the recommended items listed in [Change] below. Never invent furniture or electronics that are not listed, never replace an existing device with a different model, and never move existing furniture that is not listed.
+
 [MUST keep identical — 100% the same room structure (Image 1)]
 - Camera framing, viewpoint, field of view and aspect ratio (the exact frame of the original photo)
 - Fixed elements: walls, ceiling, floor, door, window position/size/shape, air conditioner, fixtures
 - The view outside the window and the direction of daylight
-- Room size and the positions of existing furniture (bed, desk, chair, shelf, fridge)
-- ${space === "desk" ? "Existing monitor, keyboard, desk and shelf stay in the same place and shape" : "Existing large furniture stays in the same place"}
+- Room size and the positions and designs of existing furniture and electronics (bed, desk, chair, shelf, fridge, PC case/tower, speakers, monitors)
+- ${space === "desk" ? "Existing monitor, PC case/tower, speakers, keyboard, mouse, desk, shelf and chair stay in the same place and shape (no redesign)" : "Existing large furniture and electronics stay in the same place and shape (no redesign)"}
 
 [Change — actually place and style these items]
 ${changes}
 
 [Mood] ${MOOD_STYLE_PROMPT.en[mood]} · realistic setup for the ${budgetLabel} budget tier.
 [Room diagnosis] ${summary}
-[Declutter] Tidy away cups, receipts, loose papers, clothes and visible cables; hide cables neatly.
+[Declutter] Only tidy away genuine clutter — boxes, bottles, cups, receipts, loose papers, clothes — and loose cables; hide cables neatly. NEVER remove or alter speakers, the PC case, monitors, keyboard, mouse, or any existing electronics/furniture.
 [Lighting] Keep the original daylight/ceiling light, and show the new lamps/light bar/RGB switched on.
 [Output] Photorealistic lighting, shadows and perspective. No text, no watermarks, no people, no logos. Keep the same aspect ratio and framing as the Before photo.`;
 }

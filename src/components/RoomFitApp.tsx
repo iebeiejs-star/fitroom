@@ -339,9 +339,9 @@ export function RoomFitApp() {
       }
       const data = payload as TransformResult;
       setLive({ result: data, source, space, uploadUrl });
-      // AI After 이미지가 있으면 손잡이를 맨 오른쪽(=After 전체)에 두고,
-      // 왼쪽으로 밀면 Before 가 드러나도록 시작한다.
-      setPos(data.afterImage ? 100 : 50);
+      // 변환 완료 직후에는 손잡이를 맨 왼쪽(=Before 전체)에 두어 원래 사진이 먼저 보이고,
+      // 사용자가 슬라이더를 오른쪽으로 밀면서 After 를 펼쳐 보도록 시작한다.
+      setPos(0);
       setHintHidden(false);
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
